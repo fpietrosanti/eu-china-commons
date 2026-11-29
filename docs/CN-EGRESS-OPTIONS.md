@@ -129,6 +129,7 @@ Criteria: legal and within terms, stable, low volume, human pace, public documen
   - Game accelerators with a "国服" line (网易UU, 迅游, 雷神, 奇游): routing for games, not general web egress (R).
   - Western VPNs with a "China" location (CyberGhost, PureVPN, PIA, Hotspot Shield, Ivacy): reviewers describe them as **virtual** locations hosted outside China (R, Cloudwards/Comparitech); excluded like Proton.
   - 回国 "机场" (Clash subscriptions with 回国 nodes): only affiliate lists found, operators anonymous; excluded.
+- **Full survey (29 Nov 2026)** of 16 services with companies, licences shown, platforms, prices and terms: [CN-HUIGUO-ACCELERATORS](CN-HUIGUO-ACCELERATORS.md).
 - **Fit**: poor. They are built for streaming on personal devices and have no server or SOCKS mode. Using them from a server for automated fetching probably goes beyond personal-use terms (U).
 
 ### 2.6 Not feasible
