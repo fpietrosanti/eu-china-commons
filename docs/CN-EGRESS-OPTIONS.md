@@ -120,6 +120,15 @@ Criteria: legal and within terms, stable, low volume, human pace, public documen
 - **快帆**: CNY 30 first month, then CNY 40/month; 3 devices; relay points abroad (V, App Store https://apps.apple.com/us/app/%E5%BF%AB%E5%B8%86%E5%8A%A0%E9%80%9F%E5%99%A8-%E6%B5%B7%E5%A4%96%E5%8D%8E%E4%BA%BA%E4%B8%93%E5%B1%9E%E5%8A%A0%E9%80%9F%E5%99%A8/id1442745175). Mainland exit not stated (U).
 - **Others** (QuickFox, 极速穿梭, Flashback 归燕, KanCN, 回国快): consumer apps; some state they accelerate only "大陆境内能访问及合规的网站" (R).
 - **海外党, 旋风加速, LetsVPN/快连, QuickQ**: not verified in this pass (U). LetsVPN and QuickQ are generally described as tools for going *out* of China, not returning.
+- **Second pass (29 Nov 2026), more consumer 回国 accelerators found** (all from App Store listings or the vendors' own marketing; none documents a Linux client, SOCKS5 endpoint or Clash subscription, none states the exit city):
+  - QuickFox: iOS subscription CNY 26 first month, then CNY 40/month; "仅提供海外用户使用"; terms on inside.quickfox.com.cn (V, App Store id1514073011).
+  - 番茄加速器 (haiwaijiasuqi.com / fanqiejsq.com): Windows, macOS, iOS, Android; recommends OpenWrt but does not document support; no prices, operator not named (V, vendor page).
+  - Fly2CN: "只提供海外用户一键回国加速" (V, App Store id1396389943).
+  - SpeedCN (App Store id1472482926), KanCN (id1669671070), 极闪回国加速器 (id6449271386), Malus加速器 (id1476233789), 回国加速器-海外华人专属回国加速 (id6444712565), 海外回国加速器-网络一键加速 (id6450496399): listings only, not examined further (R).
+  - N2ping: named by SCMP (2017) with Transocks as a mainland-IP app; current status not found (R).
+  - Game accelerators with a "国服" line (网易UU, 迅游, 雷神, 奇游): routing for games, not general web egress (R).
+  - Western VPNs with a "China" location (CyberGhost, PureVPN, PIA, Hotspot Shield, Ivacy): reviewers describe them as **virtual** locations hosted outside China (R, Cloudwards/Comparitech); excluded like Proton.
+  - 回国 "机场" (Clash subscriptions with 回国 nodes): only affiliate lists found, operators anonymous; excluded.
 - **Fit**: poor. They are built for streaming on personal devices and have no server or SOCKS mode. Using them from a server for automated fetching probably goes beyond personal-use terms (U).
 
 ### 2.6 Not feasible
