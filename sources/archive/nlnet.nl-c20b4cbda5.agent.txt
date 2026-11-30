@@ -1,0 +1,148 @@
+
+ NLnet; Restack
+ To main content
+ Submit your proposals. Next deadline January 3, 2027
+ Menu
+ Funding
+ Apply for funding
+ Theme funds
+ NGI Zero
+ Open Internet Stack
+ Support services
+ Projects
+ All projects
+ Currently running
+ Topic index
+ Stories
+ News & events
+ News
+ Events
+ Webinars
+ Office Hour
+ Podcast
+ NGI Zero Tour Schedule
+ Speaker Bureau
+ Resources
+ Best practices
+ Presentations
+ Hex stickers
+ Support NLnet
+ Financial contribution
+ Join the OIN
+ About us
+ Foundation
+ People
+ Press
+ In the media
+ Contact
+ {$topnav}
+ -->
+ Funding
+ Restack
+ Restack
+ Building a healthy open internet stack
+ More about: Guide for Applicants | Who is behind this? | Eligibility | FAQ
+ The second call of Restack opened up on November 3rd 2026, with a deadline of January 3rd 2027 12:00 CET (noon). Check out the guide for applicants, the eligibility clauses, and the frequently asked questions.
+ Submit a proposal
+ It is clear that the commons model works, and continues to gain ground. Free and open source software and hardware, open standards, open data, open science, and open core internet infrastructure are democratising innovation and learning, and are together driving society and industry forward at an unprecedented pace. But it is also obvious that a limited set of actors has hijacked mainstream technology, and their domination is no longer serving users. The answer to this failing market lies in collective action and public investment.
+ This is where Restack comes into play. The goal of this fund is to help deliver, mature and scale operational internet commons across the technology stack to form Connected Collaborative Computing networks (3C): from libre chips to middleware without a vendor lock-in, from productivity tools to 'local-first' infrastructure — and of course including the end user applications needed to consume those networked services. We restack because there is no other viable way. If we want to reclaim digital autonomy and self-sustainability, and yield the full benefits from technology as a society, we need to have an entire stack that is open from the ground up — period.
+ Only through enough critical mass of shared building blocks and collective pooling of resources and capabilities will our governments, businesses and civil society be able to count on digital security and long term operational availability — and steer towards more fair, innovative economies and societies. And there is no time to waste.
+ ... the only way to unfail the current market is to restack and rebuild — and change the parameters
+ Our common moniker 'Open Internet Stack' may sound like others will solve everything for us. Reality is more harsh: we'll need to deliver the future we want ourselves. That is why we chose the verb Restack for this programme: no digital sovereignty without putting in the actual work. Restack is a collective opportunity and a call to action to secure our own infrastructure, to pave the way for permission-free innovation and in the end to reestablish a stable public sphere.
+ Between now and 2030 we will award 7 million euro in small to medium-size R&D grants towards technology building blocks and other practical contributions to the establishment of a competitive and robust open internet stack.
+ For that, we need your contributions. We are seeking project proposals between 5.000 and 50.000 € — with the possibility to scale them up signficantly if there is proven potential. Next to financial support, we provide all kinds of practical help too — ranging from accessibility scans and security audits to reproducible packaging, and from support with copyright compliance and governance to standardisation.
+ Today's technology is burdened with 'dark stack' components only available as volatile proprietary services, as well as with many cascading dependencies and hidden liabilities. There is also plenty of technical debt and things that were left intentionally broken. That needs to change. With Restack we build from the ground up, and accepting only the sky as the limit. What networked technology can you contribute? We are open to new ideas and innovative technologies on every layer, but also want to nurture and scale existing technologies that are still future-proof — we are interested in practical, real-world impact.
+ Project results shall always become available under a recognised free or open source license. Proposals need to fit within the goal of an Open Internet Stack, and should make a concrete contribution to bring that goal closer.
+ We welcome solutions on all layers of the technology stack.
+ In scope are innovations and enhancements to core internet infrastructure, alternatives to closed online technologies serving a large userbase, and devices used to run and consume these in a secure and privacy-friendly manner. This also includes full stack security, software supply chain management, reproducibility and trust enhancing technologies.
+ We are interested in improving and decoupling infrastructure layers, service management and deployment innovation as well as actual services and their client-side counterparts.
+ We stimulate the creation and use of norms and standards, as these enable interoperability and redundancy in implementation, and reduce the risk of future compromise and failure.
+ AI-related projects are not within scope — unless they are already widely used throughout society (> 1 million active human users) and directly relevant to the stack. (This stipulation exclusively concerns GenAI and does not regulate other forms of automation. See [Note 1]
+ The focus of Restack is on securing the core infrastructure and foundational technologies on which global society critically depends.
+ While there is a lot of interesting research and development going into artificial intelligence and its (potential) applications, the development, application and/or integration of artificial intelligence is complementary/orthogonal effort to the work supported within Restack.
+ [Note 1] Non-GenAI forms of automation are potentially within scope — such as deterministic and reproducible generation of source code, formal and symbolic proofs, fuzz testing, or non-GenAI forms of machine learning.
+ Have a look at the projects from prior programmes such as NGI Zero Commons Fund, NGI0 Core or Fediversity) to see the kind of efforts we mean, but don't be afraid to send something completely different if you think you can contribute to the topic — it really is an open call.
+ The second call of Restack opened up on November 3rd 2026, with a deadline of January 3rd 2027 12:00 CET (noon). Before applying, check out the guide for applicants, the eligibility clauses, and the frequently asked questions.
+ Submit a proposal
+ Open Internet Stack
+ Open Internet Stack is an initiative by the European Commission to work towards an resilient operational stack of strategic technology commons worthy of trust — a stable and defendable foundation to foster healthy and strong democracies and economies, delivering the European vision of next generation digital infrastructures. It aims to deliver an ecosystem of deployable, scalable, and secure technologies that allow for permissionless innovation, contribute to quality of life and deliver strategic autonomy. Next to Restack, additional programmes within Open Internet Stack include CodeSupply.
+ Open Internet Stack builds on the Next Generation Internet initiative, a multi-annual series of research and innovation programmes and associated support programmes to re-imagine and re-engineer the internet for the third millennium and beyond to shape a value-centric, human and inclusive society for all. Through the NGI Zero grantmaking programmes and scale-ups like NGI Fediversity, NGI TALER, the Next Generation Internet initiative established a large set of trustworthy building blocks ready to be turned into reliable infrastructure, products and services.
+ The goal of Open Internet Stack is to provide practical tools that public administrations, SMEs, and individual users can adopt and adapt to their specific needs — delivering digital autonomy and strengthening competitiveness.
+ Acknowledgements
+ Restack is made possible with financial support from the European Commission's DG Communications Networks, Content and Technology through Horizon Europe grant agreement No. 101299072.
+ Search
+ SearchSubmit search
+ Guide for Applicants
+ Who is behind this?
+ Eligibility
+ FAQ
+ About Restack
+-->
+ Currently open for proposals:
+ Restack
+ CodeSupply
+ Job openings NLnet is looking for a Technology Assessor + more opportunities in our wider network 
+ Donate todayAnd help us support the open internet! 
+ Job opening
+ Our partner Edsger Institute is looking for a general director.
+ Drop by our office hour
+ Come by for a chat every last Wednesday of the month at 4 PM CET in our Matrix room.
+ Listen to our podcast
+ Conversations with people building the Next Generation Internet
+ Nominate FOSS projects
+ Nominate Free Software Projects for the four €10.000 BlueHats Prizes.
+ Want to do us a favour?
+ Help us with 5 minutes of your time.
+-->
+ Events
+ 2027-01-27 - Office hour: Ask us Anything
+ Event archive
+ News
+ Digital Autonomy Series: Taking Back Email 2026-11-26
+ NGI Fediversity Outcomes of Final Open Call 2026-11-25
+ NGI Taler Fund awards final grantee 2026-11-24
+ More news
+ Want to help?Help us by protecting open source and its users with 5 minutes of your time. 
+ Nominate FOSS projects
+ Nominate Free Software Projects for the four €10.000 BlueHats Prizes.
+ -->
+ Funding
+ Apply for funding
+ Theme funds
+ NGI Zero
+ Open Internet Stack
+ Support services
+ Projects
+ All projects
+ Currently running
+ Topic index
+ Stories
+ News & events
+ News
+ Events
+ Webinars
+ Office Hour
+ NGI Zero Tour Schedule
+ Speaker Bureau
+ Site search
+ SearchSubmit search
+ NLnet
+ Foundation
+ People
+ Press
+ In the media
+ Contact
+ Privacy statement
+ Connect with us
+ Fediverse: NLnet
+ Fediverse: NGI Zero
+ Our podcast
+ Our webinars
+ RSS feed
+ Newsletters
+ NLnet newsletter
+ NGI Zero newsletter (subscribe)
+ NGI Zero newsletter (RSS)
+ Support NLnet
+ Financial contribution
+ Join the Open Invention Network
