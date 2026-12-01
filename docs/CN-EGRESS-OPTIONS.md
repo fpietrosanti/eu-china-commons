@@ -158,6 +158,8 @@ Criteria: legal and within terms, stable, low volume, human pace, public documen
    - Rate limits, matching Art. 18 of the Network Data Security Management Regulations (V, https://www.cac.gov.cn/2024-09/30/c_1729384452307680.htm).
    - GDPR handling for personal data in court judgments on the EU side.
    - Provider ticket answers.
+**Step-by-step set-up and code (1 Dec 2026):** [CN-FETCH-WORKER-SETUP](CN-FETCH-WORKER-SETUP.md), `tools/cn_worker/`.
+
 6. **Do not use**: residential proxy networks for `*.gov.cn`, borrowed Chinese IDs for reseller VPSs, HK-routed "China" VPN locations, or consumer 回国 apps on servers.
 
 ## 4. Open gaps (not found in this pass)

@@ -1,3 +1,4 @@
 sources/*
 !sources/archive/
 tools/registry/.cache/
+data/cn_worker/
