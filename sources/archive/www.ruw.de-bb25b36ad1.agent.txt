@@ -1,0 +1,494 @@
+K &R
+
+4/2021
+
+OLG Karlsruhe: Weiterverwendung bearbeiteter Open-Source-Software
+
+den Umstnden des Einzelfalls eine Prfung zuzumuten ist
+(dazu bereits Rn. 37). [...]
+61 c) Danach hat das Berufungsgericht den Pflichtenkreis
+der Beklagten zu 1, die Drittanbietern die Vertriebsmçglichkeit „Amazon Marketplace“ einschließlich der Option
+„Versand durch Amazon“ anbietet, zu eng gefasst. Der
+Beklagten zu 1 sind im Hinweis der Klgerin vom 2. 6.
+2014, dem die an die Verkuferin versandte Abmahnung
+beigefgt war, die Person der Verletzerin, die Bezeichnung
+der beanstandeten Produkte und der Grund der Beanstandung mitgeteilt worden. Dass die Beklagte zu 1 selbst
+keine Kenntnis von der Herkunft der Produkte und der
+Frage ihrer markenrechtlichen Erschçpfung hatte, steht der
+Annahme einer entsprechenden Prfpflicht nicht entgegen.
+Es war der Beklagten zu 1 mçglich, aufgrund des Hinweises der Klgerin durch eine Nachfrage bei der Verkuferin
+Informationen ber die Herkunft der Ware einzuholen. Die
+Wahrnehmung dieser Erkenntnismçglichkeit war ihr auch
+zumutbar, weil der hierfr erforderliche Aufwand nur gering gewesen wre und die Prfung einer daraufhin erfolgenden Auskunft der Verkuferin nicht von vornherein als
+berfordernd angesehen werden kann.
+62 c) Mit der vom Berufungsgericht gegebenen Begrndung kann danach die Stçrerhaftung der Beklagten zu 1
+nicht verneint werden. Das Berufungsgericht hat zur Frage,
+ob die Beklagte zu 1 nach dem ihr erteilten Hinweis der
+Klgerin – wie die Revision geltend macht und die Revisionserwiderung in Abrede stellt – die ihr obliegende
+Pflicht zur Prfung oder berwachung verletzt hat, keine
+hinreichenden Feststellungen getroffen.
+63 3. Mit Erfolg wendet sich die Revision auch dagegen,
+dass das Berufungsgericht die gegen die Beklagte zu 1
+gerichteten Klageantrge I. 2. und 3. auf Auskunft abgewiesen hat. [...]
+75 C. Danach ist das angefochtene Urteil aufzuheben, soweit das Berufungsgericht ber die Klageantrge I. und II.
+hinsichtlich der Beklagten zu 1 zum Nachteil der Klgerin
+entschieden hat (§ 562 Abs. 1 ZPO). Insoweit ist die Sache,
+da sie nicht zur Endentscheidung reif ist, zur neuen Verhandlung und Entscheidung, auch ber die Kosten der
+Revision, an das Berufungsgericht zurckzuverweisen
+(§ 563 Abs. 1 S. 1 ZPO). Im brigen ist die Revision zurckzuweisen (§ 561 ZPO).
+
+Unterlassungsanspruch gegen
+Weiterverwendung bearbeiteter
+Open-Source-Software
+OLG Karlsruhe, Urteil vom 27. 1. 2021 – 6 U 60/20
+Volltext-ID: KuRL2021-271, www.kommunikationundrecht.de
+Verfahrensgang: LG Mannheim, 7. 2. 2020 – 7 O 71/19
+
+271
+
+Sachverhalt
+Der Klger ist selbststndig in der Beratung hinsichtlich
+Internet-Suchmaschinen-Optimierung (search-engine optimization; SEO) und Online-Shops ttig, wobei er unter
+anderem auf das Content-Management-System WordPress
+zurckgreift. Hierbei handelt es sich um eines der am
+weitesten verbreiteten Systeme zum Betrieb von Webseiten, das unter der Open-Source-Lizenz GNU General-Public-License-Version 2.0 (nachfolgend auch kurz „GPL“
+ohne Versionsangabe) lizenziert ist.
+Die GPL gewhrt unstreitig im Mindestmaß jedermann das
+Recht, eine darunter lizenzierte Software einzusetzen, zu
+verndern und weiterzugeben, sofern die Vernderungen
+ihrerseits unter eine entsprechende Open-Source-Lizenz
+gestellt werden, und stellt dabei klar, dass der Genuss der
+kostenlosen Lizenz unter der auflçsenden Bedingung steht,
+selbst Vernderungen in quelloffener Form weiterzugeben.“
+Aufbauend auf dem Softwaresystem WordPress kçnnen
+sogenannte Themes eingesetzt werden, bei denen es sich –
+technisch vereinfacht gesagt – um Bauksten bzw. Vorlagen handelt. Whrend die Software WordPress die wesentlichen Funktionen fr die Erstellung und den Betrieb
+einer Homepage enthlt, stellt ein Theme etwa ein Layout
+und allgemeinen Content wie beispielsweise Grafiken bereit, welches sodann noch um den konkreten Content –
+zum Beispiel die Daten und Angebote des Homepagebetreibers – ergnzt wird.
+Die Parteien haben unterschiedliche Rechtsansichten darber, ob es sich bei einem Theme fr WordPress um eine
+abgeleitete Bearbeitung von WordPress oder um eine eigenstndige Ergnzung handelt. Unstreitig liegen Themes
+jedoch als getrennter Programmcode vor.
+Der Klger vertreibt ein solches Theme unter der Bezeichnung kommerziell. Das Theme hatte der Klger zunchst
+durch die Agentur nach seinen Vorstellungen programmieren und spter durch den Entwickler weiterentwickeln und
+pflegen lassen. Sowohl von der Agentur als auch vom
+jetzigen Entwickler wurden dem Klger die ausschließlichen Nutzungsrechte an der Software eingerumt.
+Das Theme des Klgers enthlt außerdem ein Skript, das es
+ermçglicht, innerhalb von WordPress dem Nutzer anzuzeigen, dass ein neues Update des Themes verfgbar ist.
+Dieses Skript wurde von ... erstellt und als Open-SourceSoftware unter der GPL verçffentlicht. Mit E-Mail vom
+22. 6. 2019 rumte ... dem Klger zudem das Recht ein, das
+Skript auch rckwirkend nach den Grundstzen der MITLizenz zu verwenden. Die MIT-Lizenzbedingungenfolgen
+folgen anders als die GPL nicht dem Grundsatz, dass die
+Bearbeitung eines Werks wiederum unter dieselbe Lizenz
+wie das Ausgangswerk zu stellen ist (sog. Copyleft-Klausel). Die MIT-Lizenzbedingungen erlauben vielmehr eine
+uneingeschrnkte Benutzung, Bearbeitung und Unterlizenzierung unter beliebiger anderer Lizenz.
+
+§§ 69a, 69c Nr. 3, Nr. 4, § 97 Abs. 1 S. 2, S. 1 UrhG
+
+Mit E-Mail vom 29. 5. 2019 wandte sich der Beklagte zu 2
+im Namen der Beklagten zu 1 wie folgt an den Klger:
+
+Durch die Bearbeitung einer unter der GPL lizenzierten Open-Source-Software entsteht ein Bearbeiterurheberrecht. Hat der Bearbeiter die Bearbeitung im
+Widerspruch zur GPL nicht unter ebendieser weiterlizenziert, steht einem Dritten kein aus der GLP abgeleitetes Recht zur Verçffentlichung zu. (Leitsatz
+der Redaktion)
+
+„Sehr geehrter ..., mit etwas Erstaunen haben wir heute bei
+einem unserer Projekte feststellen mssen, dass Sie auch
+einer Teilverbreitung Ihres Wordpress-Themes explizit
+untersagen. Ihnen ist die GPL ein Begriff? Speziell diese
+Seite von WordPress hier: [...] Falls ja, frage ich mich, was
+dieser Hinweis in Ihrem Theme soll. Falls nein, drfen Sie
+sich gerne schon einmal darauf einstellen, dass wir auch Ihr
+
+272
+
+OLG Karlsruhe: Weiterverwendung bearbeiteter Open-Source-Software
+
+Theme auf github publishen werden. Mit der Bitte um
+Erklrung. [...]“
+Bei Github handelt es sich um eine Plattform, ber deren
+Server insbesondere Open-Source-Software auch als
+Quelltext (sog. source-code, d. h. als fr Menschen ohne
+Hilfsmittel lesbarer Programmiertext) bereitgestellt wird.
+Zum Upload von Software ist hierbei eine kostenlose
+Registrierung erforderlich. Ein Download ist fr jedermann ohne Registrierung mçglich.
+Mit Anwaltsschreiben vom 7. 6. 2019 forderte der Klger
+die Beklagten zur Abgabe einer strafbewehrten Unterlassungserklrung auf. Mit anwaltlichem Schreiben vom
+13. 6. 2019 wies der Beklagtenvertreter die Abmahnung
+zurck.
+Der Klger hat daraufhin eine einstweilige Verfgung
+beantragt. Mit außergerichtlichem Anwaltsschriftsatz
+vom 3. 7. 2019 teilten die Beklagten dem Klger mit, dass
+man ohne Anerkennung einer Rechtspflicht oder Prjudiz
+bereit sei, zuzusagen, dass die Beklagten das streitgegenstndliche Theme Dritten ber Github nicht zugnglich
+machen werden.
+Mit Schriftsatz vom 3. 7. 2019 hat der Klger den Verfgungsantrag fr erledigt erklrt. Dem haben die Beklagten widersprochen. Das LG hat in dem angefochtenen
+Urteil antragsgemß entschieden.
+Aus den Grnden
+II. Die zulssige Berufung bleibt in der Sache ohne Erfolg.
+[...]
+2. Zu Recht hat das LG die vom Klger begehrte Feststellung ausgesprochen. Entgegen der Auffassung der Berufung ist der ursprngliche Verfgungsantrag nicht nur
+zulssig, sondern auch begrndet gewesen und hat sich
+nach Rechtshngigkeit erledigt.
+a) Im Ergebnis zu Recht hat das LG einen ursprnglich
+bestehenden Unterlassungsanspruch des Klgers gegen die
+Beklagten gem. §§ 97 Abs. 1 S. 2, S. 1, 69a, 69c Nr. 3, Nr. 4
+UrhG angenommen.
+aa) Das LG ist von einem urheberrechtlichen Schutz des
+vom Klger bzw. in dessen Auftrag geschaffenen Programmcodes ausgegangen (§ 69a Abs. 3 UrhG). Die Berufung erinnert hiergegen nichts. Zweifel an dieser Einordung bestehen nicht.
+bb) Der Unterlassungsanspruch nach § 97 Abs. 1 UrhG ist
+neben den speziellen Rechtsbehelfen des § 69f UrhG zum
+Schutz urheberrechtlich geschtzter Computerprogramme
+anwendbar (vgl. Dreier/Schulze/Dreier, 6. Aufl., UrhG
+§ 69f Rn. 1 a. E. m. w. N.)
+cc) Der Klger ist fr den Unterlassungsanspruch aktivlegitimiert.
+(1) Zwar hat der Klger die Software (fortan: seine Software) nicht selbst geschaffen. Dass nach seinem Vortrag
+die von ihm beauftragten Programmierer die Software
+nach seinen Vorstellungen geschaffen haben, gengt fr
+die Begrndung eines schçpferischen Beitrags zu der Programmierung nicht ohne Weiteres. Denn Schutz genießt
+nicht die Konzeption eines Computerprogramms, sondern
+nur dessen konkrete Ausformung in Gestalt des konkreten
+Programmcodes. Einen weitergehenden Beitrag legt der
+Klger auch nicht dar. Er beruft sich vielmehr darauf, dass
+die Programmierer ihm die ausschließlichen Nutzungsrechte eingerumt haben. Dies reicht fr seine Aktivlegitimation aus.
+
+4/2021
+
+K &R
+
+(2) Mit dem LG kann fr die Aktivlegitimation des Klgers
+dahinstehen, ob der Programmcode eine Modifizierung
+bzw. ein sog. derivatives Programm der Open-SourceSoftware WordPress im Sinne der GPL (fortan: modifiziertes Programm) oder aber ein eigenstndiges Programm
+ist, wie der Klger meint.
+Allerdings spricht viel dafr, dass der Vortrag des Klgers,
+sein Theme verwende keinen Programmcode von WordPress, technisch zutreffend ist. Einer nheren Betrachtung,
+die unter Hinzuziehung sachverstndiger Hilfe erfolgen
+msste, bedarf es aber mit dem LG fr die Entscheidung
+des Streitfalls nicht.
+Ebenso kann im Streitfall dahinstehen, ob an einem unterstellt modifizierten Programm ein gemeinsames Urheberrecht der Programmierer des Klgers und der Urheber von
+WordPress entstanden ist, wie das LG meint.
+(a) Wird ein vorhandenes Programm schçpferisch weiterentwickelt, kann je nach den Umstnden des Einzelfalles
+ein Miturheberrecht des ursprnglichen Programmierers
+und des weiterentwickelnden Programmierers an dem modifizierten Programm als einheitlichem Werk entstehen
+oder es kann ein eigenes Urheberrecht des weiterentwickelnden Programmierers an den geschaffenen Weiterentwicklungen neben das Urheberrecht des ursprnglichen
+Programmierers am ursprnglichen Programm treten.
+Voraussetzungen fr eine Miturheberschaft ist eine einheitliche Schçpfung, die einen entsprechenden natrlichen
+Handlungswillen der beteiligten Urheber voraussetzt.
+Zwar ist bei zeitlich gestaffelten Beitrgen, wie sie hier
+in Rede stehen (Schaffung von WordPress durch deren
+ursprngliche Urheber, unterstellte Bearbeitung durch die
+Programmierer des Klgers), eine Miturheberschaft nicht
+ausgeschlossen; sie setzt jedoch voraus, dass jeder Beteiligte seinen (schçpferischen) Beitrag in Unterordnung unter die gemeinsame Gesamtidee erbracht hat. Fehlt es
+hieran, weil die spteren Ergnzungen und Verbesserungen vom Handlungswillen des ursprnglichen Programmierers nicht umfasst sind, ist eine Miturheberschaft aller
+beteiligten Urheber zu verneinen (vgl. BGH, GRUR 2005,
+860, 862/863 – Fash 2000). Hierfr kommt es nur auf den
+natrlichen Handlungswillen des ursprnglichen Programmierers im Zeitpunkt der Ergnzungen und Verbesserungen an. Eine sptere Willensnderung ist unerheblich.
+(b) Wren die Programmierer des Klgers neben den ursprnglichen Programmierern von WordPress Miturheber
+eines gemeinschaftlichen Programms, kçnnten sie dem
+Klger zwar kein ausschließliches Nutzungsrecht an dem
+gemeinschaftlichen Werk einrumen, denn das Recht der
+Verçffentlichung und der Verwertung des Werkes steht
+allen Miturhebern zur gesamten Hand zu (§ 8 Abs. 2 S. 1,
+1. HS UrhG). Daher kçnnen die Miturheber nur gemeinschaftlich eine ausschließliche Lizenz am gemeinsamen
+Werk erteilen.
+In der bertragung der ausschließlichen Nutzungsrechte
+durch die Programmierer des Klgers an ihrem Beitrag an
+den Klger liegt jedoch zumindest eine Ermchtigung zur
+Geltendmachung des Unterlassungsanspruchs, der jedem
+Miturheber unabhngig von den brigen Miturhebern gegen einen das gemeinsame Urheberrecht verletzenden
+Dritten zusteht (§ 8 Abs. 2 S. 3 UrhG). Eine solche Ermchtigung ist zulssig, zumal der Klger als Auftraggeber im Verhltnis zu seinen Programmierern ein schtzenswertes Interesse daran hat, Dritte von der Nutzung des
+beauftragten Werks ausschließen zu kçnnen. Ob einzelne
+
+K &R
+
+4/2021
+
+OLG Karlsruhe: Weiterverwendung bearbeiteter Open-Source-Software
+
+Miturheber Dritten (ausschließliche) Nutzungsrechte an
+ihrem Miturheberrecht einrumen kçnnen, ist hierfr unerheblich.
+Auf das gemeinsame Programm ist fr den hier in Rede
+stehenden Schutz im Inland deutsches Urheberrecht anwendbar. Dass das gemeinsame Programm dem deutschen
+Urheberschutz nicht zugnglich wre, ist nicht geltend
+gemacht und auch nicht ersichtlich. Ein prinzipieller
+Schutz zugunsten smtlicher Miturheber folgt jedenfalls
+aus § 120 Abs. 1 S. 2 UrhG. Es ist nicht dargetan und auch
+nicht ersichtlich, dass keiner der Miturheber die deutsche
+Staatsangehçrigkeit besße oder dem nicht zumindest
+gleichgestellt wre. Da das gemeinsame Programm in
+Deutschland erschienen ist, besteht zudem unabhngig
+von der Staatsangehçrigkeit der Miturheber ein Schutz
+nach § 121 Abs. 1 UrhG.
+(c) Wre die Weiterentwicklung durch die Programmierer
+des Klgers lediglich eine Bearbeitung ohne gemeinschaftlichen Handlungswillen mit den ursprnglichen Programmierern von WordPress, wre an dem modifizierten Programm kein gemeinschaftliches Urheberrecht der beiden
+Programmierergruppen entstanden und der Klger wre
+aufgrund der bertragung des ausschließlichen Nutzungsrechts an der Bearbeitung an ihn durch die Programmierer
+der Bearbeitung mit einem eigenen Unterlassungsanspruch
+aktivlegitimiert.
+In diesem Fall htten die Programmierer der Bearbeitung
+ein eigenes Bearbeiterurheberrecht an der Bearbeitung erworben (vgl. Dreier/Schulze/Dreier, 6. Aufl., UrhG § 69c
+Rn. 18). Dass der Bearbeitung das hierfr erforderliche,
+vom LG implizit angenommene eigenschçpferische Niveau
+nicht zukme, ist nicht geltend gemacht und nicht ersichtlich. Zwar bedarf die Nutzung eines unter § 69c Nr. 2 UrhG
+fallenden bearbeiteten Programms der Zustimmung sowohl
+des Inhabers der Rechte am Originalprogramm wie auch
+des Inhabers des Bearbeiterurheberrechts. Auch erwerben
+die Bearbeiter durch die Bearbeitung keine Rechte am
+Originalprogramm (vgl. Dreier/Schulze/Dreier, 6. Aufl.,
+UrhG § 69c Rn. 18). Dies steht indes ihren Rechten an der
+Bearbeitung nicht entgegen (§ 69c Nr. 2 S. 2 UrhG).
+Die Einrumung eines ausschließlichen Nutzungsrechts an
+der Bearbeitung durch deren Programmierer an den Klger
+ist ohne Mitwirkung der Urheber des Originalprogramms
+zulssig. Aufgrund des ausschließlichen Nutzungsrechts
+an der Bearbeitung kann der Klger Dritten deren Verwertung und Verçffentlichung untersagen.
+Aus den vorgenannten Grnden beurteilt sich das Bearbeiterurheberrecht ebenfalls nach deutschem Recht.
+(3) Der Klger hat seine Untersagungsrechte nicht verloren. Dies gilt wiederum unabhngig davon, ob an dem
+unterstellt modifizierten Programm ein gemeinschaftliches
+Urheberrecht der Programmierer mit den Programmierern
+von WordPress entstanden ist oder ob hinsichtlich der
+Bearbeitung ein eigenes Bearbeiterurheberrecht der Programmierer der Bearbeitung zu dem Urheberrecht der
+ursprnglichen Programmierer an Word-Press hinzugetreten ist. Weder der Klger noch seine Programmierer haben
+auf Rechte an dem (unterstellt) modifizierten Programm
+verzichtet oder ihre Rechte hieran sonst verloren.
+Da ein Verzicht die Wirkungen des deutschen Urheberrechts betrifft, ist unabhngig davon, welchem Recht die
+GPL unterliegen, fr die Beurteilung, ob ein Verzicht
+zulssig ist und unter welchen Voraussetzungen ein Verzicht vorliegt, deutsches Recht maßgeblich.
+
+273
+
+Nach dem maßgeblichen deutschen Recht ist der Verzicht
+auf das Urheberrecht als solches nicht mçglich (vgl.
+BeckOK UrhR/Spautz/Gçtting, 29. Ed. 15. 9. 2020, UrhG
+§ 29 Rn. 5; Dreier/Schulze/Schulze, 6. Aufl., UrhG § 29
+Rn. 10). Zwar kann ein Miturheber zugunsten der anderen
+Miturhebern auf seinen Anteil an den Verwertungsrechten
+verzichten mit der Folge, dass sein Anteil den anderen
+Miturhebern anwchst (§ 8 Abs. 4 UrhG). Außerdem mag
+ein Urheber auf einzelne Verwertungsrechte verzichten
+kçnnen, soweit er Nutzungsrechte einrumen kann (vgl.
+Schricker/Loewenheim/Ohly, UrhG, 6. Aufl., § 29 Rn. 18
+m. w. N.; in diese Richtung wohl auch BGHZ 129, 66, 72 =
+GRUR 1995, 673, 675 – Mauer-Bilder). Es ist aber nicht
+dargetan, dass die GPL einen solchen Verzicht auf das
+Urheberrecht oder Verwertungsrechte vorshe.
+Hierfr gengt weder, dass ein Bearbeiter ggf. verpflichtet
+wre, die Bearbeitung eines unter GPL lizenzierten Originalprogramms ebenfalls unter den GPL Bedingungen
+frei zu lizenzieren, noch, dass er bei einem Verstoß gegen
+diese Verpflichtung aus der GPL seine sich hieraus ergebenden Nutzungsrechte am Originalprogramm verliert.
+Hieraus lsst sich nicht mit der fr einen Verzicht erforderlichen Deutlichkeit entnehmen, dass der Bearbeiter
+einer Open-Source-Software auf eigene Rechte an einer
+Weiterentwicklung verzichtet.
+(4) Der Klger und seine Programmierer haben ihrer Rechte hinsichtlich des modifizierten Programms nicht dadurch
+verloren, wenn man unterstellt, dass sie gegen Bedingungen der GPL verstoßen und hierdurch ihre Rechte zur
+Nutzung von WordPress verloren haben.
+Der Verlust der sich aus der GPL ergebenden Nutzungsrechte im Falle eines Verstoßes gegen die Bedingungen der
+GPL betrifft nur die Nutzungsrechte an dem Originalprogramm, nicht auch die infolge der Bearbeitung beim Bearbeiter originr entstandene Rechte an dem modifizierten
+Programm. Selbst wenn infolgedessen auch eine Nutzung
+des modifizierten Programms durch den Klger im Verhltnis zu den Programmierern von WordPress nicht mehr
+rechtmßig wre, blieben hiervon seine Untersagungsrechte gegenber Dritten unberhrt. Ob der Klger gegen seine
+Pflichten aus der GPL verstoßen hat, bedarf daher insoweit
+keiner Betrachtung.
+dd) Die Beklagten haben kein Recht zur Verçffentlichung
+oder Verbreitung der Software des Klgers, selbst wenn
+die Programmierer des Klgers insoweit Miturheber neben
+den ursprnglichen Urhebern der Software WordPress wren. Fr die Annahme von Nutzungsrechten der Allgemeinheit an dem unterstellt modifizierten Programm fehlt
+es zumindest an der Zustimmung des Klgers oder seiner
+Programmierer.
+(1) Der Klger oder seine Programmierer haben der Einrumung von Nutzungsrechten an die Allgemeinheit nicht
+zugestimmt. Eine konkludente Zustimmung ergibt sich
+nicht aus der unterstellten Modifizierung der Software
+WordPress, die den GPL-Lizenzbedingungen unterliegt.
+(a) Zwar mag man den GPL-Bedingungen entnehmen,
+dass die Urheber des Originalprogramms mit dessen Lizenzierung unter GPL-Bedingungen zugleich ihre ggf.
+erforderliche Zustimmung zur Lizenzierung einer Bearbeitung zu denselben Bedingungen erteilen, denn die GPLBedingungen sehen vor, dass die Nutzungsrechte des Bearbeiters an dem Originalprogramm dadurch bedingt sind,
+dass er seine Bearbeitung ebenfalls kostenlos unter GPLBedingungen lizenziert. Die Zulssigkeit der Nutzung der
+
+274
+
+OLG Karlsruhe: Weiterverwendung bearbeiteter Open-Source-Software
+
+Bearbeitung durch die Allgemeinheit zu GPL-Bedingungen setzt indes, soweit sich die Rechte der Urheber am
+Originalprogramm auf die Bearbeitung erstrecken, zustzlich deren Zustimmung voraus, die naheliegenderweise
+bereits in der ursprnglichen Zustimmung zur Bearbeitung
+des Originalprogramms gesehen werden kann.
+(b) Aus der genannten Bedingung fr den Genuss von
+Nutzungsrechten am Originalprogramm kann aber nicht
+abgeleitet werden, dass der Bearbeiter bereits durch die
+Bearbeitung des Originalprogramms eine Lizenz an der
+Bearbeitung nach GPL-Bedingungen erteilt bzw. einer
+solchen zustimmt.
+Wiederum kann dahinstehen, nach welchem nationalen
+Recht sich die GPL-Bedingungen beurteilen, denn die Anforderungen, die erfllt sein mssen, um eine Zustimmung
+zur Verçffentlichung oder Verwertung anzunehmen, beurteilen sich nach dem betroffenen deutschen Urheberrecht.
+Daher sind an die Annahme einer konkludenten Zustimmung zur Einrumung von Nutzungsrechten keine geringen Anforderungen zu stellen. Hierfr gengt der Umstand, dass die Rechte des Bearbeiters zur Nutzung des
+Originalprogramms dadurch bedingt sind, dass er die Bearbeitung ebenfalls der Allgemeinheit unter GPL-Bedingungen zur Verfgung stellt, nicht. Lge hierin bereits eine
+Rechteeinrumung, bedrfte es der Bedingung nicht.
+(2) Eine Einrumung von Nutzungsrechten am unterstellt
+modifizierten Programm zugunsten der Allgemeinheit
+durch die Urheber des Originalprogramms gengt fr die
+Zulssigkeit der Verçffentlichung und Verwertung des
+modifizierten Programms durch Dritte nicht.
+(a) Fr den Fall eines eigenen Bearbeiterurheberrechts der
+Programmierer des Klgers folgt dies daraus, dass die
+Urheber des Originalprogramms keine originren Rechte
+an der Bearbeitung selbst haben. Dass ein Bearbeiter den
+Urhebern des Originalprogramms aufgrund der GPL Nutzungsrechte mit dem Recht der Unterlizenzierung an der
+Bearbeitung eingerumt htte, ist nicht geltend gemacht
+und auch nicht ersichtlich.
+(b) Fr den Fall eines gemeinschaftlichen Urheberrechts
+der Programmierer des Klgers und der Programmierer
+von WordPress am modifizierten Programm folgt nichts
+Anderes.
+Das Recht zur Verçffentlichung und Verwertung eines
+gemeinschaftlichen Werks steht den Miturhebern zur gesamten Hand zu, § 8 Abs. 2 S. 1 1. HS UrhG zu. Daher ist
+fr die Verçffentlichung und Verwertung des Werkes im
+Innen- wie im Außenverhltnis grundstzlich die Einwilligung aller Miturheber erforderlich (vgl. BGHZ 193, 49 =
+GRUR 2012, 1022 Rn. 18 – Kommunikationsdesigner
+m. w. N.; Loewenheim, Handbuch des Urheberrechts,
+3. Aufl., § 11 Rn. 9 m. w. N.; Dreier/Schulze/Schulze,
+6. Aufl., UrhG § 8 Rn. 16 m. w. N.).
+Soweit fr andere Gesamthandsgemeinschaften vertreten
+wird, dass die Mitinhabermehrheit in den Grenzen des
+§ 745 Abs. 2 und Abs. 3 BGB ohne Zustimmung der Minderheit kraft Mehrheitsbeschluss mit Wirkung fr alle Mitinhaber im Außenverhltnis Dritten Nutzungsrechte am
+Gegenstand der Gemeinschaft einrumen bzw. Verfgungen ber ihn treffen kann (vgl. Palandt. BGB, 80. Aufl.
+§ 745 Rn. 2, 4), sind diese Erwgungen jedenfalls auf das
+Urheberrecht aufgrund des persçnlichkeitsrechtlichen Einschlags nicht zu bertragen. Dies gilt auch mit Blick auf
+den urheberrechtlichen Schutz von Computerprogrammen.
+Zwar mag dort der Investitionsschutz im Vordergrund
+stehen, und es mçgen Computerprogramme eher technisch
+
+4/2021
+
+K &R
+
+funktionaler Natur sein, weshalb die Einordnung des Programmschutzes ins Urheberrecht mitunter kritisiert wird
+(vgl. hierzu etwa Dreier/Schulze/Dreier, 6. Aufl., UrhG
+§ 69a Rn. 1 f.). Dies ndert aber nichts daran, dass sich
+der Gesetzgeber fr einen urheberrechtlichen Schutz entschieden hat. Folge dieser gesetzgeberischen Entscheidung ist einerseits, dass nur die Form als Ergebnis einer
+eigenen geistigen Schçpfung ihres Urhebers, nicht hingegen der Inhalt oder die Funktionalitt des Programms
+geschtzt werden (vgl. etwa Dreier/Schulze/Dreier,
+6. Aufl. UrhG § 69a Rn. 2). Der hierdurch zugleich vermittelte persçnlichkeitsrechtliche Einschlag steht andererseits einer Abweichung von dem Grundsatz entgegen, dass
+alle Urheber einer Verçffentlichung und Verwertung des
+Computerprogramms zustimmen mssen.
+Zwar mag es denkbar sein, dass ein Miturheber Dritten
+Nutzungsrechte an seinem Anteil am gemeinschaftlichen
+Recht ohne Mitwirkung der brigen Miturheber einrumen
+kann. Daher ist es nicht ausgeschlossen, dass die Urheber
+von WordPress durch die GPL-Lizenzierungen der Allgemeinheit zugleich Nutzungsrechte an ihrem Miturheberanteil an einer spteren Modifizierung ihres Originalprogramms durch andere eingerumt haben, soweit ihnen
+hieran Miturheberrechte zustehen. Hieraus ergibt sich aber
+kein Recht des Dritten zur Verçffentlichung und Verwertung des gemeinsamen Werks; weil dem Miturheber ein
+solches Recht ebenfalls nicht ohne Zustimmung der brigen Miturheber zusteht.
+(3) Die Zustimmung ist auch sonst nicht entbehrlich. Eine
+Entbehrlichkeit ergibt sich nicht aus einer etwaigen Verpflichtung zur Zustimmung gegenber den Urhebern von
+WordPress, die WordPress unter GPL-Bedingungen lizenziert haben.
+(a) Es kann dahinstehen, ob ein Bearbeiter gegenber den
+Urhebern des Originalprogramms nach den GPL verpflichtet ist zuzustimmen, dass der Allgemeinheit Nutzungsrechte an der Bearbeitung bzw. dem hierdurch entstandenen gemeinsamen Werk eingerumt werden.
+Zwar ist der Bearbeiter aufgrund der oben erçrterten Bedingung gehalten, seine Bearbeitung wiederum unter der
+GPL als Open-Source der Allgemeinheit frei zur Verfgung zu stellen (sog. Copyleft). Ob aus der Bedingung
+hingegen eine Verpflichtung zur Zustimmung gegenber
+den ursprnglichen Urhebern folgt, erscheint zweifelhaft,
+denn nach dieser Bedingung fhrt ein Verstoß des Bearbeiters gegen das Copyleft unmittelbar nur dazu, dass er
+das Originalprogramm und unter den Voraussetzungen des
+§ 63c Nr. 2 UrhG auch die Bearbeitung nicht nutzen darf.
+(b) Jedenfalls wrde eine etwaige Verpflichtung des Bearbeiters gegenber den Urhebern des Originalprogramms
+Dritten keine Verçffentlichungs- oder Verwertungsrechte
+an der Bearbeitung bzw. dem gemeinsamen Werk verschaffen.
+Die fr die Erfllung einer solchen Verpflichtung erforderlichen Erklrungen der Bearbeiter enthalten die GPL
+wie ausgefhrt nicht.
+Fhrte die bloße Verpflichtung gleichwohl zu Verçffentlichungs- und Verwertungsrechten der Allgemeinheit, bedrfte es wiederum der Bedingung nicht, welche die dem
+Bearbeiter eingerumten Nutzungsrechte am Originalprogramm davon abhngig macht, dass er der Allgemeinheit
+Nutzungsrechte an dem bearbeiteten Programm unter
+GPL-Bedingungen einrumt.
+Ob eine fehlende Zustimmung eines Miturhebers gegenber den brigen nach §§ 242, 262 BGB unbeachtlich wre
+
+K &R
+
+4/2021
+
+(vgl. BeckOK UrhR/Ahlberg, 29. Ed. 20. 4. 2018, UrhG
+§ 8 Rn. 32) und sich auch Dritte hierauf mit Erfolg berufen
+kçnnten, bedarf daher keiner allgemeinen Beantwortung.
+ee) Die Durchsetzung eines Unterlassungsanspruchs ist
+auch nicht treuwidrig, selbst wenn der Klger und seine
+Programmierer nach den GPL-Bedingungen gehalten wren, der Allgemeinheit Nutzungsrechte an dem unterstellt
+modifizierten Programm unter GPL-Bedingungen einzurumen.
+(1) Ein etwaiger Verstoß gegen eine Treuepflicht bestnde
+nur gegenber den Urhebern des Originalprogramms, die
+das Originalprogramm unter GPL-Bedingungen lizenziert
+und eine Bearbeitung erlaubt haben und dabei die Erwartung
+gehabt haben mçgen, dass der Allgemeinheit an der Bearbeitung ebenfalls Nutzungsrechte zu GPL-Bedingungen
+eingerumt werden. Dritte kçnnten hieraus nichts ableiten.
+(2) Unabhngig davon liegt darin, dass ein Bearbeiter eines
+unter GPL lizenzierten Programms das bearbeitete Programm nicht unterdiesen Bedingungen der Allgemeinheit
+zur Verfgung stellt, kein treuwidriges Verhalten gegenber
+den Urhebern des Ursprungsprogramms. Ob ein treuwidriges Verhalten vorliegt, beurteilt sich nach den Gesamtumstnden. Zu bercksichtigen sind dabei insbesondere zwischen den Beteiligten bestehende Vereinbarungen. Wie bereits ausgefhrt, fhrt der Umstand, dass der Bearbeiter das
+bearbeitete Programm der Allgemeinheit nicht unter GPLBedingungen zur Verfgung stellt, nach den GPL-Bedingungen nur dazu, dass er die Nutzungsrechte an dem Ursprungsprogramm verliert. Ein Rechtsverstoß lge dann
+allein in einer etwaigen Weiternutzung des Ursprungsprogramms und (bei Vorliegen der Voraussetzungen des § 69c
+Nr. 2 UrhG) der Bearbeitung, nicht jedoch in dem Ausschluss Dritter von der Nutzung der Bearbeitung. Eine
+Durchsetzung des Verbietungsrechts gegenber Dritten begrndet vor diesem Hintergrund keinen Verstoß gegen Treu
+und Glauben und auch keinen Rechtsmissbrauch.
+ff) Mit zutreffenden Erwgungen hat das LG eine Erstbegehungsgefahr bejaht. [...]
+b) Ebenfalls zu Recht hat das LG einen Verfgungsgrund
+bejaht. Auf die zutreffenden Erwgungen wird verwiesen.
+[...]
+Hinweis der Redaktion:
+Die Entscheidung wurde eingesandt von RA Christian Galetzka, LL.M.,
+Wrzburg.
+
+Produktinformationsblatt: Wettbewerbsverstoß gegen TK-TransparenzVO durch
+Zusatzinformationen
+OLG Kçln, Urteil vom 26. 2. 2021 – 6 U 85/20
+ECLI:DE:OLGK:2021:0226.6U85.20.00
+Verfahrensgang: LG Bonn, 2. 7. 2020 – 14 O 20/19
+
+§ 1 TK-TransparenzVO; § 45n TKG; § 3a UWG
+1. Die vorvertragliche Informationspflicht in § 45n
+TKG mit § 1 der TK-Transparenzverordnung ist
+Marktverhaltensregel im Sinne des § 3a UWG. Ihre
+Durchsetzung ber das UWG ist nicht durch die
+RL 2005/29/EG gesperrt, zumal auch die in Art. 7
+
+Powered by TCPDF (www.tcpdf.org)
+
+OLG Kçln: Produktinformationsblatt
+
+275
+
+Abs. 5 RL 2005/29/EG angesprochenen unionsrechtlichen Informationspflichten als „nicht erschçpfend“
+bezeichnet werden.
+2. Wenn der Gesetzgeber Informationsanforderungen
+standardisiert und dadurch begrenzt, verstoßen zustzliche Informationen gegen das gesetzgeberische Anliegen, gerade durch Verknappung konkurrierende Angebote vergleichbar zu machen. Ein Verstoß gegen die
+TK-Transparenzverordnung scheidet daher nicht bereits deswegen aus, weil in einem Produktionsinformationsblatt zustzliche und mçglicherweise auch zutreffende Informationen durch den Anbieter angegeben
+werden. (Leitstze des Gerichts)
+Sachverhalt
+Der Klger ist eine qualifizierte Einrichtung nach § 8
+Abs. 3 Nr. 3 UWG, die Beklagte bietet Telekommunikationsanschlsse mit Internetzugang an. Bei solchen Zugangsdiensten lsst sich nach dem insoweit unstreitigen
+Vorbringen nicht stets gewhrleisten, dass die standardmßige Zugangsgeschwindigkeit auch fr jeden individuellen Kundenanschluss erbracht werden kann, weil manche Internetzugangsdienstleister – so auch die Beklagte –
+„auf der letzten Meile“, d. h. in dem Bereich, der unmittelbar zum Hausanschluss fhrt, Kupferdoppeladerkabel verwenden, welche die angelieferte Datengeschwindigkeit je
+nach Entfernung zur Vermittlungsstelle beeinflussen kçnnen und somit – bei zu langem Abstand – individuelle
+Bandbreitenvereinbarungen erforderlich machen kçnnen.
+Die Parteien streiten ber die Frage, ob die Angaben in von
+der Beklagten fr Internetanschlsse bereitgestellten Produktinformationsbltter (PIB) hinreichend transparent
+sind. Die streitgegenstndlichen PIB ber die Tarife Magenta Zuhause S, M und XL enthalten neben den Standardangaben auch Angaben ber eine „Rckfalloption“,
+die zustzliche Datenbertragungsraten „auf Kundenwunsch“ bietet, „wenn die Standard-Datenbertragungsraten nicht zur Verfgung stehen“.
+Der Klger hlt diese Zusatzangaben fr nicht rechtskonform. Er hat gemeint, dass die TK-Transparenzverordnung
+vorschreibe, dass das PIB ausschließlich die in § 1 Abs. 2
+TK-TransparenzVO angesprochenen Standardangaben enthalten drfe. Indem die Beklagte in ihrem PIB in der Verordnung nicht angesprochene zustzliche Angaben ber
+eine Rckfalloption nach Kundenwunsch bereitstelle, gehe
+sie ber diese Angaben hinaus und kommuniziere damit
+unklar. Der Klger hat die Beklagte vorgerichtlich abgemahnt und hierfr Erstattung der Kosten verlangt. Das LG
+hat die Klage fr zulssig und begrndet gehalten. Gegen
+dieses Urteil richtet sich die Berufung der Beklagten.
+Aus den Grnden
+II. Die zulssige Berufung ist unbegrndet.
+1. Die Unterlassungsklage ist zulssig und begrndet. [...]
+b) Der Unterlassungsanspruch ist gem. §§ 8 Abs. 1, Abs. 3
+Nr. 3; 3 Abs. 1; 3a UWG i. V. m. § 1 der TK-Transparenzverordnung begrndet.
+aa) Zwar weist die Beklagte zutreffend darauf hin, dass die
+UGP-Richtlinie im Verbraucherschutzbereich grundstzlich abschließende Vorgaben macht, allerdings gilt dies
+nur fr den Anwendungsbereich der Richtlinie, zu dem
+vorvertragliche und vertragliche Informationspflichten
+nicht gehçren (Art. 3 Abs. 2 UGP-RL). § 2 der TK-Transparenzverordnung stellt klar, dass „der Verbraucher vor
+
+

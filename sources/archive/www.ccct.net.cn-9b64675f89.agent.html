@@ -1,0 +1,560 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<base target="_blank" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>案例|一起软件著作权纠纷厘清开源使用规则 - 版权资讯 - 湖北省版权保护与服务网</title>
+
+<meta name="keywords" content="湖北省版权保护与服务网,湖北省版权保护中心,湖北省版权登记,湖北版权登记">
+
+<meta name="description" content="本案是一起涉开源软件的典型案例，开创性地确立了此类争议的处理规则，不仅明晰了类案的审理思路">
+
+<link rel="shortcut Icon" href="/favicon.ico"/> 
+
+<link href="//www.ccct.net.cn//statics/css/index.css" rel="stylesheet" type="text/css" />
+
+<script type="text/javascript" src="//www.ccct.net.cn//statics/js/jquery.min.js"></script>
+
+<script type="text/javascript" src="//www.ccct.net.cn//statics/js/jquery.litenav.js"></script>
+ 
+<script type="text/javascript" src="//www.ccct.net.cn//statics/js/jquery.slides.min.js"></script>
+<script type="text/javascript">
+
+  function onSearch()
+
+  {
+
+	 var v=$("#searchkw");
+
+	 
+
+	 if(v.val()=='' || v.val()=='请输入文章的关键字')
+
+	 { 
+
+	     alert("搜索内容不能为空！");
+
+		 v.focus();
+
+		 return false;
+
+     }
+
+	 else
+
+	   window.location.href="/search.html?q="+v.val();
+
+	 //  return false;
+
+	 
+
+  }
+
+  </script>
+    <style>
+        .w {
+            margin: 0;
+            padding: 0;
+        }
+        body,
+        .w {
+            font-size: 14px;
+            font-family: 'Microsoft Yahei', '微软雅黑', 'Simsun', '宋体', 'Arial', sans-serif;
+        }
+        .w img {
+            border: 0;
+        }
+        .w a {
+            color: #fff;
+            text-decoration: none;
+            outline: none;
+        }
+        .w ol,
+        .w ul,
+        .w li {
+            list-style: none;
+        }
+        .w .head-nav {
+            width: 100%;
+            height: 40px;
+            background: #0252A3;
+        }
+        .w .head-nav-con {
+            width: 1200px;
+            height: 60px;
+            margin: auto;
+        }
+        .w .head-nav-con ul li {
+            width: 90px;
+            float: left;
+            font-size: 16px;
+            text-align: center;
+            z-index: 99;
+        }
+        .w .head-nav-con ul .hover-v:hover {
+            background: #2D70AF;
+        }
+        .w .head-nav-con ul a {
+            display: block;
+            text-decoration: none;
+            text-align: center;
+            line-height: 40px;
+            color: white;
+        }
+        .w .head-nav-con .drop-down {
+            position: relative;
+        }
+        .w .head-nav-con .drop-down-content {
+            padding: 0;
+            display: none;
+            position: absolute;
+            z-index: 1;
+            background: #0252A3;
+        }
+        .w .head-nav-con .drop-down-content li:hover > a {
+            background-color: #2D70AF;
+        }
+        .w .head-nav-con .drop-down:hover .drop-down-content {
+            display: block;
+        }
+        .w .head-nav-con .drop-down-2 {
+            position: relative;
+        }
+        .w .head-nav-con .drop-down-content-2 {
+            padding: 0;
+            display: none;
+            position: absolute;
+            z-index: 1;
+            background-color: #007130;
+            right: -170px;
+            top: 0;
+        }
+        .w .head-nav-con .drop-down-content-2 > li {
+            float: none;
+            background-color: #007130;
+        }
+        .w .head-nav-con .drop-down-content-2 li:hover a {
+            background-color: #ff9c01;
+        }
+        .w .head-nav-con .drop-down-2:hover .drop-down-content-2 {
+            display: block;
+        }
+        .w .search_input {
+            outline-style: none;
+            border: 1.6px solid white;
+            border-radius: 3px 0 0 3px;
+            padding: 13px 14px;
+            width: 140px;
+            font-size: 14px;
+            font-weight: 200;
+            height: 1px;
+            color: white;
+            font-family: "Microsoft soft";
+            background-color: #0252A3;
+        }
+        .w .search_input:focus{
+            border-color: #66afe9;
+            outline: 0;
+            -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6);
+            box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6)
+        }
+        .w .search_input::placeholder{
+            color:#ccc;
+        }
+
+
+        .bar6-input-s form {
+            position: relative !important;
+            width: 300px !important;
+            margin: 0 auto !important;
+        }
+
+       .bar6-input-s input, button {
+            border: none !important;
+            outline: none !important;
+        }
+
+        .bar6-input-s input {
+            width: 64% !important;
+            height: 25px !important;
+            padding-left: 13px !important;
+            margin-top: 6px !important;
+            font-size: 13px !important;
+        }
+
+        .bar6-input-s button {
+            height: 29px !important;
+            width: 42px !important;
+            cursor: pointer !important;
+            position: absolute !important;
+            margin-top: 6px !important;
+        }
+
+        /*搜索框6*/
+        .bar6-input-s {background: #0252A3 !important;}
+        .bar6-input-s input {
+            border: 1.8px solid white !important;
+            border-radius: 5px !important;
+            background: transparent !important;
+            top: 0 !important;
+            right: 0 !important;
+            color: #fff !important;
+        }
+        .bar6-input-s button {
+            background: white !important;
+            border-radius: 0 5px 5px 0 !important;
+            width: 44px !important;
+            top: 1px !important;
+            right: 44px !important;
+        }
+        .bar6-input-s button:before {
+            content: "搜索" !important;
+            font-size: 13px !important;
+            color: #2D70AF !important;
+        }
+
+        .bar6-input-s  input:focus{
+            border-color: #66afe9 !important;
+            outline: 0 !important;
+            -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6) !important;
+            box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 8px rgba(102,175,233,.6) !important;
+        }
+        .bar6-input-s input::placeholder{
+            color:#ccc !important;
+        }
+
+    </style>
+</head>
+
+
+
+<body>
+
+
+
+<div id="header">
+
+   <div class="main">
+
+       
+
+       <div class="logo"><a href="/"><img src="//www.ccct.net.cn//statics/images//logo.png" border="0"></a></div>
+
+       <!--end logo-->
+ 
+   </div>
+
+    <!--main-->
+
+    <div class="clear"></div>
+
+ 
+
+ 
+
+</div>
+
+<!-- end header-->
+
+<!--  <div class="blank1"></div>-->
+
+  <div class="search">
+
+<div class="main">
+
+    <div class="w">
+
+<!--        <span class="ss_welcome">您好！欢迎光临 <a href="/" class="cBlue">湖北省版权保护与服务网！</a></span>-->
+
+<!--        <div id="Clock" align="center" class="ss_content" style="font-size: 12px; color: #000000">-->
+
+<!--<script type="text/javascript">document.write(new Date().getFullYear()+'年'+(new Date().getMonth()+1)+'月'+new Date().getDate()+'日 星期'+'日一二三四五六'.charAt(new Date().getDay()))</script>-->
+
+
+
+<!--		</div>-->
+
+<!--		<div class="ss_weather">-->
+
+<!--        <iframe  width="280" scrolling="no" height="25" frameborder="0" allowtransparency="true" src="http://i.tianqi.com/index.php?c=code&id=1&icon=1&wind=0&num=1&site=12">-->
+
+<!--        </iframe>-->
+
+<!--	 -->
+
+<!--		</div>-->
+        <div class="head-nav">
+            <div class="head-nav-con clearFloat">
+                <ul class="head-nav-con-ul">
+                    <li class="hover-v"><a href="//www.ccct.net.cn//">首页</a></li>
+                    <li class="drop-down hover-v "><a href="#">版权登记</a>
+                        <ul class="drop-down-content">
+                            <li class="hover-v"><a href="http://zwfw.hubei.gov.cn/webview/bszn/bsznpage.html?transactCode=11420000777570977B200073900100001&taskType=07">作品登记</a></li>
+                            <li class="hover-v"><a href="http://cp.ccct.net.cn/web/copreg">合同备案</a></li>
+                           <!-- <li class="hover-v"><a href="https://cnpkp.ccct.net.cn">数字作品</a></li> -->
+                            <li class="hover-v"><a href="http://cp.ccct.net.cn/web/register">登记指南</a></li>
+                            <!--<li class="hover-v"><a href="//www.ccct.net.cn//html/bqgg/">登记公告</a></li>-->
+                        </ul>
+                    </li>
+<!--                    <li class="hover-v"><a href="http://cp.ccct.net.cn/web/register">登记公告</a></li>-->
+	          <!--<li class="hover-v"><a href="https://cnpkp.ccct.net.cn">数字版权</a></li>--> 
+                   <li class="hover-v"><a href="//www.ccct.net.cn//html/bqzx/">版权资讯</a></li>
+                   <li  class="hover-v"><a href="//www.ccct.net.cn//html/zcfg/">政策法规</a></li>
+                    <li class="hover-v"><a href="//www.ccct.net.cn//html/bqgg/">通知公告</a></li>
+                    <!--<li class="hover-v"><a href="//www.ccct.net.cn//html/bqhd/bqhd">版权活动</a></li>-->
+                    <li class="hover-v"><a href="//www.ccct.net.cn//html/bqzs/">版权展示</a></li>
+                    <!--<li class="hover-v"><a href="//www.ccct.net.cn//html/sfzc/">示范之窗</a></li>-->
+                    <li class="drop-down hover-v "><a href="#">更多</a>
+                        <ul class="drop-down-content">
+                           <!-- <li  class="hover-v"><a href="//www.ccct.net.cn//html/zcfg/">政策法规</a></li>-->
+                            <li  class="hover-v"><a href="//www.ccct.net.cn//html/bqzhis/">版权知识</a></li>
+                            <li  class="hover-v"><a href="//www.ccct.net.cn//html/bqfw/">版权服务</a></li>
+                        </ul>
+                    </li>
+                    <li style="float:right; width:340px; margin-right:34px; ">
+                        <div class="bar6-input-s">
+                           <form style="position: relative;width: 300px;margin: 0 auto;" onsubmit="return false;">
+                                <input  size="15" maxlength="50" placeholder="请输入文章关键字!" value="" onfocus="javascript:if(this.value=='请输入文章的关键字')this.value='';" id="searchkw" name="title" type="text">
+                                <button value="搜索"  type="button"  onclick="javascript:return onSearch();">
+                           </form>
+                        </div>
+<!--                      <input class="search_input" size="15" maxlength="50" placeholder="请输入文章关键字!" value="" onfocus="javascript:if(this.value=='请输入文章的关键字')this.value='';" id="searchkw" name="title" type="text"><input value="搜索" class="ss_ok" type="submit"  onclick="javascript:return onSearch();">-->
+
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+    </div>
+
+</div>
+
+</div>
+
+    <div class="blank1"></div>
+
+
+
+ 
+
+
+
+<div class="main">
+   <div class="main_left">
+
+      <div  class="nav_box">
+
+		<div class="nav_title"><span class="nav_sign">
+        
+          版权资讯        </span> </div>
+
+            <div  class="nav_menu">
+
+            <ul>
+
+            
+             <li><a href="http://www.ccct.net.cn/html/bqzx/"   class="current" >版权资讯</a></li>
+            
+                        </ul>
+
+            </div>
+
+
+
+	</div>
+
+    
+
+    <div class="blank10"></div>
+
+       <div class="des">
+<div class="tit">湖北省宣传事业发展中心</div>
+<div class="con">
+  <p style="text-indent:2em;">
+     湖北省宣传事业发展中心是以原湖北省版权保护中心为基础、整合相关公益服务职责而组建的公益一类事业单位，是中共湖北省委宣传部指定的省内唯一作品登记机构。主要职责为：承担出版物审读、版权保护、出版产品质量检测、电影专项资金管理以及新闻出版业行政审批等方面的辅助性专业性技术性服务职责。</p>
+      <p style="text-indent:2em;">
+     湖北省宣传事业发展中心将以创新、务实、专业的精神，竭诚为社会各界提供权威、优质、高效的服务。
+    </p>
+</div>
+<div class="mo">
+ 
+</div>
+</div>
+
+    
+
+    
+
+        <div class="blank3"></div>
+
+   </div>
+
+   
+
+   
+
+   <div class="main_right">
+
+<div class="current_location"><ul><li class="current_location_1">当前位置：<a href="/">首页</a> &gt; <a href="http://www.ccct.net.cn/html/bqzx/">版权资讯</a> > <a>正文</a></ul></div>
+
+<div class="sublanmu_box">
+
+<div class="sublanmu_content sublanmu_content_introduct">
+
+
+
+ <div class="articleinfor" id="articleinfor">
+
+<ul>
+
+<li class="title"><h1>案例|一起软件著作权纠纷厘清开源使用规则</h1></li>
+
+<li class="info">
+
+发布日期：2026-08-14&nbsp;&nbsp;
+
+ &nbsp;&nbsp;&nbsp;&nbsp;来源：<span>中国新闻出版广电报 记者  黄琳 </span>&nbsp; 
+
+</li>
+
+</ul>
+
+<div class="content" id="Content">
+
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　近日，江苏省知识产权十大典型案件发布，上海卓某网络科技有限公司与江阴摩某口腔医院有限公司侵害计算机软件著作权纠纷案入选。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　本案是一起涉开源软件的典型案例，开创性地确立了此类争议的处理规则，不仅明晰了类案的审理思路，也为进一步推动开源产业规范发展，构建健康有序的开源生态提供了明确的司法指引。</span></div>
+<div>&nbsp;</div>
+<div><strong><span style="font-size:18px;"><span style="font-family:微软雅黑;">　　案件溯源：商用建站引发版权纠纷</span></span></strong></div>
+<div>&nbsp;</div>
+<div><span style="font-size:18px;"><span style="font-family:微软雅黑;">　　当前，PHP 开源内容管理系统（CMS）广泛应用于企事业单位官网搭建，是数字出版、线上宣传的基础工具。DedeCMS（织梦CMS）凭借简易开发特性，长期占据国内中小建站市场主流份额，伴随而来的开源协议适用、商用授权、著作人格权纠纷逐年递增。</span></span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　江苏省高级人民法院日前判决了一起侵害计算机软件著作权纠纷案，针对开源软件多层法律关系作出清晰界定，为数字软件领域知识产权保护提供重要司法指引。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　本案原告上海卓某网络科技有限公司系DedeCMSV5.7-sp1版本的完整著作权主体。2007年，软件原始开发者完成初代程序后，将全部著作财产权、人身权转让至该企业并完成国家软件著作权变更登记。后续V5.5至V5.7系列迭代版本，均由企业全职研发团队完成，核心开发人员薪资、社保、研发设备、官方域名论坛均由公司统一提供，依据《计算机软件保护条例》相关规定，案涉软件属于法人特殊职务作品，著作权完整归属卓某公司。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　该公司对外明确区分软件使用规则：个人、非公益性非营利网站可无偿使用；企事业单位、经营性商业网站须缴纳5800元单站商用授权费。同时，软件安装许可协议设定署名义务，要求所有基于该程序搭建的网站主页保留官方版权链接，以此维护软件创作者署名权益。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　被告江阴摩某口腔医院有限公司运营经营性企业官网，用于医疗业务宣传、客户咨询等商业经营活动，完整部署DedeCMSV5.7-sp1程序。经电子数据公证，网站内页多处留存程序自带版权标注，但首页完全移除官方要求的版权链接，且自上线之日起未向权利人支付任何商用授权费用。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　卓某公司取证后诉至无锡市中级人民法院，主张赔偿授权费、公证费、律师费合计14500元，并要求被告登报消除影响。无锡市中级人民法院一审审理认为，软件内置Sphinx检索开源代码，整套程序构成GPL协议（GNU通用公共许可协议）项下衍生作品，终端经营者可免费商用，仅认定被告删除主页标识侵害署名权，综合双方过错酌定赔偿经济损失及合理开支共计800元，判令被告官网刊载30日赔礼道歉声明。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　原、被告均不服一审裁判，分别提起上诉，案件移送江苏省高级人民法院二审审理。</span></div>
+<div>&nbsp;</div>
+<div><strong><span style="font-size:18px;"><span style="font-family:微软雅黑;">　　争议焦点：开源规则牵动权责认定</span></span></strong></div>
+<div>&nbsp;</div>
+<div><span style="font-size:18px;"><span style="font-family:微软雅黑;">　　案件一、二审审理过程中，双方围绕软件权属、GPL协议约束力、许可条款效力、赔偿裁量权四大核心问题展开激烈辩论，分歧直指当前数字软件行业普遍存在的认知误区。</span></span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　其一，软件权属认定争议。被告江阴摩某口腔医院辩称DedeCMS为网络社区集体协作开发开源软件，大量网友参与代码编写，仅凭著作权登记无法确认原告为唯一权利人，软件署名标注的&ldquo;上海织梦信息科技有限公司&rdquo;并未实际注册，原告主体资格存疑。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　原告卓某公司提交著作权转让协议、公证文书、研发人员用工记录、工资社保凭证、多年版本发布存档等完整证据链，证明社区用户仅提供使用建议，未参与核心代码创作，全部迭代成果归属企业法人。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　其二，GPL协议适用分歧。江阴摩某口腔医院主张软件内置sphinxclient. class.php文件受GPLv2约束，整套程序属于开源衍生作品，企业无需支付商用授权费；Sphinx官方后续已将对应API代码协议调整为LGPL宽松协议，旧版GPL规则不应继续适用。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　卓某公司则提出，该文件仅为独立通信API接口，可单独删除、关闭检索功能不影响主程序运行，不属于强制绑定的库文件，不触发GPL&ldquo;传染性&rdquo;规则，GPL协议仅约束原告与上游开源作者，不能作为终端使用者拒绝授权的抗辩依据。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　其三，主页版权条款效力之争。被告提出强制首页添加官网链接属于加重用户责任的格式条款，与GPL协议禁止额外限制的规则相冲突，应属无效广告条款。卓某公司抗辩，该条款仅要求网站主页标注创作来源，未强制全渠道广告标注，是著作权人行使署名权的合法方式，契合GPLv3协议允许保留创作印记的附加条款规定。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　其四，赔偿金额裁量矛盾。卓某公司主张软件盗版使用规模较大，被告应全额承担14500元维权损失；被告则提出卓某公司长期以&ldquo;开源免费&rdquo;对外宣传，依托捐赠通道诱导用户下载，全国批量提起同类诉讼，属于刻意制造维权陷阱，占用司法公共资源，不应支持高额赔偿诉求。</span></div>
+<div>&nbsp;</div>
+<div><strong><span style="font-size:18px;"><span style="font-family:微软雅黑;">　　终审裁判：厘清边界平衡共享与保护</span></span></strong></div>
+<div>&nbsp;</div>
+<div><span style="font-size:18px;"><span style="font-family:微软雅黑;">　　江苏省高级人民法院结合《中华人民共和国著作权法》《计算机软件保护条例》及GPL协议文本、GNU官方权威解读，作出终审改判，明确数字开源软件领域多重司法裁判标准。</span></span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　在确权层面，法院完整采信卓某公司权属证据链。软件原始转让文书、研发人员劳动关系、官方域名运营记录、各版本发布档案相互印证，核心迭代人员均属企业在职研发人员，其开发行为依托企业物质技术条件，涉案软件著作权归卓某公司所有，江阴摩某口腔医院权属抗辩缺乏事实与法律依据，不予支持。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　同时，对开源法律关系作出关键性区分。法院明确双层独立法律逻辑：案涉sphinxclient文件为GPLv2 开源库，软件整体打包、内部函数直接调用，技术层面确属GPL衍生作品，卓某公司未采取代码隔离、未获取上游商用授权，自身存在违反开源协议的履约瑕疵，上游开源权利人可另行向原告主张责任；但该履约瑕疵不能豁免终端商用使用者的付费义务，江阴摩某口腔医院经营性网站未经授权复制、使用软件，侵害著作权人复制权。同时，主页仅标注版权链接不属于GPL禁止的限制性广告条款，系合法署名要求，被告移除标识一并侵害软件署名权，两项侵权行为均成立。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　责任与赔偿统一裁量，是本案关注的重点。法院综合考量多重衡平因素：卓某公司明知集成GPL 开源库却设置商用收费条款、批量开展全国维权；江阴摩某口腔医院为线下服务企业，仅自用官网未倒卖分发软件，侵权情节轻微，网站内页仍保留版权标识，主观过错较小；软件大量依托第三方开源代码，原创内容占比有限，电子取证成本低廉，据此维持800元赔偿总额，涵盖全部经济损失与维权合理开支。同时，纠正一审责任承担方式，将&ldquo;赔礼道歉&rdquo;调整为在企业官网主页发布30日内消除影响声明，侵权影响范围与责任形式相匹配。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　二审诉讼费依据双方过错程度予以分摊。本案终审判决清晰划界：开源协议约束软件分发开发者，不能成为终端商用企业无偿使用软件的法定依据；软件权利人行使署名权、设置适度标注义务受法律保护；软件开发者未恪守第三方开源许可、批量维权牟利的，法院可依法大幅调低赔偿数额。</span></div>
+<div><span style="font-family: 微软雅黑; font-size: 18px;">　　该案为CMS建站、数字软件开发、企业线上宣传全链条主体划定合规红线，兼顾开源协作创新与知识产权专有保护，为数字文化产业健康发展提供重要司法参考。</span></div>
+
+
+
+</div>
+
+</div>
+
+
+
+<div class="blank5"></div>
+
+<div id="pages" class="text-c"></div>
+
+<div class="blank5"></div>
+
+<!--pager-->
+
+
+
+<ul class="sublanmu_pn">
+<li>下一篇：<a href="http://www.ccct.net.cn/html/bqzx/2026/0814/6931.html">二创引发40亿流量 目瑙纵歌进行曲筑防护网</a></li>
+
+<li>上一篇：<a href="http://www.ccct.net.cn/html/bqzx/2026/0814/6929.html">数博会将首设中华优秀传统文化与网游展区</a></li>
+
+
+
+</ul>
+
+
+
+
+
+
+
+</div>
+    <script language="JavaScript" src="//www.ccct.net.cn//api.php?op=count&id=6930&modelid=1"></script>
+</div></div>
+
+   
+
+   
+
+   
+
+   
+
+   
+
+   
+
+ </div>
+
+ 
+
+
+<!--  <script language="javascript" src="//www.ccct.net.cn//count-6930-1.js"></script>-->
+
+ <div class="blank15"></div>
+
+  
+
+  
+
+  <div id="footer">
+
+      <div class="main">
+
+	 
+
+	 
+
+	 
+
+	<p class="db_bt" align="center">
+
+		  版权所有&nbsp;Copyright <span style="font-family:Arial;">©</span> 湖北省宣传事业发展中心（原湖北省版权保护中心）&nbsp; 鄂ICP备14012840号-1
+
+	</p>
+    <p class="db_bt" align="center">
+
+		 由 &nbsp;<a href="http://www.weibeicc.com/" target="_blank" class="cRed">武汉微贝云创科技有限公司</a>&nbsp;提供技术支持
+	</p>
+    <div class="blank5"></div>
+
+</div>
+
+  
+
+  </div>
+
+  <script type="text/javascript">
+
+
+ 
+ 
+</script>
+
+
+
+</body>
+
+</html>
