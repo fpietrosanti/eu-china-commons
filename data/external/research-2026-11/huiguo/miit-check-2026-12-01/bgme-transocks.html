@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh_cn" theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="same-origin">
+<meta name="description" content="本文简单记录了，本人对回国VPN应用「穿梭」的探寻与分析的过程及结果。">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Nikola (getnikola.com)">
+<title>关于回国 VPN 应用「穿梭」你可能不知道的事实 - 影子屋</title>
+<link rel="icon" type="image/png" href="../../../android-icon-192x192.png" sizes="192x192">
+<link rel="icon" type="image/png" href="../../../favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="../../../favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="../../../favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" href="../../../apple-icon-57x57.png" sizes="57x57">
+<link rel="apple-touch-icon" href="../../../apple-icon-60x60.png" sizes="60x60">
+<link rel="apple-touch-icon" href="../../../apple-icon-72x72.png" sizes="72x72">
+<link rel="apple-touch-icon" href="../../../apple-icon-76x76.png" sizes="76x76">
+<link rel="apple-touch-icon" href="../../../apple-icon-114x114.png" sizes="114x114">
+<link rel="apple-touch-icon" href="../../../apple-icon-120x120.png" sizes="120x120">
+<link rel="apple-touch-icon" href="../../../apple-icon-144x144.png" sizes="144x144">
+<link rel="apple-touch-icon" href="../../../apple-icon-152x152.png" sizes="152x152">
+<link rel="apple-touch-icon" href="../../../apple-icon-180x180.png" sizes="180x180">
+<link rel="manifest" href="../../../manifest.json">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<link href="../../../assets/css/semantic.min.css" rel="stylesheet" type="text/css">
+<link href="../../../assets/css/fancybox.css" rel="stylesheet" type="text/css">
+<link href="../../../assets/css/rst.css" rel="stylesheet" type="text/css">
+<link href="../../../assets/css/code.css" rel="stylesheet" type="text/css">
+<link href="../../../assets/css/theme.css" rel="stylesheet" type="text/css">
+<link href="../../../assets/css/ipython.min.css" rel="stylesheet" type="text/css">
+<link href="../../../assets/css/nikola_ipython.css" rel="stylesheet" type="text/css">
+<link rel="prefetch" href="../../../assets/css/bk-dark.jpg">
+<link rel="webmention" href="https://webmention.io/blog.bgme.me/webmention">
+<link rel="pingback" href="https://webmention.io/blog.bgme.me/xmlrpc">
+<link rel="canonical" href="https://blog.bgme.me/posts/2024/demystifying-the-vpn-app-transocks/">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../../../rss.xml">
+<meta name="keywords" content="GFW, vpn">
+<meta name="author" content="无影人">
+<meta property="og:site_name" content="影子屋">
+<meta property="og:title" content="关于回国 VPN 应用「穿梭」你可能不知道的事实">
+<meta property="og:url" content="https://blog.bgme.me/posts/2024/demystifying-the-vpn-app-transocks/">
+<meta property="og:description" content="本文简单记录了，本人对回国VPN应用「穿梭」的探寻与分析的过程及结果。">
+<meta property="og:image" content="https://blog.bgme.me/images/2024/demystifying-the-vpn-app-transocks/www.transocks.com.cn.png">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2024-03-12T22:09:11+08:00">
+<meta property="article:tag" content="GFW">
+<meta property="article:tag" content="vpn">
+<link rel="stylesheet" href="../../../assets/css/gitalk.css">
+</head>
+<body>
+    <header id="header"><div class="ui grid no-print">
+  <div class="tablet computer only column">
+    <div class="ui borderless teal inverted main menu fixed">
+      <div class="ui container">
+        <a class="header item brand-logo" href="https://blog.bgme.me/">
+          影子屋
+        </a>
+            <a class="item" href="../../../">Posts</a>
+            <a class="item" href="../../../listings/">Code</a>
+            <a class="item" href="../../../galleries/">Gallery</a>
+            <a class="item" href="../../../categories/">Tags</a>
+            <a class="item" href="../../../archive.html">Archive</a>
+        <div class="right menu">
+            <a class="item" id="switch-theme"><i class="sun icon"></i></a>
+            <a class="item" href="../../../rss.xml"><i class="rss icon"></i>RSS</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mobile only column">
+    <div class="ui teal inverted fluid accordion vertical main menu fixed">
+      <div class="ui container">
+        <div class="item">
+          <a class="title">影子屋</a>
+          <div class="content">
+                <a class="item" href="../../../">Posts</a>
+                <a class="item" href="../../../listings/">Code</a>
+                <a class="item" href="../../../galleries/">Gallery</a>
+                <a class="item" href="../../../categories/">Tags</a>
+                <a class="item" href="../../../archive.html">Archive</a>
+            <a class="item" id="switch-theme"><i class="sun icon"></i>Switch Theme</a>
+            <a class="item" href="../../../rss.xml"><i class="rss icon"></i>RSS</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </header><main id="main"><div class="ui main body container" id="main-content">
+<div class="postpage post-text post-page-body" itemscope="itemscope" itemtype="http://schema.org/Article">
+  <div class="post-header ui center aligned container">
+    <h1 class="post-title" itemprop="headline">
+    <a href=".">关于回国 VPN 应用「穿梭」你可能不知道的事实</a>
+  </h1>
+
+  <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="user icon"></i>
+      </span>
+      <span class="post-meta-item-text" itemprop="author">
+        无影人
+      </span>
+    </span>
+    <span class="post-meta-divider">|</span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="calendar icon"></i>
+      </span>
+      <span class="post-meta-item-text">
+        <a href="../../../archive.html">
+          <time datetime="2024-03-12T22:09:11+08:00" itemprop="datePublished" title="Created:2024-03-12 22:09">2024-03-12 22:09
+          </time></a>
+      </span>
+    </span>
+      <span class="post-meta-divider">|</span>
+      <span class="post-meta-item">
+        <span class="post-meta-item-icon">
+          <i class="tags icon"></i>
+        </span>
+            <span class="post-meta-tag-item">
+              <a href="../../../categories/gfw/">GFW</a>
+            </span>
+            <span class="post-meta-tag-item">
+              <a href="../../../categories/vpn/">vpn</a>
+            </span>
+      </span>
+  </div>
+</div>
+
+  
+  <div class="post-content" itemprop="article text">
+    <div id="post-content" class="ui text container">
+    <p>我写这篇博文只是想记录一下自己从想法到探寻，再到探寻结果的整个过程。</p>
+<p>在这个探寻的过程中，我发现了一些既在意料之中，又在意料之外的事实，而这些事实我个人认为有必要写篇博文进行记录。</p>
+<p>最后，对于这些事实，我不做任何解读，也不会提出任何建议。</p>
+<!-- TEASER_END -->
+<hr class="docutils">
+<section id="section-1"><h2>缘起</h2>
+<p>今天照例刷 Mastodon 时间轴时，有一条嘟文从我眼前飘过『求推荐便宜好用（免费也可以因为就几个月里用一小时……）的从国外翻回国内的vpn谢谢』。</p>
+<p>看到这条嘟文，我的第一个想法是，这很简单呀，我这就有现成的 Mesh VPN 网络（nebula 网络），只要加进网络，再在国内端安装上代理软件，不就OK了吗？</p>
+<p>但又立刻想到，这种做法对于国内节点的人风险非常大，万一对方发布什么中国政府不喜欢的话，你就有可能被顺着 IP 找上门，风险太高了。
+想要这么干，必须是相当熟悉与了解的友人才可以。</p>
+<p>就在我胡思乱想时，原嘟文下已经有了回复，回复中提到「穿梭」这个应用。</p>
+<p>这一下子吸引了我的注意，原来已经有这样的回国 VPN 呀。
+但是他们是怎么做的？他们不担心用户发布什么内容，然后被警察找上门吗？他们是怎么控制风险的？
+他们有多少服务器？他们的中国大陆的服务器节点 IP 是什么？</p>
+<p>带着这样的好奇，我开始了自己的探寻之旅。</p>
+</section><section id="section-2"><h2>探寻</h2>
+<p>使用「穿梭」在搜索引擎中搜索，顺利的找到该应用的 <a class="reference external" href="https://play.google.com/store/apps/details?id=com.fobwifi.normal">Google Play 页面</a>与 <a class="reference external" href="https://apps.apple.com/us/app/%E7%A9%BF%E6%A2%ADtransocks-%E6%B5%B7%E5%A4%96%E5%8D%8E%E4%BA%BA%E7%88%B1%E7%94%A8vpn/id1345035954">iOS APP Store 页面</a>。</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/google_play.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/google_play.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/google_play.png"></a>
+<figcaption><p>Google Play 页面</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/app_store.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/app_store.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/app_store.png"></a>
+<figcaption><p>APP Store 页面</p>
+</figcaption></figure><p>首先吸引我注意的是该应用超长的寿命。
+通过 iOS APP Store 页面的 Version History，可以看到，该应用于2021年8月就已经上架 iOS APP Store，距今已有近3年时间了。
+对于跑路不断的机场而言，稳定经营3年已经算是很长寿了。</p>
+<img alt="/images/2024/demystifying-the-vpn-app-transocks/app_store_version_histroy.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/app_store_version_histroy.png"><p>然后便是Google Play 页面右侧 App Support Address 栏的那个中国地址：<code class="docutils literal">Tianfu Avenue 866, Huayang Street, <span class="pre">Hi-Tech</span> Zone, Cheng Du, Sichuan,China</code>。
+以及公司名 <code class="docutils literal">Chengdu Fobwifi Networks Technology LLC</code> 中的 <code class="docutils literal">Chengdu</code>。</p>
+<img alt="/images/2024/demystifying-the-vpn-app-transocks/google_play_app_support.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/google_play_app_support.png"><hr class="docutils">
+<p>在 Google Play 页面与 iOS APP Store 页面分别找到了两个官网地址： <a class="reference external" href="https://www.transocks.com/">https://www.transocks.com/</a>、<a class="reference external" href="https://transocks.org/">https://transocks.org/</a> 。</p>
+<p>打开后，页面一致。其中 <code class="docutils literal">www.transocks.com</code> 已被 GFW 屏蔽，屏蔽方式 DNS 投毒。</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/webpage.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/webpage.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/webpage.png"></a>
+<figcaption><p>官网网页</p>
+</figcaption></figure><p>附手查询两域名 wohis，可以发现 <code class="docutils literal">transocks.com</code> 注册于2014年8月，<code class="docutils literal">transocks.org</code> 注册于2019年7月。</p>
+<div class="code"><pre class="code text"><a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-1" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-1" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-1"></a>$ whois transocks.com
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-2" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-2" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-2"></a>    Domain Name: TRANSOCKS.COM
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-3" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-3" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-3"></a>    Registry Domain ID: 1871026402_DOMAIN_COM-VRSN
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-4" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-4" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-4"></a>    Registrar WHOIS Server: grs-whois.hichina.com
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-5" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-5" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-5"></a>    Registrar URL: http://www.net.cn
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-6" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-6" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-6"></a>    Updated Date: 2022-08-04T02:08:37Z
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-7" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-7" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-7"></a>    Creation Date: 2014-08-14T07:10:34Z
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-8" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-8" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-8"></a>    Registry Expiry Date: 2027-08-14T07:10:34Z
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-9" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-9" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-9"></a>    Registrar: Alibaba Cloud Computing (Beijing) Co., Ltd.
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-10" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-10" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-10"></a>    Registrar IANA ID: 420
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-11" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-11" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-11"></a>    Registrar Abuse Contact Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="61250e0c00080f200314120421120413170802044f000d0818140f4f020e0c">[email&#160;protected]</a>
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-12" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-12" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-12"></a>    Registrar Abuse Contact Phone: +86.95187
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-13" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-13" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-13"></a>    Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-14" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-14" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-14"></a>    Name Server: DAHLIA.NS.CLOUDFLARE.COM
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-15" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-15" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-15"></a>    Name Server: SETH.NS.CLOUDFLARE.COM
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-16" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-16" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-16"></a>    DNSSEC: unsigned
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-17" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-17" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-17"></a>    URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-18" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-18" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-18"></a>&gt;&gt;&gt; Last update of whois database: 2024-03-12T15:16:30Z &lt;&lt;&lt;
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-19" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-19" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-19"></a>
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-20" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-20" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-20"></a>...
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-21" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-21" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-21"></a>
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-22" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-22" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-22"></a>Domain Name: transocks.com
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-23" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-23" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-23"></a>Registry Domain ID: 1871026402_DOMAIN_COM-VRSN
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-24" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-24" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-24"></a>Registrar WHOIS Server: grs-whois.hichina.com
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-25" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-25" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-25"></a>Registrar URL: http://www.net.cn
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-26" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-26" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-26"></a>Updated Date: 2022-08-04T02:08:37Z
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-27" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-27" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-27"></a>Creation Date: 2014-08-14T07:10:34Z
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-28" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-28" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-28"></a>Registrar Registration Expiration Date: 2027-08-14T07:10:34Z
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-29" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-29" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-29"></a>Registrar: Alibaba Cloud Computing (Beijing) Co., Ltd.
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-30" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-30" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-30"></a>Registrar IANA ID: 420
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-31" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-31" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-31"></a>Reseller:
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-32" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-32" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-32"></a>Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-33" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-33" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-33"></a>Registrant City:
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-34" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-34" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-34"></a>Registrant State/Province: si chuan
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-35" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-35" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-35"></a>Registrant Country: CN
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-36" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-36" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-36"></a>Registrant Email:https://whois.aliyun.com/whois/whoisForm
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-37" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-37" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-37"></a>Registry Registrant ID: Not Available From Registry
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-38" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-38" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-38"></a>Name Server: DAHLIA.NS.CLOUDFLARE.COM
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-39" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-39" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-39"></a>Name Server: SETH.NS.CLOUDFLARE.COM
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-40" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-40" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-40"></a>DNSSEC: unsigned
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-41" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-41" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-41"></a>Registrar Abuse Contact Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0743686a666e69466572746247746275716e646229666b6e7e72692964686a">[email&#160;protected]</a>
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-42" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-42" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-42"></a>Registrar Abuse Contact Phone: +86.95187
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-43" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-43" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-43"></a>URL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/
+<a id="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-44" name="rest_code_86b8ba003fd9405d9f546d4a973f4fdd-44" href="#rest_code_86b8ba003fd9405d9f546d4a973f4fdd-44"></a>&gt;&gt;&gt;Last update of WHOIS database: 2024-03-12T15:16:41Z &lt;&lt;&lt;
+</pre></div>
+<div class="code"><pre class="code text"><a id="rest_code_40075914dd274148ad7e05f55843843c-1" name="rest_code_40075914dd274148ad7e05f55843843c-1" href="#rest_code_40075914dd274148ad7e05f55843843c-1"></a>$ whois transocks.org
+<a id="rest_code_40075914dd274148ad7e05f55843843c-2" name="rest_code_40075914dd274148ad7e05f55843843c-2" href="#rest_code_40075914dd274148ad7e05f55843843c-2"></a>Domain Name: transocks.org
+<a id="rest_code_40075914dd274148ad7e05f55843843c-3" name="rest_code_40075914dd274148ad7e05f55843843c-3" href="#rest_code_40075914dd274148ad7e05f55843843c-3"></a>Registry Domain ID: 1962315ed0334b13a32069a155ee1aa1-LROR
+<a id="rest_code_40075914dd274148ad7e05f55843843c-4" name="rest_code_40075914dd274148ad7e05f55843843c-4" href="#rest_code_40075914dd274148ad7e05f55843843c-4"></a>Registrar WHOIS Server: http://whois.namesilo.com
+<a id="rest_code_40075914dd274148ad7e05f55843843c-5" name="rest_code_40075914dd274148ad7e05f55843843c-5" href="#rest_code_40075914dd274148ad7e05f55843843c-5"></a>Registrar URL: http://www.namesilo.com
+<a id="rest_code_40075914dd274148ad7e05f55843843c-6" name="rest_code_40075914dd274148ad7e05f55843843c-6" href="#rest_code_40075914dd274148ad7e05f55843843c-6"></a>Updated Date: 2024-03-09T05:24:13Z
+<a id="rest_code_40075914dd274148ad7e05f55843843c-7" name="rest_code_40075914dd274148ad7e05f55843843c-7" href="#rest_code_40075914dd274148ad7e05f55843843c-7"></a>Creation Date: 2019-07-30T18:25:14Z
+<a id="rest_code_40075914dd274148ad7e05f55843843c-8" name="rest_code_40075914dd274148ad7e05f55843843c-8" href="#rest_code_40075914dd274148ad7e05f55843843c-8"></a>Registry Expiry Date: 2025-07-30T18:25:14Z
+<a id="rest_code_40075914dd274148ad7e05f55843843c-9" name="rest_code_40075914dd274148ad7e05f55843843c-9" href="#rest_code_40075914dd274148ad7e05f55843843c-9"></a>Registrar: Namesilo, LLC
+<a id="rest_code_40075914dd274148ad7e05f55843843c-10" name="rest_code_40075914dd274148ad7e05f55843843c-10" href="#rest_code_40075914dd274148ad7e05f55843843c-10"></a>Registrar IANA ID: 1479
+<a id="rest_code_40075914dd274148ad7e05f55843843c-11" name="rest_code_40075914dd274148ad7e05f55843843c-11" href="#rest_code_40075914dd274148ad7e05f55843843c-11"></a>Registrar Abuse Contact Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="137271666076537d727e76607a7f7c3d707c7e">[email&#160;protected]</a>
+<a id="rest_code_40075914dd274148ad7e05f55843843c-12" name="rest_code_40075914dd274148ad7e05f55843843c-12" href="#rest_code_40075914dd274148ad7e05f55843843c-12"></a>Registrar Abuse Contact Phone: +1.4805240066
+<a id="rest_code_40075914dd274148ad7e05f55843843c-13" name="rest_code_40075914dd274148ad7e05f55843843c-13" href="#rest_code_40075914dd274148ad7e05f55843843c-13"></a>Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+<a id="rest_code_40075914dd274148ad7e05f55843843c-14" name="rest_code_40075914dd274148ad7e05f55843843c-14" href="#rest_code_40075914dd274148ad7e05f55843843c-14"></a>Registry Registrant ID: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-15" name="rest_code_40075914dd274148ad7e05f55843843c-15" href="#rest_code_40075914dd274148ad7e05f55843843c-15"></a>Registrant Name: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-16" name="rest_code_40075914dd274148ad7e05f55843843c-16" href="#rest_code_40075914dd274148ad7e05f55843843c-16"></a>Registrant Organization: See PrivacyGuardian.org
+<a id="rest_code_40075914dd274148ad7e05f55843843c-17" name="rest_code_40075914dd274148ad7e05f55843843c-17" href="#rest_code_40075914dd274148ad7e05f55843843c-17"></a>Registrant Street: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-18" name="rest_code_40075914dd274148ad7e05f55843843c-18" href="#rest_code_40075914dd274148ad7e05f55843843c-18"></a>Registrant City: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-19" name="rest_code_40075914dd274148ad7e05f55843843c-19" href="#rest_code_40075914dd274148ad7e05f55843843c-19"></a>Registrant State/Province: AZ
+<a id="rest_code_40075914dd274148ad7e05f55843843c-20" name="rest_code_40075914dd274148ad7e05f55843843c-20" href="#rest_code_40075914dd274148ad7e05f55843843c-20"></a>Registrant Postal Code: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-21" name="rest_code_40075914dd274148ad7e05f55843843c-21" href="#rest_code_40075914dd274148ad7e05f55843843c-21"></a>Registrant Country: US
+<a id="rest_code_40075914dd274148ad7e05f55843843c-22" name="rest_code_40075914dd274148ad7e05f55843843c-22" href="#rest_code_40075914dd274148ad7e05f55843843c-22"></a>Registrant Phone: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-23" name="rest_code_40075914dd274148ad7e05f55843843c-23" href="#rest_code_40075914dd274148ad7e05f55843843c-23"></a>Registrant Phone Ext: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-24" name="rest_code_40075914dd274148ad7e05f55843843c-24" href="#rest_code_40075914dd274148ad7e05f55843843c-24"></a>Registrant Fax: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-25" name="rest_code_40075914dd274148ad7e05f55843843c-25" href="#rest_code_40075914dd274148ad7e05f55843843c-25"></a>Registrant Fax Ext: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-26" name="rest_code_40075914dd274148ad7e05f55843843c-26" href="#rest_code_40075914dd274148ad7e05f55843843c-26"></a>Registrant Email: Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+<a id="rest_code_40075914dd274148ad7e05f55843843c-27" name="rest_code_40075914dd274148ad7e05f55843843c-27" href="#rest_code_40075914dd274148ad7e05f55843843c-27"></a>Registry Admin ID: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-28" name="rest_code_40075914dd274148ad7e05f55843843c-28" href="#rest_code_40075914dd274148ad7e05f55843843c-28"></a>Admin Name: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-29" name="rest_code_40075914dd274148ad7e05f55843843c-29" href="#rest_code_40075914dd274148ad7e05f55843843c-29"></a>Admin Organization: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-30" name="rest_code_40075914dd274148ad7e05f55843843c-30" href="#rest_code_40075914dd274148ad7e05f55843843c-30"></a>Admin Street: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-31" name="rest_code_40075914dd274148ad7e05f55843843c-31" href="#rest_code_40075914dd274148ad7e05f55843843c-31"></a>Admin City: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-32" name="rest_code_40075914dd274148ad7e05f55843843c-32" href="#rest_code_40075914dd274148ad7e05f55843843c-32"></a>Admin State/Province: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-33" name="rest_code_40075914dd274148ad7e05f55843843c-33" href="#rest_code_40075914dd274148ad7e05f55843843c-33"></a>Admin Postal Code: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-34" name="rest_code_40075914dd274148ad7e05f55843843c-34" href="#rest_code_40075914dd274148ad7e05f55843843c-34"></a>Admin Country: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-35" name="rest_code_40075914dd274148ad7e05f55843843c-35" href="#rest_code_40075914dd274148ad7e05f55843843c-35"></a>Admin Phone: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-36" name="rest_code_40075914dd274148ad7e05f55843843c-36" href="#rest_code_40075914dd274148ad7e05f55843843c-36"></a>Admin Phone Ext: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-37" name="rest_code_40075914dd274148ad7e05f55843843c-37" href="#rest_code_40075914dd274148ad7e05f55843843c-37"></a>Admin Fax: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-38" name="rest_code_40075914dd274148ad7e05f55843843c-38" href="#rest_code_40075914dd274148ad7e05f55843843c-38"></a>Admin Fax Ext: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-39" name="rest_code_40075914dd274148ad7e05f55843843c-39" href="#rest_code_40075914dd274148ad7e05f55843843c-39"></a>Admin Email: Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+<a id="rest_code_40075914dd274148ad7e05f55843843c-40" name="rest_code_40075914dd274148ad7e05f55843843c-40" href="#rest_code_40075914dd274148ad7e05f55843843c-40"></a>Registry Tech ID: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-41" name="rest_code_40075914dd274148ad7e05f55843843c-41" href="#rest_code_40075914dd274148ad7e05f55843843c-41"></a>Tech Name: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-42" name="rest_code_40075914dd274148ad7e05f55843843c-42" href="#rest_code_40075914dd274148ad7e05f55843843c-42"></a>Tech Organization: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-43" name="rest_code_40075914dd274148ad7e05f55843843c-43" href="#rest_code_40075914dd274148ad7e05f55843843c-43"></a>Tech Street: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-44" name="rest_code_40075914dd274148ad7e05f55843843c-44" href="#rest_code_40075914dd274148ad7e05f55843843c-44"></a>Tech City: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-45" name="rest_code_40075914dd274148ad7e05f55843843c-45" href="#rest_code_40075914dd274148ad7e05f55843843c-45"></a>Tech State/Province: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-46" name="rest_code_40075914dd274148ad7e05f55843843c-46" href="#rest_code_40075914dd274148ad7e05f55843843c-46"></a>Tech Postal Code: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-47" name="rest_code_40075914dd274148ad7e05f55843843c-47" href="#rest_code_40075914dd274148ad7e05f55843843c-47"></a>Tech Country: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-48" name="rest_code_40075914dd274148ad7e05f55843843c-48" href="#rest_code_40075914dd274148ad7e05f55843843c-48"></a>Tech Phone: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-49" name="rest_code_40075914dd274148ad7e05f55843843c-49" href="#rest_code_40075914dd274148ad7e05f55843843c-49"></a>Tech Phone Ext: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-50" name="rest_code_40075914dd274148ad7e05f55843843c-50" href="#rest_code_40075914dd274148ad7e05f55843843c-50"></a>Tech Fax: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-51" name="rest_code_40075914dd274148ad7e05f55843843c-51" href="#rest_code_40075914dd274148ad7e05f55843843c-51"></a>Tech Fax Ext: REDACTED FOR PRIVACY
+<a id="rest_code_40075914dd274148ad7e05f55843843c-52" name="rest_code_40075914dd274148ad7e05f55843843c-52" href="#rest_code_40075914dd274148ad7e05f55843843c-52"></a>Tech Email: Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+<a id="rest_code_40075914dd274148ad7e05f55843843c-53" name="rest_code_40075914dd274148ad7e05f55843843c-53" href="#rest_code_40075914dd274148ad7e05f55843843c-53"></a>Name Server: ns1.dnsowl.com
+<a id="rest_code_40075914dd274148ad7e05f55843843c-54" name="rest_code_40075914dd274148ad7e05f55843843c-54" href="#rest_code_40075914dd274148ad7e05f55843843c-54"></a>Name Server: ns2.dnsowl.com
+<a id="rest_code_40075914dd274148ad7e05f55843843c-55" name="rest_code_40075914dd274148ad7e05f55843843c-55" href="#rest_code_40075914dd274148ad7e05f55843843c-55"></a>Name Server: ns3.dnsowl.com
+<a id="rest_code_40075914dd274148ad7e05f55843843c-56" name="rest_code_40075914dd274148ad7e05f55843843c-56" href="#rest_code_40075914dd274148ad7e05f55843843c-56"></a>DNSSEC: unsigned
+<a id="rest_code_40075914dd274148ad7e05f55843843c-57" name="rest_code_40075914dd274148ad7e05f55843843c-57" href="#rest_code_40075914dd274148ad7e05f55843843c-57"></a>URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/
+<a id="rest_code_40075914dd274148ad7e05f55843843c-58" name="rest_code_40075914dd274148ad7e05f55843843c-58" href="#rest_code_40075914dd274148ad7e05f55843843c-58"></a>&gt;&gt;&gt; Last update of WHOIS database: 2024-03-12T15:25:18Z &lt;&lt;&lt;
+</pre></div>
+<p>查询互联网档案馆，<code class="docutils literal">www.transocks.com</code> 最早的存档是<a class="reference external" href="https://web.archive.org/web/20170413034708/http://www.transocks.com/">2017年4月13日的存档</a>。</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/web.archive.org_www.transocks.com.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/web.archive.org_www.transocks.com.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/web.archive.org_www.transocks.com.png"></a>
+<figcaption><p>互联网档案馆中 <code class="docutils literal"><span class="pre">http://www.transocks.com/</span></code> 最早的（2017年4月13日）存档</p>
+</figcaption></figure><p>根据互联网档案馆的信息，<strong>回国VPN「穿梭」至少已经持续运营了7年时间</strong>。
+如果假设运营开始于 <code class="docutils literal">transocks.com</code> 注册时间，那便是已经持续运营了10年时间。</p>
+<p>另外，根据 <a class="reference external" href="https://blocky.greatfire.org">BLOCKY</a> 的数据，<code class="docutils literal">www.transocks.com</code> 被 GFW 屏蔽时间不早于<a class="reference external" href="https://blocky.greatfire.org/api/url_test_result/11044880?format=ooni">2017年11月14日</a>不晚于<a class="reference external" href="https://blocky.greatfire.org/api/url_test_result/11713586?format=ooni">2018年3月15日</a>。</p>
+</section><section id="section-3"><h2>更进一步</h2>
+<p>将上文中找到的公司名称以及地址输入到天眼查等企业查询工具中查询，找到了「成都飞欧比网络科技有限公司」这个国内公司实体。</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/tianyancha_index.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/tianyancha_index.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/tianyancha_index.png"></a>
+<figcaption><p><a class="reference external" href="https://www.tianyancha.com/company/2463943673">天眼查页面</a></p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_index.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/qcc_index.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_index.png"></a>
+<figcaption><p><a class="reference external" href="https://www.qcc.com/firm/51ce0a617b78241d9731b4b5d2926c1d.html">企查查页面</a></p>
+</figcaption></figure><p>成都飞欧比网络科技有限公司，成立于2016年，位于四川省成都市，企业注册资本1000万人民币。</p>
+<p>主营产品：穿梭（Transocks）是一款 VPN（虚拟专用网络）服务软件，专门帮海外华人解决浏览中国网站时遇到的访问限制问题。</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_2.png"><img alt="统一社会信用代码：91510100MA61XDA32R，组织机构代码：MA61XDA3-2，工商注册号：510110000065211" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_2.png"></a>
+<figcaption><p>工商信息</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/tianyancha_2.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/tianyancha_2.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/tianyancha_2.png"></a>
+<figcaption><p>股东信息</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_3.png"><img alt="许可证编号：B1-20200386，许可证业务种类：国内互联网虚拟专用网业务" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_3.png"></a>
+<figcaption><p>电信许可</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_4.png"><img alt="许可证编号：川B2-20180414，许可证业务种类：信息服务业务（仅限互联网信息服务）" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_4.png"></a>
+<figcaption><p>电信许可</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_5.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/qcc_5.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_5.png"></a>
+<figcaption><p>软件违规</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_6.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/qcc_6.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_6.png"></a>
+<figcaption><p>四川省和重庆市通信管理局联合通报侵害用户权益的APP（2023年第十一期）（1/2）</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_7.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/qcc_7.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_7.png"></a>
+<figcaption><p>四川省和重庆市通信管理局联合通报侵害用户权益的APP（2023年第十一期）（2/2）</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_8.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/qcc_8.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_8.png"></a>
+<figcaption><p>四川省通信管理局关于下架侵害用户权益APP的通报（2023年第9批）（1/2）</p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_9.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/qcc_9.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/qcc_9.png"></a>
+<figcaption><p>四川省通信管理局关于下架侵害用户权益APP的通报（2023年第9批）（2/2）</p>
+</figcaption></figure><p>打开该公司登记的官网，可以看出国内官网网页内容与之前的网页一致。</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/www.transocks.com.cn.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/www.transocks.com.cn.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/www.transocks.com.cn.png"></a>
+<figcaption><p>国内公司官网：<a class="reference external" href="https://www.transocks.com.cn/">https://www.transocks.com.cn/</a></p>
+</figcaption></figure><figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/ICP.png"><img alt="/images/2024/demystifying-the-vpn-app-transocks/ICP.png" src="../../../images/2024/demystifying-the-vpn-app-transocks/ICP.png"></a>
+<figcaption><p>ICP备案查询：蜀ICP备18024647号</p>
+</figcaption></figure><div class="code"><pre class="code text"><a id="rest_code_0c88423145b440a7869168bbfb721b7d-1" name="rest_code_0c88423145b440a7869168bbfb721b7d-1" href="#rest_code_0c88423145b440a7869168bbfb721b7d-1"></a>$ whois transocks.com.cn
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-2" name="rest_code_0c88423145b440a7869168bbfb721b7d-2" href="#rest_code_0c88423145b440a7869168bbfb721b7d-2"></a>Domain Name: transocks.com.cn
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-3" name="rest_code_0c88423145b440a7869168bbfb721b7d-3" href="#rest_code_0c88423145b440a7869168bbfb721b7d-3"></a>ROID: 20180704s10011s89656998-cn
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-4" name="rest_code_0c88423145b440a7869168bbfb721b7d-4" href="#rest_code_0c88423145b440a7869168bbfb721b7d-4"></a>Domain Status: clientTransferProhibited
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-5" name="rest_code_0c88423145b440a7869168bbfb721b7d-5" href="#rest_code_0c88423145b440a7869168bbfb721b7d-5"></a>Registrant: 成都飞欧比网络科技有限公司
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-6" name="rest_code_0c88423145b440a7869168bbfb721b7d-6" href="#rest_code_0c88423145b440a7869168bbfb721b7d-6"></a>Registrant Contact Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="63525256575b56545256522312124d000c0e">[email&#160;protected]</a>
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-7" name="rest_code_0c88423145b440a7869168bbfb721b7d-7" href="#rest_code_0c88423145b440a7869168bbfb721b7d-7"></a>Sponsoring Registrar: 阿里云计算有限公司（万网）
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-8" name="rest_code_0c88423145b440a7869168bbfb721b7d-8" href="#rest_code_0c88423145b440a7869168bbfb721b7d-8"></a>Name Server: vip3.alidns.com
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-9" name="rest_code_0c88423145b440a7869168bbfb721b7d-9" href="#rest_code_0c88423145b440a7869168bbfb721b7d-9"></a>Name Server: vip4.alidns.com
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-10" name="rest_code_0c88423145b440a7869168bbfb721b7d-10" href="#rest_code_0c88423145b440a7869168bbfb721b7d-10"></a>Registration Time: 2018-07-04 15:42:05
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-11" name="rest_code_0c88423145b440a7869168bbfb721b7d-11" href="#rest_code_0c88423145b440a7869168bbfb721b7d-11"></a>Expiration Time: 2027-07-04 15:42:05
+<a id="rest_code_0c88423145b440a7869168bbfb721b7d-12" name="rest_code_0c88423145b440a7869168bbfb721b7d-12" href="#rest_code_0c88423145b440a7869168bbfb721b7d-12"></a>DNSSEC: unsigned
+</pre></div>
+</section><section id="section-4"><h2>结语</h2>
+<p>当你在 Android 系统启动 VPN 应用时，应该看见过这样的警告确认：「“&lt;xxxx&gt;”想要设置一个VPN连接，以便监控网络流量。除非您信任该来源，否则请勿接受此请求。」。</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/VPN_warning_1.png"><img alt="“Shadowsocks”想要设置一个VPN连接，以便监控网络流量。除非您信任该来源，否则请勿接受此请求。" src="../../../images/2024/demystifying-the-vpn-app-transocks/VPN_warning_1.png"></a>
+</figure><p>当你连接上VPN，此时点击状态栏上的钥匙，也可以看到这样的警告：「您已连接到“&lt;xxxx&gt;”（该应用能够监控您的网络活动，其中包括收发电子邮件、使用应用和浏览网站）。」</p>
+<figure class="align-center"><a class="reference external image-reference" href="../../../images/2024/demystifying-the-vpn-app-transocks/VPN_warning_2.png"><img alt="您已连接到“Shadowsocks”（该应用能够监控您的网络活动，其中包括收发电子邮件、使用应用和浏览网站）。" src="../../../images/2024/demystifying-the-vpn-app-transocks/VPN_warning_2.png"></a>
+</figure></section>
+</div>
+  </div>
+    <div class="post-navigation no-print">
+    <div class="ui huge secondary stackable menu">
+      <a class="post-nav-item post-nav-previous item" href="../how-to-anti-spam-automatically/" title="前一篇"><i class="angle double left icon"></i> 现代问题现代方法解决：通过脚本高效处理SPAM</a>
+    </div>
+  </div>
+
+      <div class="ui two item top attached tabular menu comments no-print">
+    <a class="active item comments" data-tab="isso">Isso</a>
+    <a class="item comments" data-tab="gitalk">Gitalk</a>
+  </div>
+  <div class="ui bottom attached tab segment comments disqus no-print" data-tab="isso">
+    <section id="isso-thread"></section>
+</div>
+  <div class="ui bottom attached tab segment active comments gitalk no-print" data-tab="gitalk">
+    <div class="ui warning message gitalk" data-tooltip="⬅ 点击左侧数字进入相应issue" data-position="bottom left">
+      <i class="close icon"></i>
+      Gitalk 可能存在安全隐患，建议直接点击<strong>左上角数字</strong>进入相应的issue进行评论。
+    </div>
+    <div id="gitalk-container" class="comments-block"></div>
+  </div>
+
+</div>
+    </div>
+  </main><footer class="ui vertical footer segment no-print" id="footer"><div class="ui center aligned main footer container">
+        <div class="footer extra-block">
+          <span class="footer item"><a href="../../../pages/links/"><i class="linkify icon"></i>友情链接</a></span>
+          <span class="footer item"><a href="../../../pages/message-board/"><i class="comments outline icon"></i>留言板</a></span>
+          <span class="footer item"><a href="../../../key.txt" rel="pgpkey authn"><i class="key icon"></i>PGP Key</a></span>
+          <span class="footer item"><a rel="me" href="https://bgme.me/@bgme"><i class="pencil alternate icon"></i>Mastodon</a></span>
+        </div>
+        <div class="footer extra-block">
+          Contents © 2024  <a href="/cdn-cgi/l/email-protection#4b220b292c262e65262e">无影人</a> - Powered by <a href="https://getnikola.com" rel="nofollow noopener noreferrer" target="_blank">Nikola</a>
+        </div>
+        <div class="footer extra-block">
+          
+<a rel="license noopener nofollow" target="_blank" href="http://creativecommons.org/licenses/by-sa/4.0/" class="ui image" title="如无特别说明，本站文章均遵循 CC BY-SA 4.0 协议，转载请注明作者及出处。">
+<img alt="Creative Commons Attribution-ShareAlike 4.0 International License" src="../../../license.png"></a>
+
+        </div>
+      </div>
+    </footer><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript" src="../../../assets/js/jquery.min.js"></script><script type="text/javascript" src="../../../assets/js/semantic.min.js"></script><script type="text/javascript" src="../../../assets/js/fancybox.umd.js"></script><script type="text/javascript" src="../../../assets/js/custom.js"></script><script type="text/javascript" src="../../../assets/js/progress.js" async></script><script type="text/javascript" src="../../../assets/js/md5.min.js" async></script><script type="text/javascript" src="../../../assets/js/gitalk.min.js" async></script><script type="text/javascript" src="../../../assets/js/comments.js" async></script><script type="text/javascript" src="https://comments.bgme.me/js/embed.min.js" data-isso-require-author="true" data-isso-vote="true" data-isso-feed="true" data-isso-avatar="false" data-isso-gravatar="true" async></script>
+</body>
+</html>

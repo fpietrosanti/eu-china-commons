@@ -7,7 +7,7 @@ The full notes per service, with a V/R/U label and a URL for every item, are in 
 **Method and limits.**
 - Sources: the operators' websites, footers, terms and privacy policies, App Store pages and the iTunes lookup API, Google Play where it loaded, and court and news reports.
 - No account was created, no app was installed and nothing was submitted.
-- ICP and licence numbers are as the operators display them. None was checked in the MIIT registries (beian.miit.gov.cn, tsm.miit.gov.cn), because those require a CAPTCHA.
+- ICP and licence numbers are as the operators display them. The MIIT registries (beian.miit.gov.cn, tsm.miit.gov.cn) require a CAPTCHA and were not queried directly. Four licences were checked on 1 Dec 2026 against copies of MIIT data on third-party sites (§1a).
 - No service names its exit cities, and none was tested.
 
 ## 1. The table
@@ -45,6 +45,27 @@ Also found but not examined (App Store seller in brackets):
 - 归巢回国 (HK Guichao Technology)
 - HiCN (Joy Play Technology)
 - 极速86 (BeiJing ShenHouZiShu Technology)
+
+## 1a. Licence check (1 Dec 2026)
+
+Method:
+- We asked Qwen (chat.qwen.ai, web search on) to look up the six licence numbers and five ICP filings.
+- Its two answers disagreed on several fields. For example, one gave a B2 (information services) licence the B13 category, which is a B1 service.
+- So only what we then fetched and read ourselves is kept below.
+- 51miit.com is a licensing agency that republishes MIIT lists and registry entries. It is a third-party copy, so these items are **R+**: better than a report, but not the MIIT original.
+- Prompt, answer and fetched pages are in `data/external/research-2026-11/huiguo/miit-check-2026-12-01/`.
+
+| Licence | Holder | Category and scope | Source | Result |
+|---|---|---|---|---|
+| B1-20251279 | 成都飞欧比网络科技有限公司 (Transocks) | 国内互联网虚拟专用网业务 (B13) + 互联网接入服务业务 (B14). It is a cross-region licence, so its scope is national | MIIT issuance list 2025 no. 13 (from 24 Apr 2025), entry 73, as republished by 51miit.com | **Confirmed (R+).** First issued in 2025, so Transocks ran from about 2016 to 2025 without a VPN licence |
+| B1-20231050 | 湖南精准量科技有限公司 (番茄) | B13 only, national | 51miit.com registry entry; credit code 91430104MA4TA4823U | **Confirmed (R+).** Qwen's "B14 too" not confirmed |
+| B1.B2-20213797 | 厦门科臻赛科技有限公司 (QuickFox footer name) | B13, national (B2 part not listed) | 51miit.com registry entry; credit code 91350213MA8TE7MA59 | **Confirmed (R+).** The licence holder is the footer company, not the App Store seller |
+| B1-20182888 | 广州市小弹壳网络科技有限公司 (Fly2CN) | B13 (the page does not show scope) | Footer of huashengdaili.com (花生代理), which the same company runs. 花生代理 sells "国内IP代理" (mainland IP proxies) | **Displayed by operator (V).** The Fly2CN developer also sells a Chinese IP-proxy service |
+| 川B2-20180414 | 成都飞欧比 | B25 information services, Sichuan | operator footer only | Not checked |
+| 京B2-20170814 | 北京初联 (快帆) | B2, Beijing | operator page only | Not checked. Qwen's "B13" is impossible for a B2 number |
+
+Also found:
+- A 2024 analysis of Transocks (blog.bgme.me) links to Sichuan Communications Administration notices of 2023. They list the operator's app for infringing user rights, and one is a takedown notice (APP 下架 通报, 2023 batch 9) (R; the notices themselves were not fetched).
 
 Excluded as not mainland: Western VPNs that list a "China" location (Proton, CyberGhost, PureVPN, PIA, Hotspot Shield, Ivacy). Their China servers are virtual locations hosted outside the country (CN-EGRESS-OPTIONS §2.5).
 
@@ -91,3 +112,4 @@ Excluded as not mainland: Western VPNs that list a "China" location (Proton, Cyb
 
 ## Changelog
 - 2026-11-29: first version (16 services examined, 7 more listed; legal frame).
+- 2026-12-01: §1a licence check via Qwen web search plus our own fetch of the cited pages; 4 licences confirmed or displayed, 2 not checked.
