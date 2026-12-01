@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang='zh-CN'>
+<head>
+<script>
+  // 立即应用主题，避免页面闪烁 (FOUC)
+  (function() {
+    function getCookieTheme() {
+      var match = document.cookie.match(/theme=(light|dark|system)/);
+      return match ? match[1] : null;
+    }
+  
+    function getCurrentTheme() {
+      var cookieTheme = getCookieTheme();
+      var savedTheme = localStorage.getItem('theme');
+  
+      // 优先使用 cookie 中的 theme
+      if (cookieTheme) {
+        // 如果 localStorage 里没有，就补回去
+        if (!savedTheme) {
+          localStorage.setItem('theme', cookieTheme);
+        }
+        return cookieTheme;
+      }
+  
+      // 如果 cookie 中没有 theme，则使用 localStorage 中的 theme
+      savedTheme = savedTheme && ['light', 'dark', 'system'].includes(savedTheme) ? savedTheme : 'system'; // 默认跟随系统
+  
+      return savedTheme;
+    }
+  
+    var savedTheme = getCurrentTheme();
+  
+    // 检测系统是否为暗黑模式
+    function isSystemDarkMode() {
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+  
+    if (savedTheme === 'system') {
+      // 系统模式：移除覆盖类，让CSS媒体查询自动处理
+      document.documentElement.classList.remove('dark-mode-override');
+      document.documentElement.classList.remove('dark-mode');
+    } else {
+      // 手动模式：添加覆盖类，禁用媒体查询
+      document.documentElement.classList.add('dark-mode-override');
+  
+      if (savedTheme === 'dark') {
+        document.documentElement.classList.add('dark-mode');
+      } else {
+        document.documentElement.classList.remove('dark-mode');
+      }
+    }
+  })();
+</script>
+
+<title>开源小满EasyXMen: 开源安全车控操作系统小满EasyXMen，通过开源共建，打造行业共享共用的开源安全车控操作系统产品。该组织下的仓库均为镜像仓，主仓组织地址：https://atomgit.com/easyxmen。</title>
+<meta content='on' http-equiv='x-dns-prefetch-control'>
+<link href='//e.gitee.com' rel='dns-prefetch'>
+<link href='//files.gitee.com' rel='dns-prefetch'>
+<link href='//toscode.gitee.com' rel='dns-prefetch'>
+<link href='https://cn-assets.gitee.com' rel='dns-prefetch'>
+<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="https://cn-assets.gitee.com/assets/favicon-9007bd527d8a7851c8330e783151df58.ico" />
+
+<meta charset='utf-8'>
+<meta content='always' name='referrer'>
+<meta content='Gitee' property='og:site_name'>
+<meta content='Object' property='og:type'>
+<meta content='https://gitee.com/easyxmen' property='og:url'>
+<meta content='https://gitee.com/static/images/logo_themecolor_circle.png' itemprop='image' property='og:image'>
+<meta content='开源小满EasyXMen: 开源安全车控操作系统小满EasyXMen，通过开源共建，打造行业共享共用的开源安全车控操作系统产品。该组织下的仓库均为镜像仓，主仓组织地址：https://atomgit.com/easyxmen。' itemprop='name' property='og:title'>
+<meta content='开源安全车控操作系统小满EasyXMen，通过开源共建，打造行业共享共用的开源安全车控操作系统产品。该组织下的仓库均为镜像仓，主仓组织地址：https://atomgit.com/easyxmen。' property='og:description'>
+<meta content='码云,Gitee,代码托管,Git,Git@OSC,Gitee.com,开源,内源,项目管理,版本控制,开源代码,代码分享,项目协作,开源项目托管,免费代码托管,Git代码托管,Git托管服务' name='Keywords'>
+<meta content='开源安全车控操作系统小满EasyXMen，通过开源共建，打造行业共享共用的开源安全车控操作系统产品。该组织下的仓库均为镜像仓，主仓组织地址：https://atomgit.com/easyxmen。' itemprop='description' name='Description'>
+<meta content='pc,mobile' name='applicable-device'>
+
+<meta content="IE=edge" http-equiv="X-UA-Compatible" />
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="G7KxgFT5BIxdnD78KMHEoDEQx7jE2o13jAvfKgt0gFGjWrVeFYSVbBzsK86wZZSWuGwYM8ahQ2SFeJblBZmHKA==" />
+
+<link rel="stylesheet" media="all" href="https://cn-assets.gitee.com/assets/application-d4d2dea0d9d5a365c923967f89a4d3e8.css" />
+<script>
+//<![CDATA[
+window.gon = {};gon.locale="zh-CN";gon.sentry_dsn=null;gon.baidu_register_hm_push=null;gon.info={"controller_path":"groups","action_name":"show","current_user":false};gon.tour_env=null;gon.enterprise_id=0;gon.group_info={"is_in_enterprise":false,"path":"easyxmen","full_path":"easyxmen","name":"开源小满EasyXMen","full_name":"开源小满EasyXMen","list_role":"anonym","all_language":true,"accesses":{"can_create_project":false,"can_create_group_project":false,"can_update_group_project":false}};
+//]]>
+</script>
+<script src="https://cn-assets.gitee.com/assets/application-198275bb10bf53d22da841abbb203d61.js"></script>
+<script src="https://cn-assets.gitee.com/assets/lib/jquery.timeago.zh-CN-4a4818e98c1978d2419ab19fabcba740.js"></script>
+
+
+<script type='text/x-mathjax-config'>
+MathJax.Hub.Config({
+  tex2jax: {
+    inlineMath: [['$','$'], ['\\(','\\)']],
+    displayMath: [["$$","$$"],["\\[","\\]"]],
+    processEscapes: true,
+    skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+    ignoreClass: "container|files",
+    processClass: "markdown-body"
+  }
+});
+</script>
+<script src="https://cn-assets.gitee.com/uploads/resources/MathJax-2.7.2/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+<script>
+  (function () {
+    var messages = {
+      'zh-CN': {
+        addResult: '增加 <b>{term}</b>',
+        count: '已选择 {count}',
+        maxSelections: '最多 {maxCount} 个选择',
+        noResults: '未找到结果',
+        serverError: '连接服务器时发生错误'
+      },
+      'zh-TW': {
+        addResult: '增加 <b>{term}</b>',
+        count: '已選擇 {count}',
+        maxSelections: '最多 {maxCount} 個選擇',
+        noResults: '未找到結果',
+        serverError: '連接服務器時發生錯誤'
+      }
+    }
+  
+    if (messages[gon.locale]) {
+      $.fn.dropdown.settings.message = messages[gon.locale]
+    }
+  }());
+</script>
+
+<script>
+  var userAgent = navigator.userAgent;
+  var isLessIE11 = userAgent.indexOf('compatible') > -1 && userAgent.indexOf('MSIE') > -1;
+  if(isLessIE11){
+    var can_access = ""
+    if (can_access != "true"){
+      window.location.href = "/incompatible.html";
+    }
+  }
+  document.addEventListener("error", function (ev) {
+    var elem = ev.target;
+    if (elem.tagName.toLowerCase() === 'img') {
+      elem.src = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAAAAACIM/FCAAACh0lEQVR4Ae3ch5W0OgyG4dt/mQJ2xgQPzJoM1m3AbALrxzrf28FzsoP0HykJEEAAAUQTBBBAAAEEEEAAAQQQQAABBBBAAAEEEEAAAQQQQAABBBBAAAEEkKK0789+GK/I2ezfQB522PnS1qc8pGgXvr4tE4aY0XOUWlGImThWgyCk6DleixzE7qwBkg/MGiDPlVVAyp1VQGrPKiACDhFI6VkF5LmzCki+sg7IwDoglnVAil0IMkeG9CyUiwsxLFUVFzJJOQaKCjFCDN9RXMjIX7W6ztZXZDKKCyn8sWJvH+nca7WHDN9lROlAliPH9iRKCPI4cswFJQWxB46toLQgQ9jhn5QYZA9DOkoMUoQde5YapAxDWkoNYsOQR3KQd9CxUnIQF4S49CB9ENKlBxmDEKsFUgMCCCCAAHIrSF61f6153Ajy8nyiPr8L5MXnmm4CyT2fzN4DUvHZ+ntA2tOQBRBAAAEEEEAAAQQQ7ZBaC6TwSiDUaYHQ2yuB0MN+ft+43whyrs4rgVCjBUKTFshLC6TUAjGA3AxSaYFYLZBOC2RUAsk8h5qTg9QcbEoOsoQhQ2qQhsO5xCD5dgB5JQaZ+KBKGtKecvR81Ic0ZDjByKdDx0rSEDZ/djQbH+bkIdvfJFm98BfV8hD2zprfVdlu9PxVeyYAkciREohRAplJCaRSAplJCcQogTjSAdlyHRBvSAekJR0QRzogA+mADJkOiCPSAPEtqYBshlRAXC43hxix2QiOuEZkVERykGyNo9idIZKE0HO7XrG6OiMShlDWjstVzdPgXtUH9v0CEidAAAEEEEAAAQQQQAABBBBAAAEEEEAAAQQQQAABBBBAAAEEEEAAAQQQQP4HgjZxTpdEii0AAAAASUVORK5CYII=";
+    }
+  }, true);
+</script>
+</head>
+
+<script src="//res.wx.qq.com/open/js/jweixin-1.2.0.js"></script>
+<script>
+  var title = document.title.replace(/( - Gitee| - 码云)$/, '')
+      imgUrl = '';
+  
+  document.addEventListener('DOMContentLoaded', function(event) {
+    var imgUrlEl = document.querySelector('.readme-box .markdown-body > img, .readme-box .markdown-body :not(a) > img');
+    imgUrl = imgUrlEl && imgUrlEl.getAttribute('src');
+  
+    if (!imgUrl) {
+      imgUrlEl = document.querySelector('meta[itemprop=image]');
+      imgUrl = imgUrlEl && imgUrlEl.getAttribute('content');
+      imgUrl = imgUrl || "https://gitee.com/static/images/logo_themecolor_circle.png";
+    }
+  
+    wx.config({
+      debug: false,
+      appId: "wx74f3fbb24061d30a",
+      timestamp: "1796146230",
+      nonceStr: "21b4173c93e12ce3bc3f34c76bb64783",
+      signature: "682a1cd675e4e74f47d5754b1f78a1ce29fa913c",
+      jsApiList: [
+        'onMenuShareTimeline',
+        'onMenuShareAppMessage'
+      ]
+    });
+  
+    wx.ready(function () {
+      wx.onMenuShareTimeline({
+        title: title, // 分享标题
+        link: "https://gitee.com/easyxmen", // 分享链接，该链接域名或路径必须与当前页面对应的公众号JS安全域名一致
+        imgUrl: imgUrl // 分享图标
+      });
+      wx.onMenuShareAppMessage({
+        title: title, // 分享标题
+        link: "https://gitee.com/easyxmen", // 分享链接，该链接域名或路径必须与当前页面对应的公众号JS安全域名一致
+        desc: document.querySelector('meta[name=Description]').getAttribute('content'),
+        imgUrl: imgUrl // 分享图标
+      });
+    });
+    wx.error(function(res){
+      console.error('err', res)
+    });
+  })
+</script>
+
+<script src="https://cn-assets.gitee.com/assets/groups/app-20d9fe60f429f9e097471d938badcd53.js"></script>
+<body class='git-group ui_basic' id='groups-show'>
+<header class='common-header fixed noborder' id='git-header-nav'>
+<div class='ui container'>
+<div class='ui menu header-menu header-container'>
+<div class='git-nav-expand-bar'>
+<i class='iconfont icon-mode-table'></i>
+</div>
+<div class='gitee-nav__sidebar'>
+<div class='gitee-nav__sidebar-container'>
+<div class='gitee-nav__sidebar-top'>
+<div class='gitee-nav__avatar-box'></div>
+<div class='gitee-nav__buttons-box'>
+<a class="ui button small fluid orange" href="/login">登录</a>
+<a class="ui button small fluid basic is-register" href="/signup">注册</a>
+</div>
+</div>
+<div class='gitee-nav__sidebar-middle'>
+<div class='gitee-nav__sidebar-list'>
+<ul>
+<li class='gitee-nav__sidebar-item'>
+<a href="/explore"><i class='iconfont icon-ic-discover'></i>
+<span class='gitee-nav__sidebar-name'>开源</span>
+</a></li>
+<li class='gitee-nav__sidebar-item'>
+<a href="/enterprises"><i class='iconfont icon-ic-enterprise'></i>
+<span class='gitee-nav__sidebar-name'>企业版</span>
+</a></li>
+<li class='gitee-nav__sidebar-item'>
+<a href="/education"><i class='iconfont icon-ic-education'></i>
+<span class='gitee-nav__sidebar-name'>高校版</span>
+</a></li>
+<li class='gitee-nav__sidebar-item split-line'></li>
+<li class='gitee-nav__sidebar-item'>
+<a href="/search"><i class='iconfont icon-ic-search'></i>
+<span class='gitee-nav__sidebar-name'>搜索</span>
+</a></li>
+<li class='gitee-nav__sidebar-item'>
+<a href="/help"><i class='iconfont icon-help-circle'></i>
+<span class='gitee-nav__sidebar-name'>帮助中心</span>
+</a></li>
+<li class='gitee-nav__sidebar-item'>
+<a href="/terms"><i class='iconfont icon-file'></i>
+<span class='gitee-nav__sidebar-name'>使用条款</span>
+</a></li>
+<li class='gitee-nav__sidebar-item'>
+<a href="/about_us"><i class='iconfont icon-issuepx'></i>
+<span class='gitee-nav__sidebar-name'>关于我们</span>
+</a></li>
+</ul>
+</div>
+</div>
+<div class='gitee-nav__sidebar-bottom'>
+<div class='gitee-nav__sidebar-close-button'>
+<i class='fa fa-angle-double-left'></i>
+</div>
+</div>
+</div>
+</div>
+
+<!-- /todo 10周年活动结束后 恢复 -->
+<div class='item gitosc-logo'>
+<a href="https://gitee.com"><img alt='Gitee - 基于 Git 的代码托管和研发协作平台' class='ui inline image light-mode-img' height='28' src='/static/images/logo-black.svg?t=158106664' title='Gitee - 基于 Git 的代码托管和研发协作平台' width='95'>
+<img alt='Gitee - 基于 Git 的代码托管和研发协作平台' class='ui inline image dark-mode-img' height='28' src='/static/images/logo.svg?t=158106664' title='Gitee - 基于 Git 的代码托管和研发协作平台' width='95'>
+</a></div>
+<a title="开源" class="item " href="/explore">开源
+</a><a title="企业版" class="item " href="/enterprises">企业版
+</a><a title="高校版" class="item " href="/education">高校版
+</a><a title="私有云" class="item" target="_blank" href="https://gitee.cn?utm_source=giteecom">私有云
+</a><a title="模力方舟" class="item" id="gitee-blog" target="_blank" href="https://moark.com/serverless-api/?utm_sources=site_nav"><span>
+模力方舟
+</span>
+<img alt='模力方舟' class='ui inline image' src='/static/images/notification-star.svg' style='transform: translate(-4.6px, -8.8px)' title='模力方舟'>
+</a><a title="AI 队友" class="item" id="gitee-ai-bot" target="_blank" href="https://gitee.com/ai-teammates"><span>AI 队友</span>
+</a><div class='center responsive-logo'>
+<a href="https://gitee.com"><img alt='Gitee - 基于 Git 的代码托管和研发协作平台' class='ui inline image' height='24' src='/static/images/logo.svg?t=158106664' title='Gitee - 基于 Git 的代码托管和研发协作平台' width='85'>
+<img alt='Gitee - 基于 Git 的代码托管和研发协作平台' class='ui inline black image' height='24' src='/static/images/logo-black.svg?t=158106664' title='Gitee - 基于 Git 的代码托管和研发协作平台' width='85'>
+</a></div>
+<div class='right menu userbar right-header' id='git-nav-user-bar'>
+<form class="ui item" id="navbar-search-form" data-text-require="搜索关键字不能少于1个" data-text-filter="搜索格式不正确" data-text-search-site-projects="在全站搜索 %{query} 相关项目" action="/search" accept-charset="UTF-8" method="get"><input name="utf8" type="hidden" value="&#x2713;" />
+<input type="hidden" name="type" id="navbar-search-type" />
+<input type="hidden" name="fork_filter" id="fork_filter" value="on" />
+<div class='ui search header-search' style='position: relative;'>
+<input type="text" name="q" id="navbar-search-input" value="" class="prompt" placeholder="搜开源" style="width: 100%; padding-right: 32px; box-sizing: border-box;" />
+<span class='iconify' data-icon='gitee:search' style='position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-size: 16px; color:rgba(0, 0, 0, 0.88); pointer-events: none;'></span>
+</div>
+</form>
+
+<script>
+  var can_search_in_repo = 0,
+      repo = "",
+      reponame = "";
+  
+  $(function() {
+    var $search = $('#navbar-search-form .ui.search');
+    var $form = $('#navbar-search-form');
+    var searchSiteProjectsText = $form.data('text-search-site-projects');
+  
+    $form.on('submit', function(e) {
+      e.preventDefault(); // 防止默认提交
+      var query = $('#navbar-search-input').val();
+      if (query) {
+        window.location = '/search?fork_filter=on&q=' + encodeURIComponent(query);
+      }
+    });
+  
+    // 原有的搜索逻辑保持不变
+    $search.search({
+      apiSettings: {
+        url: '/search/relative_project?q=' + encodeURIComponent('{query}'),
+        onResponse: function (res) {
+          if (res && res.status === 200 && res.data) {
+            var query = htmlSafe($search.search('get value'));
+  
+            res.data.map(function (item) {
+              item.path_ns = '/' + item.path_ns;
+              item.icon = 'iconfont icon-project-public';
+            });
+            res.data.unshift({
+              name_ns: searchSiteProjectsText.replace('%{query}', "<b class='hl'>" + query + "</b>"),
+              path_ns: '/search?fork_filter=on&q=' + encodeURIComponent(query),
+              icon: 'iconfont icon-search'
+            });
+            return res;
+          } else {
+            return { data: [] };
+          }
+        }
+      },
+      fields: {
+        results: 'data',
+        description: 'name_ns',
+        url: 'path_ns',
+      },
+      minCharacters: 1,
+      maxResults: 10,
+      searchDelay: 250,
+      showNoResults: false,
+      transition: 'fade'
+    });
+  });
+</script>
+
+<script src="https://cn-assets.gitee.com/webpacks/gitee_icons-db24f196ed7cfb3a6136.bundle.js"></script>
+<script src="https://cn-assets.gitee.com/assets/theme_toggle-0c8215e3e0cd891c42ea4226ae882bfb.js"></script>
+<link rel="stylesheet" media="screen" href="https://cn-assets.gitee.com/assets/fonts/font-awesome-febf886370cf750ab95af17cede1d51f.css" />
+<a class="item git-nav-user__login-item" href="/login">登录
+</a><a class="item git-nav-user__register-item" href="/signup">注册
+</a><script>
+  $('.destroy-user-session').on('click', function() {
+    localStorage.setItem('theme', 'system');
+    $.cookie('access_token', null, { path: '/' });
+  })
+</script>
+
+</div>
+</div>
+</div>
+</header>
+<script>
+  Gitee.initNavbar()
+  Gitee.initRepoRemoteWay()
+  $.cookie('user_locale',null)
+</script>
+
+<div class='fixed-notice-infos'>
+<div class='all-messages'>
+</div>
+<div class='ui container'>
+<div class='flash-messages' id='messages-container'></div>
+</div>
+<script>
+  (function() {
+    $(function() {
+      var $error_box, alertTip, notify_content, notify_options, template;
+      template = '<div data-notify="container" class="ui {0} message" role="alert">' + '<i data-notify="dismiss" class="close icon"></i>' + '<span data-notify="message">{2}</span>' + '</div>';
+      notify_content = null;
+      notify_options = {};
+      alertTip = '';
+      $error_box = $(".flash_error.flash_error_box");
+      if (notify_options.type === 'error' && $error_box.length > 0 && !$.isEmptyObject(notify_content.message)) {
+        if (notify_content.message === 'captcha_fail') {
+          alertTip = "验证码不正确";
+        } else if (notify_content.message === 'captcha_expired') {
+          alertTip = "验证码已过期，请点击刷新";
+        } else if (notify_content.message === 'not_found_in_database') {
+          alertTip = "帐号或者密码错误";
+        } else if (notify_content.message === 'not_found_and_show_captcha') {
+          alertTip = "帐号或者密码错误";
+        } else if (notify_content.message === 'phone_captcha_fail') {
+          alertTip = "手机验证码不通过";
+        } else {
+          alertTip = notify_content.message;
+        }
+        return $error_box.html(alertTip).show();
+      } else if (notify_content) {
+        if ("show" === 'third_party_binding') {
+          return $('#third_party_binding-message').html(notify_content.message).addClass('ui message red');
+        }
+        notify_options.delay = 3000;
+        notify_options.template = template;
+        notify_options.offset = {
+          x: 10,
+          y: 30
+        };
+        notify_options.element = '#messages-container';
+        return $.notify(notify_content, notify_options);
+      }
+    });
+  
+  }).call(this);
+</script>
+
+</div>
+<script>
+  (function() {
+    $(function() {
+      var setCookie;
+      setCookie = function(name, value) {
+        $.cookie(name, value, {
+          path: '/',
+          expires: 365
+        });
+      };
+      $('#remove-bulletin, #remove-bulletin-dashboard').on('click', function() {
+        setCookie('remove_bulletin', "gitee-maintain-1793944268");
+        $('#git-bulletin').hide();
+      });
+      $('#remove-member-bulletin').on('click', function() {
+        setCookie('remove_member_bulletin', "gitee_member_bulletin");
+        $(this).parent().hide();
+      });
+      return $('#remove-gift-bulletin').on('click', function() {
+        setCookie('remove_gift_bulletin', "gitee-gift-bulletin");
+        $(this).parent().hide();
+      });
+    });
+  
+  }).call(this);
+</script>
+<script>
+  function closeMessageBanner(pthis, type, val) {
+    var json = {}
+  
+    val = typeof val === 'undefined' ? null : val
+    $(pthis).parent().remove()
+    if (type === 'out_of_enterprise_member') {
+      json = {type: type, data: val}
+    } else if (type === 'enterprise_overdue') {
+      json = {type: type, data: val}
+    }
+    $.post('/profile/close_flash_tip', json)
+  }
+</script>
+
+<div class='site-content'>
+<div class='git-group-header'>
+<div class='ui container'>
+<div class='big git-group-header-content'>
+<div class='git-group-avatar git-avatar-container'>
+<a href="/easyxmen"><img class="avatar current-group-avatar" src="https://foruda.gitee.com/avatar/1745497810819737208/14243539_easyxmen_1745497810.png!avatar100" alt="14243539 easyxmen 1745497810" />
+</a><div class='clearfix'></div>
+</div>
+<div class='git-group-info-wrapper'>
+<div class='git-group-info'>
+<div class='content'>
+<div class='group-title'><h2 class='group-name d-align-center'>
+<a class="color-unset" href="/easyxmen">开源小满EasyXMen</a><div class='d-inline-block ml-1'>
+<div class='d-flex-center'>
+</div>
+</div>
+</h2></div>
+<div class='group-desc'>
+开源安全车控操作系统小满EasyXMen，通过开源共建，打造行业共享共用的开源安全车控操作系统产品。该组织下的仓库均为镜像仓，主仓组织地址：https://atomgit.com/easyxmen。
+</div>
+</div>
+<div class='group-meta'>
+<div class='meta'>
+<i class='iconfont icon-url'></i>
+<a target="_blank" class="website-url" only_path="false" rel="nofollow" href="/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen">https://atomgit.com/easyxmen</a>
+</div>
+<div class='meta'>
+<i class='iconfont icon-message message'></i>
+<a class="email-message" href="mailto:easyxmen_community@i-soft.com.cn">easyxmen_community@i-soft.com.cn</a>
+</div>
+</div>
+</div>
+</div>
+<div class='git-group-action d-flex'>
+<div class='follow-action'>
+<button class='ui orange button margin-0 padding-0'>
+<a class="ui orange button margin-0" rel="nofollow" data-method="post" href="/easyxmen/follow"><i class='heart outline icon'></i>
+关注
+</a><a id="followers-count" class="ui orange button margin-0" style="position: relative;" href="/organizations/easyxmen/followers"><span class='vertical-bar'></span>
+<span id='follow-sum'>27</span>
+</a></button>
+</div>
+</div>
+</div>
+<div class='group-nav'>
+<a class="pl-0 item active" href="/easyxmen"><i class='iconfont icon-ic-home'></i>
+<span class='group-overview'>概览</span>
+</a><a class="item " href="/organizations/easyxmen/projects"><i class='iconfont icon-projects'></i>
+<span>仓库</span>
+<span class='ui mini circular label'>
+4
+</span>
+</a><a class="item " href="/organizations/easyxmen/issues"><i class='iconfont icon-issue'></i>
+<span>
+Issues
+</span>
+</a><a class="item " href="/organizations/easyxmen/pull_requests"><i class='iconfont icon-pull-request'></i>
+<span>Pull Requests</span>
+</a><a class="item " href="/organizations/easyxmen/events"><i class='iconfont icon-activities'></i>
+<span>动态</span>
+</a><a class="item " href="/organizations/easyxmen/members/list"><i class='iconfont icon-member'></i>
+<span>
+成员
+</span>
+<span class='ui mini circular label'>
+1
+</span>
+</a><div class='pull-right right-operate'>
+</div>
+</div>
+</div>
+</div>
+<script>
+  var $GroupAvatarImg = $('.current-group-avatar')
+  $('.verified-label').popup({
+    content : "组织域名已通过验证",
+    position: 'bottom center'
+  });
+  
+  // follow group
+  $(function() {
+    var $followGroup = $('#follow-group');
+    var $unfollowGroup = $('#unfollow-group');
+    var $followSum = $('#follow-sum');
+    var $followAction = $('.follow-action');
+    var $followersCount = $('#followers-count');
+  
+    $followGroup.on('mouseenter', function () {
+      $(this).find('i.icon.heart').removeClass('outline');
+    }).on('mouseleave', function () {
+      $(this).find('i.icon.heart').addClass('outline');
+    });
+    $followAction.on('ajax:success', '#follow-group', function(xhr, response) {
+      $followGroup.hide();
+      $unfollowGroup.show();
+      $followSum.text(response.data.followers_count);
+      $followersCount.attr('data-tooltip', response.data.followers_count);
+    }).on('ajax:success', '#unfollow-group', function(xhr, response) {
+      $unfollowGroup.hide();
+      $followGroup.show();
+      $followSum.text(response.data.followers_count);
+      $followersCount.attr('data-tooltip', response.data.followers_count);
+    }).on('ajax:error', '#follow-group, #unfollow-group', function() {
+      // Flash.show("发生意外，请稍后重试！", 'error');
+    });
+  });
+</script>
+
+<div class='ui container' id='git-group-container'>
+<style>
+  .ui.message>.close.icon {
+    top: 1em;
+  }
+</style>
+
+<div id='git-group-content'>
+<div class='ui basic segment' id='git-group-project'>
+<div class='group-featured-projects'>
+<div class='project-title'>
+<span>热门</span>
+</div>
+<div class='ui three cards' id='popular-pinned-projects'>
+<div class='ui card fluid' data-project-id='40722413'>
+<div class='content'>
+<div class='header'>
+<h4>
+<a class="pop-project-title" target="_blank" href="/easyxmen/docs">开源小满EasyXMen技术文档</a>
+</h4>
+
+</div>
+<p class='description'>
+开源小满EasyXMen技术文档。本仓为镜像仓，主仓地址：https://atomgit.com/easyxmen/docs。
+</p>
+</div>
+<div class='extra content'>
+<span class='project-language'>
+</span>
+<ul class='repo-stats'>
+<li class='watch'>
+<a href="/easyxmen/docs/watchers"><i class='iconfont icon-watch'></i>
+</a><a href="/easyxmen/docs/watchers">1
+</a></li>
+<li class='star'>
+<a href="/easyxmen/docs/stargazers"><i class='iconfont icon-star'></i>
+</a><a href="/easyxmen/docs/stargazers">3
+</a></li>
+<li class='fork'>
+<a href="/easyxmen/docs/members"><i class='iconfont icon-fork'></i>
+</a><a href="/easyxmen/docs/members">3
+</a></li>
+</ul>
+</div>
+</div>
+<div class='ui card fluid' data-project-id='45057348'>
+<div class='content'>
+<div class='header'>
+<h4>
+<a class="pop-project-title" target="_blank" href="/easyxmen/easyxmen">项目介绍</a>
+</h4>
+
+</div>
+<p class='description'>
+开源小满EasyXMen项目介绍。本仓为镜像仓。
+</p>
+</div>
+<div class='extra content'>
+<span class='project-language'>
+</span>
+<ul class='repo-stats'>
+<li class='watch'>
+<a href="/easyxmen/easyxmen/watchers"><i class='iconfont icon-watch'></i>
+</a><a href="/easyxmen/easyxmen/watchers">2
+</a></li>
+<li class='star'>
+<a href="/easyxmen/easyxmen/stargazers"><i class='iconfont icon-star'></i>
+</a><a href="/easyxmen/easyxmen/stargazers">3
+</a></li>
+<li class='fork'>
+<a href="/easyxmen/easyxmen/members"><i class='iconfont icon-fork'></i>
+</a><a href="/easyxmen/easyxmen/members">0
+</a></li>
+</ul>
+</div>
+</div>
+<div class='ui card fluid' data-project-id='40722006'>
+<div class='content'>
+<div class='header'>
+<h4>
+<a class="pop-project-title" target="_blank" href="/easyxmen/XMen">开源小满EasyXMen代码仓库</a>
+</h4>
+
+</div>
+<p class='description'>
+开源小满EasyXMen代码仓库。本仓为镜像仓，主仓地址：https://atomgit.com/easyxmen/XMen。
+</p>
+</div>
+<div class='extra content'>
+<span class='project-language'>
+</span>
+<ul class='repo-stats'>
+<li class='watch'>
+<a href="/easyxmen/XMen/watchers"><i class='iconfont icon-watch'></i>
+</a><a href="/easyxmen/XMen/watchers">4
+</a></li>
+<li class='star'>
+<a href="/easyxmen/XMen/stargazers"><i class='iconfont icon-star'></i>
+</a><a href="/easyxmen/XMen/stargazers">75
+</a></li>
+<li class='fork'>
+<a href="/easyxmen/XMen/members"><i class='iconfont icon-fork'></i>
+</a><a href="/easyxmen/XMen/members">9
+</a></li>
+</ul>
+</div>
+</div>
+<div class='ui card fluid' data-project-id='45057509'>
+<div class='content'>
+<div class='header'>
+<h4>
+<a class="pop-project-title" target="_blank" href="/easyxmen/Community">Community</a>
+</h4>
+
+</div>
+<p class='description'>
+包含社区治理制度、开发者贡献指南、开发者贡献协议、社区交流方式等内容。本仓为镜像仓。
+</p>
+</div>
+<div class='extra content'>
+<span class='project-language'>
+</span>
+<ul class='repo-stats'>
+<li class='watch'>
+<a href="/easyxmen/Community/watchers"><i class='iconfont icon-watch'></i>
+</a><a href="/easyxmen/Community/watchers">1
+</a></li>
+<li class='star'>
+<a href="/easyxmen/Community/stargazers"><i class='iconfont icon-star'></i>
+</a><a href="/easyxmen/Community/stargazers">1
+</a></li>
+<li class='fork'>
+<a href="/easyxmen/Community/members"><i class='iconfont icon-fork'></i>
+</a><a href="/easyxmen/Community/members">0
+</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class='ui tiny modal custom-modal'>
+<i class='iconfont icon-close close'></i>
+<div class='header'>
+自定义精选项目
+</div>
+<div class='ui form content'>
+<div class='upto-six-projects'>最多可选取 6 个公开仓库</div>
+<input class='ui' id='search-group-projects' placeholder='搜索项目'>
+</div>
+<div class='content' id='all-custom-projects-content'>
+<div class='all-custom-modal-projects'>
+<div class='spinner loading'>
+<i class='icon spinner loading'></i>
+</div>
+</div>
+</div>
+<div class='actions hide'>
+<div class='left-uncheck-number'>
+还能勾选
+<span>6</span>
+个
+</div>
+<input type="submit" name="commit" value="保存" id="customize-submit-tag" class="ui button orange" />
+</div>
+</div>
+<script>
+  $('#customize-pinned-projects').click(function() {
+    $('.custom-modal .actions').addClass('hide');
+    $('.all-custom-modal-projects').html('<div class="spinner loading"><i class="icon spinner loading"></div>')
+    $('.custom-modal').modal('show')
+  })
+</script>
+
+<div class='ui grid page'>
+<div class='column twelve wide'>
+<div id='group-readme'>
+<div class='ui flat nopadding segment file_holder'>
+<div class='ui inverted dimmer'>
+<div class='ui loader'></div>
+</div>
+<div class='file_title'>
+<i class='iconfont icon-readme'></i>
+<span class='file_name'>组织介绍</span>
+</div>
+<div class='file_content markdown-body'>
+<h1>&#x000A;<a id="user-content-开源小满easyxmen项目-easyxmen-project" class="anchor" href="#%E5%BC%80%E6%BA%90%E5%B0%8F%E6%BB%A1easyxmen%E9%A1%B9%E7%9B%AE-easyxmen-project"></a>开源小满EasyXMen项目 EasyXMen Project</h1>&#x000A;<h2>&#x000A;<a id="user-content-项目介绍-introduction" class="anchor" href="#%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D-introduction"></a>项目介绍 Introduction</h2>&#x000A;<p>开源小满 EasyXMen 是由开放原子开源基金会、中国汽车工业协会、普华基础软件联合中国一汽、东风汽车、长安汽车等10余家整车及芯片企业共同宣布启动的开源项目。目标是通过开源共建的方式，围绕车辆控制的各种应用场景，搭建一个高实时性、高安全性和高可靠性的车控操作系统平台，为行业内企业带来资源共享、研发合力与成本优化等多重优势，促进智能汽车产业的健康发展。<br>&#x000A;EasyXMen is an open-source project jointly initiated by the OpenAtom Foundation, China Association of Automobile Manufacturers, iSOFT Infrastructure Software, together with more than 10 automakers and chip enterprises including FAW, Dongfeng Motor, and Changan Automobile. Its goal is to build a vehicle control operating system platform with high real-time performance, high safety and high reliability for various application scenarios of vehicle control through open-source co-construction, so as to bring multiple advantages including resource sharing, collaborative R&amp;D and cost optimization to enterprises in the industry and promote the sound development of the intelligent automotive industry.</p>&#x000A;<p>项目愿景：为全球提供开放、安全、领先、高效的车控操作系统<br>&#x000A;Vision: To deliver an open, safe, leading and efficient vehicle control operating system worldwide</p>&#x000A;<h2>&#x000A;<a id="user-content-项目技术特点与主要内容-technical-features-and-main-content" class="anchor" href="#%E9%A1%B9%E7%9B%AE%E6%8A%80%E6%9C%AF%E7%89%B9%E7%82%B9%E4%B8%8E%E4%B8%BB%E8%A6%81%E5%86%85%E5%AE%B9-technical-features-and-main-content"></a>项目技术特点与主要内容 Technical Features and Main Content</h2>&#x000A;<p>开源小满 EasyXMen 是全球首个规模化、量产级安全车控操作系统开源项目。截至2025年底，已累计量产2500万套。其主要技术特点有：<br>&#x000A;EasyXMen is the world's first large-scale, mass-production-grade open-source project for safety vehicle control operating systems. By the end of 2025, it had achieved a cumulative mass production of 25 million sets. Its key technical features are as follows:</p>&#x000A;<p>a)	采用分层架构设计，将硬件、操作系统与应用程序解耦，能有效提高产品中软件的复用率，同时系统的可维护性和可扩展性也更好。<br>&#x000A;a)	It adopts a layered architecture design to decouple hardware, operating systems and applications, which effectively improves software reusability, and optimizes system maintainability and scalability.</p>&#x000A;<p>b)	具备任务管理、通信、诊断、网络管理、标定、存储等车控操作系统核心功能。<br>&#x000A;b)	It covers core functions of vehicle control operating systems, including task management, communication, diagnosis, network management, calibration and storage.</p>&#x000A;<p>c)	安全性高，通过ISO 26262 ASIL D最高安全等级产品认证。<br>&#x000A;c)	It delivers high safety performance and has passed the product certification of ISO 26262 ASIL D, the highest automotive safety level.</p>&#x000A;<p>d)	所有功能源代码完全开放，并提供免费工具、基于芯片的示例工程，以及配套的技术文档，简化用户使用难度。<br>&#x000A;d)	All functional source code is fully open. Free tool, chip-based sample projects and supporting technical documents are provided to reduce user operation difficulty.</p>&#x000A;<p>e)	满足整车车身域、动力域、底盘域、智能驾驶域和智能座舱域的各类控制器需求。<br>&#x000A;e)	It satisfies the requirements of various controllers in the body domain, powertrain domain, chassis domain, intelligent driving domain and intelligent cockpit domain of complete vehicles.</p>&#x000A;<p>项目现已上线全部功能协议栈的源代码，同时提供工具的免费使用安装包、基于芯片的可运行示例工程，以及相关的手册文档，以便用户可以更快上手使用。<br>&#x000A;The project has launched the source code of all functional protocol stacks. It also provides free tool installation packages, chip-based runnable sample projects and relevant manuals, helping users get started rapidly.</p>&#x000A;<p><img src="/easyxmen/easyxmen/raw/master/profile/profile/figures/README/content.png" alt="图片"></p>&#x000A;<h2>&#x000A;<a id="user-content-项目发版规划-release-plan" class="anchor" href="#%E9%A1%B9%E7%9B%AE%E5%8F%91%E7%89%88%E8%A7%84%E5%88%92-release-plan"></a>项目发版规划 Release Plan</h2>&#x000A;<p>开源小满EasyXMen未来将执行规范化版本发布计划：每年发布一个主版本，每半年基于上一主版本推出patch更新版本，持续保障平台稳定性与迭代能力。patch版本与主版本保持完全兼容，支持用户平滑迁移与升级。主版本及patch版本发布后，上一历史版本将停止维护，建议用户及时升级至最新版本。<br>&#x000A;EasyXMen will implement a standardized release strategy going forward: one major version annually, and a patch update based on the preceding major version every six months. This will continuously ensure platform stability and iterative capability. Patch versions remain fully compatible with major versions, enabling smooth migration and upgrade for users. Following the release of a new major version or patch version, the previous release will be discontinued. Users are recommended to upgrade to the latest version in a timely manner.</p>&#x000A;<h2>&#x000A;<a id="user-content-快捷入口-quick-links" class="anchor" href="#%E5%BF%AB%E6%8D%B7%E5%85%A5%E5%8F%A3-quick-links"></a>快捷入口 Quick Links</h2>&#x000A;<ul>&#x000A;<li>&#x000A;<p><a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.com%2Fwelcome.html%3Fchannel%3D3">开源小满开发平台</a>：面向全球 OEM、Tier1 及行业伙伴，提供专业工程化支撑，助力缩短开发周期、降低开发成本，加速向量产平滑过渡。（内含BSW及SWC工具、代码及配置工程等）<br>&#x000A;<a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.com%2Fwelcome.html%3Fchannel%3D3">EasyXMen Development Platform</a>: Designed for OEMs, Tier 1 suppliers, and industry partners worldwide, the platform provides professional engineering support to help shorten development cycles, reduce development costs, and accelerate a smooth transition to mass production. (Includes BSW and SWC tools, source code projects, configuration projects, and other resources.)</p>&#x000A;</li>&#x000A;<li>&#x000A;<p><a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.com%2Fwelcome_rm.html%3Fchannel%3D3">开源小满学习版</a>：推荐场景为个人学习、院校/机构教学、初步功能评估。如需用于实际项目，建议申请<a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.com%2Fwelcome.html%3Fchannel%3D3">开源小满开发平台</a>。（内含BSW工具、代码及配置工程等）<br>&#x000A;<a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.com%2Fwelcome_rm.html%3Fchannel%3D3">EasyXMen Learning Edition</a>: Recommended for individual learning, teaching at educational institutions and training organizations, and preliminary functional evaluation. For use in actual development projects, users are advised to apply for access to the <a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.com%2Fwelcome.html%3Fchannel%3D3">EasyXMen Development Platform</a>. (Includes BSW tools, source code projects, configuration projects, and other resources.)</p>&#x000A;</li>&#x000A;<li>&#x000A;<p><a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.openatom.tech%2F">社区主页（Community Homepage）</a></p>&#x000A;</li>&#x000A;<li>&#x000A;<p><a href="https://gitee.com/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen">项目主页（Project Homepage）</a></p>&#x000A;<ul>&#x000A;<li>&#x000A;<p><a href="https://gitee.com/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen%2FXMen">代码仓（Code Repository）</a></p>&#x000A;</li>&#x000A;<li>&#x000A;<p><a href="https://gitee.com/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen%2Fdocs">文档仓（Documentation Repository）</a></p>&#x000A;<ul>&#x000A;<li><a href="https://gitee.com/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen%2Fdocs%2Ftree%2Fmaster%2FReleaseNotes">发布说明（Release Notes）</a></li>&#x000A;<li><a href="https://gitee.com/link?target=https%3A%2F%2Feasyxmen.atomgit.com%2F">用户手册（User Manual）</a></li>&#x000A;</ul>&#x000A;</li>&#x000A;</ul>&#x000A;</li>&#x000A;</ul>&#x000A;<p>说明：用户手册内含快速上手指南、参考手册、集成手册、开发平台工程说明等文档，页面右上角可选择对应版本的文档，左侧导航栏为所选版本的目录。<br>&#x000A;Note: The User Manual contains documents such as the Quick Start Guide, Module Reference Manual, Integration Instruction Manual, and Development Plantform Project Description. On these documentation pages, you can select the corresponding version of the documentation in the top-right corner of the page. The left-side navigation will then show the table of contents for that version.</p>&#x000A;<ul>&#x000A;<li>&#x000A;<p><a href="https://gitee.com/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen%2FCommunity%2Fblob%2Fmaster%2FStudy.md">技术视频（Technical Videos）</a></p>&#x000A;</li>&#x000A;<li>&#x000A;<p><a href="/easyxmen/easyxmen/blob/master/profile/profile/figures/README/WeChat_QR_code.png">微信交流群（WeChat Group）</a>&#x000A;由于群内已超200人，只能邀请进群，所以请先扫码加个人号（备注：加小满社区群），通过后会拉您进群  。（The group has exceeded 200 members, and new members can only join by invitation. Please scan the QR code to add the personal WeChat account (remark: Join the EasyXMen Community Group). You will be added to the group after your request is approved.）</p>&#x000A;</li>&#x000A;</ul>&#x000A;<h2>&#x000A;<a id="user-content-如何参与社区共建-how-to-participate-in-community-co-construction" class="anchor" href="#%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E%E7%A4%BE%E5%8C%BA%E5%85%B1%E5%BB%BA-how-to-participate-in-community-co-construction"></a>如何参与社区共建 How to Participate in Community Co-construction</h2>&#x000A;<p>查看<a href="https://gitee.com/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen%2FCommunity">社区治理</a><br>&#x000A;View <a href="https://gitee.com/link?target=https%3A%2F%2Fatomgit.com%2Feasyxmen%2FCommunity">Community</a></p>&#x000A;<h2>&#x000A;<a id="user-content-许可协议-license-agreement" class="anchor" href="#%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE-license-agreement"></a>许可协议 License Agreement</h2>&#x000A;<p>项目主要遵循LGPL V2.1开源协议，并附有例外条款，具体请参考各代码仓LICENSE声明。<br>&#x000A;The project is primarily governed by the LGPL V2.1 open-source license, with additional exception clauses. For details, please refer to the LICENSE file in each code repository.</p>&#x000A;<h2>&#x000A;<a id="user-content-联系方式-contact-information" class="anchor" href="#%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F-contact-information"></a>联系方式 Contact Information</h2>&#x000A;<p>社区邮箱：<a href="mailto:easyxmen_community@i-soft.com.cn">easyxmen_community@i-soft.com.cn</a><br>&#x000A;Community Email: <a href="mailto:easyxmen_community@i-soft.com.cn">easyxmen_community@i-soft.com.cn</a></p>
+</div>
+</div>
+</div>
+
+</div>
+<div class='column four group-right-sidebar ml-3 wide'>
+<div class='git-group-achievement'>
+<div class='row header'>
+成就
+</div>
+<div class='achievement-item__list mb-2'>
+<a class="achievement-item mr-2" title="组织下的所有仓库总数" href="/organizations/easyxmen/projects"><div class='count'>
+4
+</div>
+<div class='text-muted'>
+仓库
+</div>
+</a><a class="achievement-item" title="组织下所有仓库的 PR 总数" href="/organizations/easyxmen/pull_requests?status=all"><div class='count'>
+0
+</div>
+<div class='text-muted'>
+PR
+</div>
+</a></div>
+<div class='achievement-item__list'>
+<div class='achievement-item mr-2' title='组织下的所有仓库被 Star 的总数'>
+<div class='count'>
+82
+</div>
+<div class='text-muted'>
+Star
+</div>
+</div>
+<div class='achievement-item' title='组织下的所有仓库被 Fork 的总数'>
+<div class='count'>
+12
+</div>
+<div class='text-muted'>
+Fork
+</div>
+</div>
+</div>
+</div>
+<div id='popular-languages'>
+<div class='row header'>
+仓库语言
+</div>
+<div class='ui grid'>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="C" href="/organizations/easyxmen/projects?lang=C"><strong>C</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 49.85%;'></div>
+</div>
+<div class='three wide column pr-0'>50%</div>
+</div>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="JavaScript" href="/organizations/easyxmen/projects?lang=JavaScript"><strong>JavaScript</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 16.8%;'></div>
+</div>
+<div class='three wide column pr-0'>17%</div>
+</div>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="HTML" href="/organizations/easyxmen/projects?lang=HTML"><strong>HTML</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 11.45%;'></div>
+</div>
+<div class='three wide column pr-0'>11%</div>
+</div>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="Python" href="/organizations/easyxmen/projects?lang=Python"><strong>Python</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 8.4%;'></div>
+</div>
+<div class='three wide column pr-0'>8%</div>
+</div>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="Batchfile" href="/organizations/easyxmen/projects?lang=Batchfile"><strong>Batchfile</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 6.45%;'></div>
+</div>
+<div class='three wide column pr-0'>6%</div>
+</div>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="Makefile" href="/organizations/easyxmen/projects?lang=Makefile"><strong>Makefile</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 4.65%;'></div>
+</div>
+<div class='three wide column pr-0'>5%</div>
+</div>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="Other" href="/organizations/easyxmen/projects?lang=Other"><strong>Other</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 2.3%;'></div>
+</div>
+<div class='three wide column pr-0'>2%</div>
+</div>
+<div class='row language-row pt-0 pb-1'>
+<div class='six wide column pr-0 pl-0 lang-name'>
+<a title="Unix Assembly" href="/organizations/easyxmen/projects?lang=Unix+Assembly"><strong>Unix Assembly</strong>
+</a></div>
+<div class='seven wide column pr-0'>
+<div class='language-bar' style='width: 0.1%;'></div>
+</div>
+<div class='three wide column pr-0'>&lt;1%</div>
+</div>
+</div>
+</div>
+<div id='git-group-member-list'>
+<div class='row header'>
+成员（1）
+</div>
+<div class='member-image-list'>
+<div class='member-item' data-username='easyxmen_admin'>
+<div class='js-popover-card'>
+<a class="ui avatar image" target="_blank" href="/easyxmen_admin"><img src="https://foruda.gitee.com/avatar/1745496756744717258/15062622_easyxmen_1745496756.png!avatar60" alt="15062622 easyxmen 1745496756" /></a>
+<!-- /10th-todo:判断src -->
+</div>
+<span class='member-user-name js-popover-card'>
+开源小满 EasyXMen
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+<footer id='git-footer-main'>
+<div class='ui container'>
+<div class='logo-row'>
+<a href="https://gitee.com"><img alt='Gitee - 基于 Git 的代码托管和研发协作平台' class='logo-img logo-light' src='/static/images/logo-black.svg?t=158106666'>
+<img alt='Gitee - 基于 Git 的代码托管和研发协作平台' class='logo-img logo-dark' src='/static/images/logo-white-next.svg?t=158106666'>
+</a></div>
+<div class='name-important'>
+北京奥思研工智能科技有限公司版权所有
+</div>
+<div class='ui two column grid d-flex-center'>
+<div class='eight wide column git-footer-left'>
+<div class='ui four column grid' id='footer-left'>
+<div class='column'>
+<div class='ui link list'>
+<div class='item'>
+<a class="item" href="/all-about-git">Git 大全</a>
+</div>
+<div class='item'>
+<a class="item" rel="nofollow" href="https://help.gitee.com/learn-Git-Branching/">Git 命令学习</a>
+</div>
+<div class='item'>
+<a class="item" rel="nofollow" href="https://copycat.gitee.com/">CopyCat 代码克隆检测</a>
+</div>
+<div class='item'>
+<a class="item" href="/appclient">APP与插件下载</a>
+</div>
+</div>
+</div>
+<div class='column'>
+<div class='ui link list'>
+<div class='item'>
+<a class="item" href="/gitee-stars">Gitee 封面人物</a>
+</div>
+<div class='item'>
+<a class="item" href="/gvp">GVP 项目</a>
+</div>
+<div class='item'>
+<a class="item" rel="nofollow" href="https://blog.gitee.com/">Gitee 博客</a>
+</div>
+<div class='item'>
+<a class="item" href="/enterprises#nonprofit-plan">Gitee 公益计划</a>
+</div>
+<div class='item'>
+<a class="item" href="https://gitee.com/features/gitee-go">Gitee 持续集成</a>
+</div>
+</div>
+</div>
+<div class='column'>
+<div class='ui link list'>
+<div class='item'>
+<a class="item" href="/api/v5/swagger">OpenAPI</a>
+</div>
+<div class='item'>
+<a class="item" href="https://gitee.com/oschina/mcp-gitee">MCP Server</a>
+</div>
+<div class='item'>
+<a class="item" href="https://help.gitee.com">帮助文档</a>
+</div>
+<div class='item'>
+<a class="item" href="/self_services">在线自助服务</a>
+</div>
+<div class='item'>
+<a class="item" href="/help/articles/4378">更新日志</a>
+</div>
+</div>
+</div>
+<div class='column'>
+<div class='ui link list'>
+<div class='item'>
+<a class="item" href="/about_us">关于我们</a>
+</div>
+<div class='item'>
+<a class="item" rel="nofollow" href=" https://gitee.com/oschina/jobs">加入我们</a>
+</div>
+<div class='item'>
+<a class="item" href="/terms">使用条款</a>
+</div>
+<div class='item'>
+<a class="item" href="/oschina/git-osc/issues">意见建议</a>
+</div>
+<div class='item'>
+<a class="item" href="/links.html">合作伙伴</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class='eight wide column right aligned followus git-footer-right'>
+<div class='qrcode mr-1'>
+<div class='qrcode-box'>
+<img alt="技术交流QQ群" src="https://cn-assets.gitee.com/assets/communication_QR-3b8de44bedfd3cf6c52c96b1a05771c6.png" />
+</div>
+<p class='mt-1 mini_app-text'>技术交流QQ群</p>
+</div>
+<div class='qrcode'>
+<div class='qrcode-box'>
+<img alt="微信服务号" class="weixin-qr" src="https://cn-assets.gitee.com/assets/qrcode-weixin-260803-3cfc55f0e5e92feab6cf176e2d5df4b3.jpg" />
+</div>
+<p class='mt-1 weixin-text'>微信服务号</p>
+</div>
+<div class='phone-and-qq column'>
+<div class='ui list official-support-container'>
+<div class='item'></div>
+<div class='item mail-and-zhihu'>
+<a rel="nofollow" href="mailto:git@oschina.cn"><i class='iconfont icon-msg-mail'></i>
+<span id='git-footer-email'>git#oschina.cn</span>
+</a></div>
+<div class='item tel'>
+<a>
+<i class='iconfont icon-tel'></i>
+<span>企业版在线使用：400-606-0201</span>
+</a>
+</div>
+<div class='item tel'>
+<a class='d-flex'>
+<i class='iconfont icon-tel mt-05 mr-05'></i>
+<span>专业版私有部署：</span>
+<div>
+赖经理 13058176526
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class='bottombar'>
+<div class='ui container'>
+<div class='ui d-flex d-flex-between'>
+<div class='seven wide column partner d-flex'>
+<div class='open-atom d-flex-center'>
+<img class="logo-openatom mr-1" alt="开放原子开源基金会" src="https://cn-assets.gitee.com/assets/logo-openatom-new-955174a984c899d2e230d052bdc237cf.svg" />
+<a target="_blank" rel="nofollow" href="https://www.openatom.org/">开放原子开源基金会</a>
+<div class='sub-title ml-1'>合作代码托管平台</div>
+</div>
+<div class='report-12377 d-flex-center ml-3'>
+<img class="report-12377__logo mr-1" alt="违法和不良信息举报中心" src="https://cn-assets.gitee.com/assets/12377@2x-1aa42ed2d2256f82a61ecf57be1ec244.png" />
+<a target="_blank" rel="nofollow" href="https://www.12377.cn">违法和不良信息举报中心</a>
+</div>
+<div class='copyright ml-3'>
+<a rel="nofollow" href="http://beian.miit.gov.cn/">京ICP备2025119063号</a>
+</div>
+<div class='beian d-flex-center ml-2'>
+<img class="report-12377__logo ml-1" alt="京公网安备11011502039387号" src="https://cn-assets.gitee.com/assets/beian-30b2e25c5da148efae50f89073b26816.png" />
+<a target="_blank" rel="nofollow" href="https://beian.mps.gov.cn/#/query/webSearch?code=11011502039387">京公网安备11011502039387号</a>
+</div>
+</div>
+<div class='nine wide column right aligned'>
+<i class='icon world'></i>
+<a href="/language/zh-CN">简 体</a>
+/
+<a href="/language/zh-TW">繁 體</a>
+/
+<a href="/language/en">English</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+
+<script>
+  var officialEmail = $('#git-footer-email').text()
+  $('#git-footer-main .icon-popup').popup({ position: 'bottom center' })
+  $('#git-footer-email').text(officialEmail.replace('#', '@'))
+  window.gon.popover_card_locale = {
+    follow:"关注",
+    unfollow:"已关注",
+    gvp_title: "GVP - Gitee 最有价值开源项目",
+    project: "项目",
+    org: "开源组织",
+    member: "",
+    author: "作者",
+    user_blocked: "该用户已被屏蔽或已注销",
+    net_error: "网络错误",
+    unknown_exception: "未知异常"
+  }
+  window.gon.select_message = {
+    placeholder: "请输入个人空间地址或完整的邮箱地址"
+  }
+</script>
+<script src="https://cn-assets.gitee.com/webpacks/popover_card-bfd9ff90603e23ef133f.bundle.js"></script>
+<link rel="stylesheet" media="all" href="https://cn-assets.gitee.com/webpacks/css/gitee_nps-ae0dbee40f6ddc72015a.css" />
+<script src="https://cn-assets.gitee.com/webpacks/gitee_nps-3da0deab0b59d5e7f7a4.bundle.js"></script>
+<script src="https://cn-assets.gitee.com/webpacks/gitee_icons-db24f196ed7cfb3a6136.bundle.js"></script>
+
+
+
+<div class='side-toolbar'>
+<div class='button toolbar-help'>
+<i class='iconfont icon-help'></i>
+</div>
+<div class='ui popup left center dark'>点此查找更多帮助</div>
+<div class='toolbar-help-dialog'>
+<div class='toolbar-dialog-header'>
+<h3 class='toolbar-dialog-title'>搜索帮助</h3>
+<form class="toolbar-help-search-form" action="/help/load_keywords_data" accept-charset="UTF-8" method="get"><input name="utf8" type="hidden" value="&#x2713;" />
+<div class='ui icon input fluid toolbar-help-search'>
+<input name='keywords' placeholder='请输入产品名称或问题' type='text'>
+<i class='icon search'></i>
+</div>
+</form>
+
+<i class='iconfont icon-close toolbar-dialog-close-icon'></i>
+</div>
+<div class='toolbar-dialog-content'>
+<div class='toolbar-help-hot-search'>
+<div class='toolbar-roll'>
+<a class="init active" title="Git 命令在线学习" href="https://help.gitee.com/learn-git-branching/?utm_source==gitee-help-widget"><i class='Blue icon icon-command iconfont'></i>
+<span>Git 命令在线学习</span>
+</a><a class="init " title="如何在 Gitee 导入 GitHub 仓库" href="https://gitee.com/help/articles/4261?utm_source==gitee-help-widget"><i class='icon icon-clipboard iconfont orange'></i>
+<span>如何在 Gitee 导入 GitHub 仓库</span>
+</a></div>
+<div class='toolbar-list'>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4114">Git 仓库基础操作</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4166">企业版和社区版功能对比</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4191">SSH 公钥设置</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4194">如何处理代码冲突</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4232">仓库体积过大，如何减小？</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4279">如何找回被删除的仓库数据</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4283">Gitee 产品配额说明</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4284">GitHub仓库快速导入Gitee及同步更新</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4328">什么是 Release（发行版）</a>
+</div>
+<div class='toolbar-list-item'>
+<a href="/help/articles/4354">将 PHP 项目自动发布到 packagist.org</a>
+</div>
+</div>
+</div>
+<div class='toolbar-help-search-reseult'></div>
+</div>
+</div>
+<script>
+  var opt = { position: 'left center'};
+  var $helpSideToolbar = $('.button.toolbar-help');
+  var $toolbarRoll = $('.toolbar-roll');
+  
+  $(function() {
+    if (false) {
+      $helpSideToolbar.popup(opt).popup({lastResort:'left center'})
+    } else {
+      $helpSideToolbar.popup({lastResort:'left center'}).popup('show', opt);
+      setTimeout(function() {
+        $helpSideToolbar.popup('hide', opt);
+      }, 3000);
+    }
+  
+    if ($toolbarRoll.length) {
+      setInterval(function() {
+        var $nextActiveLink = $toolbarRoll.find('a.active').next();
+        if (!$nextActiveLink.length) {
+          $nextActiveLink = $toolbarRoll.find('a:first-child');
+        }
+        $nextActiveLink.attr('class', 'active').siblings().removeClass('active init');
+      }, 5000);
+    }
+  })
+</script>
+
+<div class='button gotop popup' id='gotop'>
+<i class='iconfont icon-top'></i>
+</div>
+<div class='ui popup dark'>回到顶部</div>
+</div>
+<style>
+  .side-toolbar .bdsharebuttonbox a {
+    font-size: 24px;
+    color: white !important;
+    opacity: 0.9;
+    margin: 6px 6px 0px 6px;
+    background-image: none;
+    text-indent: 0;
+    height: auto;
+    width: auto;
+  }
+</style>
+<style>
+  #udesk_btn a {
+    margin: 0px 20px 167px 0px !important;
+  }
+</style>
+<script>
+  (function() {
+    $('#project-user-message').popup({
+      position: 'left center'
+    });
+  
+  }).call(this);
+</script>
+<script>
+  Gitee.initSideToolbar()
+</script>
+
+
+
+
+
+<script src="https://cn-assets.gitee.com/webpacks/mermaid_render-6cc4f65d3aef3eb03851.bundle.js"></script>
+</body>
+</html>
