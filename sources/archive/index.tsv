@@ -645,3 +645,17 @@
 2026-12-03T17:37:49Z	https://www.eeas.europa.eu/eeas/eu-asean-33rd-joint-cooperation-committee-jcc-meeting_en	www.eeas.europa.eu-31e7f11b5b.agent.html	research-agent	200	8a0162cea76a057a7100d58051eb36dc3902ac26d48b077a19df1208c4c6865d
 2026-12-03T17:37:49Z	https://www.developingtelecoms.com/telecom-technology/data-centres-networks/18504-malaysia-launches-sovereign-ai-stack-with-deepseek-and-huawei-gpus.html	www.developingtelecoms.com-258ca72137.agent.html	research-agent	200	9cd131056f058e0626f31d4d415c8330d43678ae1091144615de34586bf65f33
 2026-12-03T17:37:49Z	https://developingtelecoms.com/telecom-technology/data-centres-networks/18512-malaysia-ministry-backtracks-on-use-of-huawei-gpus-in-sovereign-ai-stack.html	developingtelecoms.com-b4ad93102c.agent.html	research-agent	200	d96b5841f35b0db09a5d9add52ad94f9fd958cceeab5f6a4ed258e8114b7fda8
+2026-12-03T23:39:14Z	https://api.github.com/repos/deepseek-ai/deepseek-harness	api.github.com-f74237ea9b.agent.json	research-agent	200	d99e2db075df2ec6cef069a89de853c0d06d7e570ce2ea6e0f242b28fbedc84b
+2026-12-03T23:39:14Z	https://api.github.com/repos/langgenius/dify	api.github.com-76b9c2e890.agent.json	research-agent	200	1886db299542ec76a598b77bf0a4c0a43fddf6229138458cb3652c8a18d9aeaf
+2026-12-03T23:39:14Z	https://www.star-history.com/blog/deepseek-harness-beats-openclaw-fastest-200k-stars	www.star-history.com-48ab3d8724.agent.html	research-agent	200	5a5e3d65f67cacb60d12543e66bd0b534201bd221f2ca02dcae06e8b987161b3
+2026-12-03T23:39:14Z	https://api.github.com/repos/deepseek-ai/DeepEP-Ascend	api.github.com-9faa6eb995.agent.json	research-agent	200	b39cb5583fc06c9cea6e7bc10eb93aeb360b652f42b945ead8fa56beaf6a018a
+2026-12-03T23:39:14Z	https://api.github.com/repos/QwenLM/Qwen3	api.github.com-becece76ed.agent.json	research-agent	200	19400cb5cf9d0e65fc70e2140fa46a47b7af976b3c5a943ac01de3c293de666b
+2026-12-03T23:39:14Z	https://api.github.com/orgs/QwenLM/repos?sort=pushed&per_page=15	api.github.com-2f88dfd3c0.agent.json	research-agent	200	845e334ac9a6362c0632ffba2da9af4eadc207862c9b65b4ffa62d75e3cf066b
+2026-12-03T23:39:14Z	https://gitee.com/api/v5/repos/openeuler/kernel	gitee.com-98e75936ba.agent.json	research-agent	200	3979b32b5bb70ace7e0828ae7bb472dd4265e3aad0d80f5cf647e9a6f61a5a4b
+2026-12-03T23:39:14Z	https://gitee.com/api/v5/repos/mindspore/mindspore	gitee.com-4f2693c708.agent.json	research-agent	200	ad95e99797d2f635c05d4550f2bfa9b4b3740957a817b444fa8ec83ade583d55
+2026-12-03T23:39:14Z	https://gitcode.csdn.net/6b03abcde5f4ca4eff933859.html	gitcode.csdn.net-c6bb22b051.agent.html	research-agent	200	5a879c6d120eb3946926abd26ee3c3ad3fad5904a329984da7908364e0b261c9
+2026-12-03T23:39:14Z	https://gitcode.csdn.net/6afa5dc6e5f4ca4eff91ab83.html	gitcode.csdn.net-3f5576bd7c.agent.html	research-agent	200	f56c2cf3bf9cf0e58031a86d62b32827a66a75fb9bb16a17dca3f5bdbb95401a
+2026-12-03T23:39:14Z	https://www.ithome.com/1/015/411.htm	www.ithome.com-a9c8a28acd.agent.html	research-agent	200	b088374b6da4c3603725faae59ab5674e1279c8a69ebfe0031c663823bfc87cf
+2026-12-03T23:39:14Z	https://m.c114.com.cn/w126-1321808.html	m.c114.com.cn-7c4c339249.agent.html	research-agent	200	5e920a4d03b8c326508bfc4417be9feef0382c799aa32572f39d3b134a0a45a8
+2026-12-03T23:39:14Z	https://m.c114.com.cn/w126-1321815.html	m.c114.com.cn-914bb00c8a.agent.html	research-agent	200	60100c56666d6a8df5e02e133bb060fa98e95946097b4cf10743d3cb98485440
+2026-12-03T23:39:14Z	https://m.gmw.cn/2026-11/21/content_1304587920.htm	m.gmw.cn-9aa93ed68b.agent.html	research-agent	200	0e1c631987e72eb550560ce97062681f524d51908550f777dc3552d3871c79a2
