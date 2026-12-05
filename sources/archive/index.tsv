@@ -690,3 +690,17 @@
 2026-12-04T23:27:51Z	https://www.mfa.gov.cn/eng/wjb/zzjg_663340/jks_665232/kjfywj_665252/202511/t20251113_11752345.html	www.mfa.gov.cn-4898d4d167.agent.html	research-agent	200	06e6c28c025f5103efc87f06e1aa366f879c7ae2f369ecbee418b0b7f4a78e2c
 2026-12-04T23:27:51Z	https://cna.com.tw/news/aopl/202609210318.aspx	cna.com.tw-727365d571.agent.html	research-agent	200	5b415f03eaf497001f8250cd284176e6175efbf5b014f801595660d0c2511751
 2026-12-04T23:27:51Z	https://www.mfa.gov.cn/zyxw/202602/t20260225_11863559.shtml	www.mfa.gov.cn-cc577c0a0a.agent.html	research-agent	200	cc4a1ca8293799051459448f3623bfd46be380160842163cf6867dfa38890854
+2026-12-05T05:33:05Z	https://www.itsec.gov.cn/aqkkcp/cpgg/	www.itsec.gov.cn-5e1e904e4f.agent.html	research-agent	200	46be489c0a75543c2e465dea524d989e217be6512964be3d09515ee8d4db5dd5
+2026-12-05T05:33:05Z	https://www.itsec.gov.cn/aqkkcp/cpgg/202312/t20231226_162074.html	www.itsec.gov.cn-8bb46c9e5b.agent.html	research-agent	200	6495b7e62253b231e1a789cf4003fb6f8708c46f511bd8383cbb72d11d0e5e09
+2026-12-05T05:33:05Z	https://github.com/openbmc/openbmc/commit/a01b4dd3935ae229262ce44b1dbb4212c58e07ca	github.com-97e5bbaa3a.agent.patch	research-agent	200	40e45df9e360cf00104c1f0f57cb7bfbfa9758a65c25456cf2dd03e514c69506
+2026-12-05T05:33:05Z	https://github.com/openbmc/openbmc/tree/master/meta-ieisystem	github.com-2e7ce5154d.agent.txt	research-agent	200	7cfcb41139bc56e33e95a755da3472429bf22573291efbee6e9ad045d2bcfe2f
+2026-12-05T05:33:05Z	https://github.com/apache/nuttx	github.com-879423e030.agent.txt	research-agent	200	d15fbcb4357417acc72b4d9f171121b30d4f533cd9ebbc412b3d891e73b18ea1
+2026-12-05T05:33:05Z	https://github.com/bytecodealliance/wasm-micro-runtime	github.com-c53d25bdd9.agent.txt	research-agent	200	92788d38920b154d671ae8754123f9781ee021e86a7a40c5a5497c148d0a0401
+2026-12-05T05:33:05Z	https://www.cncf.io/announcements/2020/06/23/cloud-native-computing-foundation-announces-harbor-graduation/	www.cncf.io-e96adaa704.agent.html	research-agent	200	29be6403bf30d20e665fd36e4f0db36660505bf3995ae203f3da68f81bd63b77
+2026-12-05T05:33:05Z	https://github.com/goharbor/harbor	github.com-49cb778078.agent.txt	research-agent	200	76245162d34325a2bd9091d5f879d08825a38f6216cf4d21d5b933d11f0b76cd
+2026-12-05T05:33:05Z	https://www.cncf.io/projects/curve/	www.cncf.io-ffb1311f03.agent.html	research-agent	200	c47c8fe652ed80ec08755e2e587ff9a429505e7f0619e4ba54b4359d9c1fc529
+2026-12-05T05:33:05Z	https://www.cncf.io/projects/superedge/	www.cncf.io-a1123c6a47.agent.html	research-agent	200	6b7c23ce7ca32892b06f0ceb9c8794201c47afd27414c8df923f666873cc0b91
+2026-12-05T05:33:05Z	https://incubator.apache.org/projects/hugegraph.html	incubator.apache.org-d5adadb718.agent.html	research-agent	200	ae2594125fab5483981c1740490116575e4994f407fbcf1d66f0a5ebb0a34f38
+2026-12-05T05:33:05Z	https://news.apache.org/foundation/entry/the-apache-software-foundation-announces-new-top-level-project-3	news.apache.org-d0009050d2.agent.html	research-agent	200	72ef2b47aaf6575a4c2003e82195eff52e83db55baf4bcb441d1a721ad069b56
+2026-12-05T05:33:05Z	https://static.cninfo.com.cn/finalpage/2026-01-28/1224953119.PDF	static.cninfo.com.cn-7f31273fa6.agent.pdf	research-agent	200	5e866da0eba9e7e9c5b3159a0ba385c40caddcee7c4911cc95967be471e5d9ee
+2026-12-05T05:33:05Z	https://github.com/ccfos/nightingale/blob/deb85b9c68b73edbfcb09625c4e7f84f00f361dc/README.md	github.com-64b2483417.agent.md	research-agent	200	325521b8712af12bc2db28d74af7e0aaaa4939eadcd7a2fcf8e0c3a5596befd9

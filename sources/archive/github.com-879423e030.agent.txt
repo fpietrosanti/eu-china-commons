@@ -1,0 +1,14 @@
+Source: https://github.com/apache/nuttx.git (bare clone, --filter=tree:0, fetched 2026-12-05, branch master, head committer date 2026-12-04)
+Command: git log --since=2025-12-01 --until=2026-12-01 --no-merges --format=%ae HEAD | count by author email domain
+Non-merge commits in window: 8770
+Top author email domains:
+   3775 xiaomi.com
+   2320 gmail.com
+    828 railab.me
+    228 users.noreply.github.com
+    220 espressif.com
+    129 bytedance.com
+    128 sony.com
+    113 tii.ae
+     94 qq.com
+     91 linumiz.com

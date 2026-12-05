@@ -1,0 +1,15 @@
+Source: https://github.com/goharbor/harbor.git (bare clone, --filter=tree:0, fetched 2026-12-05)
+First commits (git log --reverse, format date|author|email|subject):
+Mon Feb 1 19:59:10 2016 +0800|Tan Jiang|jiangd@vmware.com|Initial commit
+Wed Feb 17 11:27:23 2016 +0800|Tan Jiang|jiangd@vmware.com|update dockerfile and compose template
+Wed Feb 17 14:29:05 2016 +0800|Tan Jiang|jiangd@vmware.com|refinement
+Wed Feb 17 14:31:51 2016 +0800|reasonerjt|jiangd@vmware.com|Merge pull request #1 from reasonerjt/master
+Fri Feb 19 12:34:18 2016 +0800|kunw|kunw@vmware.com|fixed query dates params of access log filter
+Fri Feb 19 13:01:58 2016 +0800|Tan Jiang|jiangd@vmware.com|switch to /vendor, remove docker/distribution docker/libtrust go-sql-driver/mysql, and update Dockerfile to use go get to download these packages.
+Non-merge commits 2025-12-01..2026-12-01 by author email domain:
+    173 gmail.com
+    149 users.noreply.github.com
+     33 container-registry.com
+     19 broadcom.com
+     18 8gears.com
+     14 hotmail.com
