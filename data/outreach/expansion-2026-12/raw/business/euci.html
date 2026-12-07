@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en-gb">
+
+<head>
+<script type="text/javascript">  (function(){   function blockCookies(disableCookies, disableLocal, disableSession){   if(disableCookies == 1){   if(!document.__defineGetter__){   Object.defineProperty(document, 'cookie',{   get: function(){ return ''; },   set: function(){ return true;}   });   }else{   var oldSetter = document.__lookupSetter__('cookie');   if(oldSetter) {   Object.defineProperty(document, 'cookie', {   get: function(){ return ''; },   set: function(v){   if(v.match(/reDimCookieHint\=/) || v.match(/2cde4976475a3c30960f94f1786591e7\=/)) {   oldSetter.call(document, v);   }   return true;   }   });   }   }   var cookies = document.cookie.split(';');   for (var i = 0; i < cookies.length; i++) {   var cookie = cookies[i];   var pos = cookie.indexOf('=');   var name = '';   if(pos > -1){   name = cookie.substr(0, pos);   }else{   name = cookie;   }   if(name.match(/reDimCookieHint/)) {   document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT';   }   }   }   if(disableLocal == 1){   window.localStorage.clear();   window.localStorage.__proto__ = Object.create(window.Storage.prototype);   window.localStorage.__proto__.setItem = function(){ return undefined; };   }   if(disableSession == 1){   window.sessionStorage.clear();   window.sessionStorage.__proto__ = Object.create(window.Storage.prototype);   window.sessionStorage.__proto__.setItem = function(){ return undefined; };   }   }   blockCookies(1,1,1);   }());   </script>
+
+
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-script-type" content="text/javascript" />
+<meta http-equiv="cache-control" content="no-cache" />
+<meta http-equiv="expires" content="0" />
+
+<meta name="robots" content="index,follow" />
+<meta name="robots" content="noarchive" />
+<meta name="robots" content="noodp" />
+<meta name="robots" content="noydir" />
+
+<meta name="viewport" content="width=480" />
+
+<meta charset="utf-8">
+	<meta name="rights" content="© 2013 – EUCBA">
+	<meta name="description" content="The EUCBA is an international federation of non-profit organisations in EU countries, promoting economic and trade relations between European enterprises and Ch">
+	<meta name="generator" content="Joomla! - Open Source Content Management">
+	<title>Home - EUCBA</title>
+	<link href="https://www.eucba.org/zhs/" rel="alternate" hreflang="zh-CN">
+	<link href="https://www.eucba.org/zht/" rel="alternate" hreflang="zh-HK">
+	<link href="https://www.eucba.org/en/" rel="alternate" hreflang="en-GB">
+	<link href="/media/system/images/favicon.ico" rel="icon" type="image/x-icon">
+	<link href="/favicon.ico" rel="icon" type="image/vnd.microsoft.icon">
+
+<link href="/templates/eucba2014/css/global.css?c77551" rel="stylesheet">
+	<link href="/media/vendor/joomla-custom-elements/css/joomla-alert.min.css?0.4.1" rel="stylesheet">
+	<link href="/plugins/system/cookiehint/css/style_eucba.css?c77551" rel="stylesheet">
+	<style>#redim-cookiehint-bottom {position: fixed; z-index: 99999; left: 0px; right: 0px; bottom: 0px; top: auto !important;}</style>
+
+<script src="/templates/eucba2014/js/bib/jquery.min.js?c77551"></script>
+	<script src="/media/mod_menu/js/menu.min.js?c77551" type="module"></script>
+	<script type="application/json" class="joomla-script-options new">{"joomla.jtext":{"ERROR":"Error","MESSAGE":"Message","NOTICE":"Notice","WARNING":"Warning","SUCCESS":"Success","JCLOSE":"Close","JOK":"OK","JOPEN":"Open"},"system.paths":{"root":"","rootFull":"https:\/\/www.eucba.org\/","base":"","baseFull":"https:\/\/www.eucba.org\/"},"csrf.token":"53293f183d0d17ad32551a5ebac6e393"}</script>
+	<script src="/media/system/js/core.min.js?a3d8f8"></script>
+	<script src="/templates/eucba2014/js/bib/jcarousel.js?c77551" defer></script>
+	<script src="/templates/eucba2014/js/carousel.js?c77551" defer></script>
+	<script src="/media/system/js/messages.min.js?9a4811" type="module"></script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.eucba.org/#/schema/Organization/base","name":"EUCBA","url":"https://www.eucba.org/"},{"@type":"WebSite","@id":"https://www.eucba.org/#/schema/WebSite/base","url":"https://www.eucba.org/","name":"EUCBA","publisher":{"@id":"https://www.eucba.org/#/schema/Organization/base"}},{"@type":"WebPage","@id":"https://www.eucba.org/#/schema/WebPage/base","url":"https://www.eucba.org/en/","name":"Home - EUCBA","description":"The EUCBA is an international federation of non-profit organisations in EU countries, promoting economic and trade relations between European enterprises and Ch","isPartOf":{"@id":"https://www.eucba.org/#/schema/WebSite/base"},"about":{"@id":"https://www.eucba.org/#/schema/Organization/base"},"inLanguage":"en-GB"},{"@type":"Article","@id":"https://www.eucba.org/#/schema/com_content/article/1","name":"Home","headline":"Home","inLanguage":"en-GB","isPartOf":{"@id":"https://www.eucba.org/#/schema/WebPage/base"}}]}</script>
+	<link href="https://www.eucba.org/en/" rel="alternate" hreflang="x-default">
+
+
+<script type="text/javascript">
+jQuery(function(){
+ var _m = '';
+ var _l = '';
+ if(jQuery('html').attr('lang').substr(0,2)=='zh'){
+  _m = '更多……';
+  _l = '更少……';
+ }else{
+  _m = 'more …';
+  _l = 'less …';
+ }
+ jQuery('.togglebox .toggleheader').next('.toggle').hide();
+ jQuery('.profile .togglebox .toggleheader').text(_m);
+ jQuery('.profile .togglebox .toggleheader').show();
+ jQuery('.profile .togglebox .toggleheader').click(function(evt){
+  evt.preventDefault();
+  if(jQuery(this).next('.toggle').is(':visible')){
+   jQuery(this).text(_m);
+  }else{
+   jQuery(this).text(_l);
+  }
+ });
+ jQuery('.togglebox .toggleheader').click(function(evt){
+  evt.preventDefault();
+  if(jQuery(this).next('.toggle').is(':visible')){
+   jQuery(this).next('.toggle').slideUp('slow');
+  }else{
+   jQuery(this).next('.toggle').slideDown('slow');
+  }
+ });
+ jQuery('#jump').addClass('unfocus');
+ jQuery('#jump a').focusin(function(){
+  jQuery('#jump').css({'-webkit-transition':'top .5s ease','transition':'top .5s ease'});
+  jQuery('#jump').removeClass('unfocus');
+ });
+ jQuery('#jump a').focusout(function(){
+  jQuery('#jump').addClass('unfocus');
+ });
+});
+</script>
+
+</head>
+
+<body class="site"><a name="top"></a>
+
+<div id="container">
+
+<div id="header">
+
+  <div id="head">
+  	<div id="jump">
+		<span class="access">Skip to: <a href="#navigation">Navigation</a> | <a href="#contents">Contents</a>
+		</span>
+	</div>
+
+	<div class="moduletable ">
+        
+<div id="mod-custom88" class="mod-custom custom">
+    <h1><a href="http://www.eucba.eu/"><img class="logo" src="/images/eucba_logo.png" alt="EUCBA Logo" /></a></h1></div>
+</div>
+
+
+	<div id="head-menu">
+	<div class="moduletable _menu">
+        <ul class="mod-menu mod-list nav ">
+<li class="nav-item item-105"><a href="/en/legal-disclaimer" >Legal Disclaimer</a></li><li class="nav-item item-216"><a href="/en/privacy-policy" >Privacy Policy</a></li></ul>
+</div>
+<div class="moduletable ">
+        <div class="mod-languages">
+
+	<ul class="lang-inline">
+						<li class="zh-CN " dir="ltr">
+			<a href="/zhs/">简体中文</a>
+			</li>
+								<li class="zh-TW " dir="ltr">
+			<a href="/zht/">繁體中文</a>
+			</li>
+							</ul>
+
+</div>
+</div>
+
+	</div>
+
+  </div>
+
+  <div id="nav">
+  	<a name="navigation"></a>
+	<div class="moduletable _menu">
+        <ul class="mod-menu mod-list nav ">
+<li class="nav-item item-102 default current active"><a href="/en/" aria-current="page">Home</a></li><li class="nav-item item-121"><a href="/en/goals-and-activities" >Goals &amp; Activities</a></li><li class="nav-item item-108 parent"><a href="/en/members" >Members</a></li><li class="nav-item item-199"><a href="/en/partners" >Partners</a></li><li class="nav-item item-109"><a href="/en/representatives" >Representatives</a></li><li class="nav-item item-192"><a href="/en/eucba-bulletin" >EUCBA Bulletin</a></li></ul>
+</div>
+
+  </div>
+
+  <div class="banner">
+	<div class="banner-contents carousel">
+	  <div>
+
+	<div class="mod-articlesnews newsflash">
+            <div class="mod-articlesnews__item" itemscope itemtype="https://schema.org/Article">
+            <div class="carousel-item">
+
+      <img class="aside left   "   src="/images/2026-07-07_Luncheon.jpg#joomlaImage://local-images/2026-07-07_Luncheon.jpg?width=600&amp;height=338" alt="" /> 
+
+
+	<h2 class="newsflash-title">
+			Exclusive Luncheon with Mr Bernd Biervert-Luth		</h2>
+
+
+
+
+<p>The EU-China Business Association has the pleasure of inviting you to an exclusive luncheon with Mr Bernd Biervert-Luth, Chief of Cabinet of EU Trade Commissioner Maroš Šefčovič. The luncheon will take place on 7 July from 12h00 to 14h00 CEST at De Warande, Zinnerstraat 1, 1000 Brussels.</p>
+<p><a href="/goals-and-activities/332.html">More information ...</a></p>
+
+</div>
+        </div>
+            <div class="mod-articlesnews__item" itemscope itemtype="https://schema.org/Article">
+            <div class="carousel-item">
+
+      <img class="aside left   "   src="/images/EuropeForum2026.jpg#joomlaImage://local-images/EuropeForum2026.jpg?width=1600&amp;height=1282" alt="" /> 
+
+
+	<h2 class="newsflash-title">
+			The 12th Europe Forum 2026 · Brussels		</h2>
+
+
+
+
+<p>The EU-China Business Association is pleased to announce that “The 12th Europe Forum 2026 · Brussels” will take place on Wednesday, 24 June 2026, with offline sessions in Brussels and a simultaneous branch venue in Shanghai.</p>
+<p><a href="/goals-and-activities/328.html">More information ...</a></p>
+
+</div>
+        </div>
+            <div class="mod-articlesnews__item" itemscope itemtype="https://schema.org/Article">
+            <div class="carousel-item">
+
+      <img class="aside left   "   src="/images/2026-06-18_unnamed.png#joomlaImage://local-images/2026-06-18_unnamed.png?width=600&amp;height=400" alt="" /> 
+
+
+	<h2 class="newsflash-title">
+			Webinar: European Business in China: Business Confidence Survey 2026		</h2>
+
+
+
+
+<p>The EU-China Business Association is pleased to invite you to an exclusive webinar on the key findings of the European Business in China – Business Confidence Survey 2026. The webinar will take place on 18 June at 10 AM.</p>
+<p><a href="/goals-and-activities/326.html">More information ...</a></p>
+
+</div>
+        </div>
+            <div class="mod-articlesnews__item" itemscope itemtype="https://schema.org/Article">
+            <div class="carousel-item">
+
+      <img class="aside left   "   src="/images/eu-sanctions-banner.jpg#joomlaImage://local-images/eu-sanctions-banner.jpg?width=600&amp;height=177" alt="" /> 
+
+
+	<h2 class="newsflash-title">
+			The EU's Sanctions Framework		</h2>
+
+
+
+
+<p>Although European-level sanctions have been in place since the 1980s, their relevance as a foreign policy instrument has increased hand in hand with their number in the past years. At the same time, the complexity of this framework can create challenges for companies, particularly smaller ones, operating both in the EU and in other jurisdictions. The EU SME Centre, the European Chamber, the EU Delegation in Chinaand the EU Sanctions Helpdesk are pleased to invite you to our next online meeting.</p>
+<p>During this session, experts from the European Commission’s Directorate-General for Financial Services and Capital Markets will provide an overview of the EU’s sanctions framework, including the most recent updates on relevant sanctions listings. Experts from the EU Sanctions Helpdesk will also present the services of the Helpdesk and share practical advice and tips on compliance for businesses.</p>
+<p>Friday 19 September, 9:30–11:00 a.m. (Brussels Time), online</p>
+<p><a href="http://www.eucba.org/en/goals-and-activities?id=319">More information ...</a></p>
+
+</div>
+        </div>
+            <div class="mod-articlesnews__item" itemscope itemtype="https://schema.org/Article">
+            <div class="carousel-item">
+
+      <img class="aside left   "   src="https://www.eusmecentre.org.cn/wp-content/uploads/2025/05/Ways-to-Enter-Chinese-Market-2025.jpg" alt="" /> 
+
+
+	<h2 class="newsflash-title">
+			EU SME Center Report: Ways to Enter the Chinese Market: 2025 Update		</h2>
+
+
+
+
+<p>The EU SME Center's new report, “Ways to Enter the Chinese Market”, is meant to guide SMEs seeking clarity on how to export, conduct online sales, or establish a local presence, with real-world examples of SME peers in the market. EUBCA is official partner of the EU SME Center.</p>
+<p><a href="/goals-and-activities/311.html">More information ...</a></p>
+
+</div>
+        </div>
+    </div>
+
+
+	  </div>
+	</div>
+	<div class="carousel-pagination"></div>
+  </div>
+
+</div>
+
+<div id="contentarea">
+  <div id="contents">
+  	<a name="contents"></a>
+
+	  <div id="system-message-container" aria-live="polite"></div>
+
+    <main>
+    <div class="com-content-article item-page">
+    <meta itemprop="inLanguage" content="en-GB">
+    
+    
+        
+        
+    
+    
+        
+                                                <div class="com-content-article__body">
+        <p>China has joined the global economy as one of its major powers. Combining its comparative advantages with those of Europe through complementary co-operation can contribute to sustainable growth and higher wealth in both regions and the world at large.</p>
+<p>The promotion of fair trade relations on a level playing field with China cannot be sufficiently achieved by national activities alone. In fact, the EU – rather than member states – is the competent body on a whole range of issues. It is therefore imperative for businesses across the EU that their views are properly represented in policy and decision making at both the EU and member state level.</p>
+<h2>About Us</h2>
+<p>The EU–China Business Association (EUCBA) is the EU-wide federation of national non-profit business organisations in the European Union with specialization and particular expertise in exchange of knowledge on investments and trade with China. At current, EUCBA unites 20 members in 20 countries repre­senting more than 20,000 companies – large, medium, and small, in all branches of industry, commerce and the service sector.</p>
+<p>EUCBA promotes direct investment and trade between China and the EU through international exchange of information and joint projects of its members – providing European companies a stronger base for expanding trade cooperation with China.</p>
+<h2 class="center"><span class="h2">Representing 20 Organisations in 20 Countries</span></h2>
+<ul class="flag-cloud">
+<li><a href="/en/members/austria"><img src="/images/contents/flags/at.png" alt="Austria" width="80" height="53" /><br /><strong>Austria</strong></a></li>
+<li><a href="/en/members/belgium"><img src="/images/contents/flags/be.png" alt="Belgium" width="80" height="53" /><br /><strong>Belgium</strong></a></li>
+<li><a href="/en/members/czech-republic"><img src="/images/contents/flags/cz.png" alt="Czech Republic" width="80" height="53" /><br /><strong>Czech Republic</strong></a></li>
+<li><a href="/en/members/cyprus"><img src="/images/contents/flags/cy.png" alt="Cyprus" width="80" height="53" /><br /><strong>Cyprus</strong></a></li>
+<li><a href="/en/members/denmark"><img src="/images/contents/flags/dk.png" alt="Denmark" width="80" height="53" /><br /><strong>Denmark</strong></a></li>
+<li><a href="/en/members/finland"><img src="/images/contents/flags/fi.png" alt="Finland" width="80" height="53" /><br /><strong>Finland</strong></a></li>
+<li><a href="/en/members/france"><img src="/images/contents/flags/fr.png" alt="France" width="80" height="53" /><br /><strong>France</strong></a></li>
+<li><a href="/en/members/germany"><img src="/images/contents/flags/de.png" alt="Germany" width="80" height="53" /><br /><strong>Germany</strong></a></li>
+<li><a href="/en/members/Greece"><img src="/images/contents/flags/gr.png" alt="Greece" width="80" height="53" /><br /><strong>Greece</strong></a></li>
+<li><a href="/en/members/ireland"><img src="/images/contents/flags/ie.png" alt="Ireland" width="80" height="53" /><br /><strong>Ireland</strong></a></li>
+<li><a href="/en/members/italy"><img src="/images/contents/flags/it.png" alt="Italy" width="80" height="53" /><br /><strong>Italy</strong></a></li>
+<li><a href="/en/members/netherlands"><img src="/images/contents/flags/nl.png" alt="Netherlands" width="80" height="53" /><br /><strong>Netherlands</strong></a></li>
+<li><a href="/en/members/poland"><img src="/images/contents/flags/pl.png" alt="Poland" width="80" height="53" /><br /><strong>Poland</strong></a></li>
+<li><a href="/en/members/portugal"><img src="/images/contents/flags/pt.png" alt="Portugal" width="80" height="53" /><br /><strong>Portugal</strong></a></li>
+<li><a href="/en/members/romania"><img src="/images/contents/flags/ro.png" alt="Romania" width="80" height="53" /><br /><strong>Romania</strong></a></li>
+<li><a href="/en/members/slovakia"><img src="/images/contents/flags/sk.png" alt="Slovakia" width="80" height="53" /><br /><strong>Slovakia</strong></a></li>
+<li><a href="/en/members/spain"><img src="/images/contents/flags/es.png" alt="Spain" width="80" height="53" /><br /><strong>Spain</strong></a></li>
+<li><a href="/en/members/sweden"><img src="/images/contents/flags/se.png" alt="Sweden" width="80" height="53" /><br /><strong>Sweden</strong></a></li>
+<li><a href="/en/members/switzerland"><img src="/images/contents/flags/ch.png" alt="Switzerland" width="80" height="53" /><br /><strong>Switzerland</strong></a></li>
+<li><a href="/en/members/united-kingdom"><img src="/images/contents/flags/gb.png" alt="United Kingdom" width="80" height="53" /><br /><strong>United Kingdom</strong></a></li>
+</ul>
+<h2 class="center"><span class="h2">Our partners in the EU-China Investor Council</span></h2>
+<h3 style="text-align: center;">Platinum Partners</h3>
+<p style="text-align: center;"><img style="vertical-align: middle;" src="/images/contents/logos/logo_ageas.png" alt="Ageas" width="150" /></p>
+<h3 style="text-align: center;">Silver Partners</h3>
+<p style="text-align: center;"><img style="vertical-align: middle;" src="/images/contents/logos/logo_buren.png" alt="Buren NV" width="124" /></p>
+<p style="text-align: center;"><a href="/en/partners">Learn more about our partners ...</a></p>     </div>
+
+        
+                                        </div>
+    </main>
+
+  </div>
+</div>
+
+<div id="footer">
+  <div id="foot">
+  	<div class="column-left">
+
+	<div class="moduletable ">
+        <ul class="mod-menu mod-list nav ">
+<li class="nav-item item-102 default current active"><a href="/en/" aria-current="page">Home</a></li><li class="nav-item item-121"><a href="/en/goals-and-activities" >Goals &amp; Activities</a></li><li class="nav-item item-108 parent"><a href="/en/members" >Members</a></li><li class="nav-item item-199"><a href="/en/partners" >Partners</a></li><li class="nav-item item-109"><a href="/en/representatives" >Representatives</a></li><li class="nav-item item-192"><a href="/en/eucba-bulletin" >EUCBA Bulletin</a></li></ul>
+</div>
+<div class="moduletable ">
+        <ul class="mod-menu mod-list nav ">
+<li class="nav-item item-105"><a href="/en/legal-disclaimer" >Legal Disclaimer</a></li><li class="nav-item item-216"><a href="/en/privacy-policy" >Privacy Policy</a></li></ul>
+</div>
+
+
+  	</div>
+  	<div class="column-center">
+
+	<div class="moduletable ">
+        
+<div id="mod-custom104" class="mod-custom custom">
+    <h5>Contact us:</h5>
+<p>Mrs Gwenn Sonck<br />EUCBA Executive Director</p>
+<p>Rond Point Schuman<br />Schumanplein 11<br />1040 Brussels, Belgium</p>
+<p>E-mail: <a href="mailto:info@eucba.org">info@eucba.org</a></p></div>
+</div>
+
+
+  	</div>
+  	<div class="column-right">
+
+	<div class="moduletable ">
+        
+<div id="mod-custom109" class="mod-custom custom">
+    <p>© 2011–2022 EUCBA. All rights reserved.</p>
+<hr />
+<ul class="social">
+<li><a href="https://twitter.com/EUChinaBA"><img src="/templates/eucba2014/img/icon_tw.png" alt="" width="32px" />Visit us on Twitter</a></li>
+<li><a href="https://www.linkedin.com/company/eu-china-business-association-eucba"><img src="/templates/eucba2014/img/icon_in.png" alt="" width="32px" />Visit us on LinkedIn</a></li>
+</ul></div>
+</div>
+
+
+  	</div>
+
+  	<span class="access"><a href="#top">Jump to top</a></span>
+  </div>
+</div>
+
+</div>
+
+	
+
+
+<script type="text/javascript">   function cookiehintsubmitnoc(obj) {     if (confirm("Declining cookies may affect some features of this website. Do you really want to decline?")) {       document.cookie = 'reDimCookieHint=-1; expires=0; path=/';       cookiehintfadeOut(document.getElementById('redim-cookiehint-bottom'));       return true;     } else {       return false;     }   } </script> <div id="redim-cookiehint-bottom">   <div id="redim-cookiehint">     <div class="cookiehead">       <span class="headline">This site uses cookies</span>     </div>     <div class="cookiecontent">  This website uses cookies to manage authentication, navigation, and other functions. By using our website, you agree that we can place these types of cookies on your device.    </div>     <div class="cookiebuttons">       <a id="cookiehintsubmit" onclick="return cookiehintsubmit(this);" href="https://www.eucba.org/en/?rCH=2"        class="btn">I agree</a>          <a id="cookiehintsubmitno" onclick="return cookiehintsubmitnoc(this);" href="https://www.eucba.org/en/?rCH=-2"          class="btn">I decline</a>         <div class="text-center" id="cookiehintinfo">             <a target="_self" href="http://www.eucba.org/en/privacy-policy">View Privacy Policy</a>                  |                  <a target="_self" href="http://www.eucba.org/en/legal-disclaimer">View Legal Disclaimer</a>           </div>     </div>     <div class="clr"></div>   </div> </div>     <script type="text/javascript">       if (!navigator.cookieEnabled) {         document.addEventListener("DOMContentLoaded", function (event) {           document.getElementById('redim-cookiehint-bottom').remove();         });       }       function cookiehintfadeOut(el) {         el.style.opacity = 1;         (function fade() {           if ((el.style.opacity -= .1) < 0) {             el.style.display = "none";           } else {             requestAnimationFrame(fade);           }         })();       }             function cookiehintsubmit(obj) {         document.cookie = 'reDimCookieHint=1; expires=Tue, 07 Dec 2027 23:59:59 GMT;; path=/';         cookiehintfadeOut(document.getElementById('redim-cookiehint-bottom'));         return true;       }       function cookiehintsubmitno(obj) {         document.cookie = 'reDimCookieHint=-1; expires=0; path=/';         cookiehintfadeOut(document.getElementById('redim-cookiehint-bottom'));         return true;       }     </script>     
+</body>
+</html>

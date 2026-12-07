@@ -38,6 +38,21 @@ The aim is contributors and cooperation, not audience numbers. The success measu
 
 Whether the 20,000 means segment A, A + B, or something else is decision D1.
 
+**Results of the expansion round (7 Dec 2026, first pass; academia still running).** Counted by registrable domain against the 716 domains already in the map files:
+
+| Segment | Organisations found | New to the map | With a contact page or address |
+|---|---|---|---|
+| CORDIS (EU-funded projects with a Chinese participant, 690 joint projects: FP7, H2020, Horizon Europe) | 5,984 | about 5,200 | 178 (top 300 only) |
+| Academia (universities, research, Sino-foreign programmes) | 560 | about 400 | in progress |
+| Sovereignty and open source (both sides) | 302 | about 100 | 234 (94 new) |
+| Business (chambers, industry, companies) | 112 | about 53 | 69 (13 with a generic address) |
+| Local (cities, regions, friendship bodies) | 80 | about 68 | 26 |
+| **Total new, deduplicated** | | **about 5,800** | about 250, 61 with a generic address |
+
+Together with the 969 already mapped, the map now holds about **6,800 organisations**, of which only about 2,500 of the new ones have a website in our data. 53 sources behind bot walls or CAPTCHAs went to `data/outreach/expansion-2026-12/captcha-queue.tsv` for the other research tool.
+
+**Honest estimate against 20,000.** Organisations that cooperate EU–China, found from official open data, come to roughly 7,000 today. A contact-enrichment pass (reading each organisation's own contact page for a generic or role address, politely, 5 s per host) could bring most of the ~2,500 with websites to a usable address; the CORDIS organisations without a website need a search. A second pass (Erasmus+ participants with China, the Chinese Ministry of Education's list of Sino-foreign programmes, CEMR and national twinning registers, chamber member directories) might double the number. **20,000 is therefore reachable only if segment A, the Italian public administrations (about 20,000 bodies, IndicePA), is included**, which is a different audience from the bridge organisations Fabio described. Decision D1 becomes: bridge organisations only (about 7,000–15,000 after more passes, tailored letters) or bridge organisations plus the Italian administrations.
+
 ## 5. Legal and technical conditions
 **Legal (to be confirmed by an Italian data-protection lawyer before the first send, decision D2).** These are our working assumptions, not advice.
 - **GDPR.** Institutional and role addresses carry little personal data, but named addresses do. Basis: legitimate interest (Art. 6(1)(f)) with a written balancing note. Information per Art. 14 in every letter (who we are, source of the address, purpose, how to object). Right to object honoured at once.

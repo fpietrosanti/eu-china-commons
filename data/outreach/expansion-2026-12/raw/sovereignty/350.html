@@ -1,0 +1,146 @@
+<!-- https://www.fdct.gov.mo 2026-12-07 sha256 4dfe0b8ec3f0110de3bf54630deaf08f71243b999bd1e3df9c72590ed63b222f -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="refresh" content="12;url=https://fdct.dsedt.gov.mo">
+    <title>網站變更公告 / Aviso de alteração do website / Website Update Notice</title>
+    <style>
+        :root {
+            --primary-color: #005a36;
+            --text-color: #333333;
+            --bg-color: #f7f9fa;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+        .container {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            max-width: 650px;
+            width: 100%;
+            border-top: 6px solid var(--primary-color);
+        }
+        .countdown-box {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .timer {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            background: #e6f2ed;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .lang-section {
+            margin-bottom: 25px;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        .lang-section:not(:last-child) {
+            border-bottom: 1px dashed #e0e0e0;
+            padding-bottom: 20px;
+        }
+        .lang-title {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        .url-link {
+            display: inline-block;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+            word-break: break-all;
+            border-bottom: 1px solid var(--primary-color);
+        }
+        .url-link:hover {
+            color: #003d24;
+            border-bottom-color: #003d24;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="countdown-box">
+        <div class="timer" id="countdown">10</div>
+        <div class="manual-click">
+            頁面正在跳轉 / A redireccionar / Redirecting...
+        </div>
+    </div>
+
+    <!-- 中文 -->
+    <div class="lang-section">
+        <div class="lang-title">網站變更公告</div>
+        <p>自2026年9月1日起，科學技術發展基金之職能已併入經濟及科技發展局。本網站服務已遷移，現將自動跳轉至新網址：
+		<a class="url-link" id="dynamicLinkCN" href="https://fdct.dsedt.gov.mo">https://fdct.dsedt.gov.mo</a>。</p>
+    </div>
+
+    <!-- Português -->
+    <div class="lang-section">
+        <div class="lang-title">Aviso de alteração do website</div>
+        <p>A partir de 1 de Setembro de 2026, as competências do Fundo de Desenvolvimento Científico e Tecnológico já integraram na Direcção dos Serviços de Economia e Desenvolvimento Tecnológico. Os serviços deste website já foram transferidos e será efectuado um redireccionamento automático para o novo endereço electrónico:: 
+        <a class="url-link" id="dynamicLinkPT" href="https://fdct.dsedt.gov.mo">https://fdct.dsedt.gov.mo</a>.</p>
+    </div>
+
+    <!-- English -->
+    <div class="lang-section">
+        <div class="lang-title">Website Change Notice</div>
+        <p>Effective 1 September 2026, the functions of the Science and Technology Development Fund have been integrated into the Economic and Technological Development Bureau. This website's services have been relocated, and you will now be automatically redirected to the new URL: 
+        <a class="url-link" id="dynamicLinkEN" href="https://fdct.dsedt.gov.mo">https://fdct.dsedt.gov.mo</a></p>        
+    </div>
+</div>
+
+<script>
+
+    const NEW_DOMAIN = "https://fdct.dsedt.gov.mo"; 
+    let count = 10; 
+    
+    const targetURL = NEW_DOMAIN;
+
+
+    const links = ["dynamicLinkCN", "dynamicLinkPT", "dynamicLinkEN"];
+    links.forEach(id => {
+        const linkElement = document.getElementById(id);
+        if (linkElement) {
+            linkElement.href = targetURL;
+        }
+    });
+
+    const countdownElement = document.getElementById("countdown");
+    const timer = setInterval(() => {
+        count--;
+        if (countdownElement) {
+            countdownElement.innerText = count;
+        }
+        if (count <= 0) {
+            clearInterval(timer);
+            window.location.href = targetURL;
+        }
+    }, 1000);
+</script>
+
+
+</body>
+</html>

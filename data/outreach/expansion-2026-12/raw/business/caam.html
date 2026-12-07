@@ -1,0 +1,824 @@
+<!doctype html   PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<title>中国汽车工业协会</title>
+	<link rel="stylesheet" href="http://www.caam.org.cn/css/base.css" />
+	<link rel="stylesheet" href="http://www.caam.org.cn/css/index.css" />
+	<link rel="stylesheet" href="http://www.caam.org.cn/css/zzsc.css" />
+  <script src="http://www.caam.org.cn/js/jquery-1.8.2.min.js"></script>
+  <!-- <script src="https://cdn.bootcss.com/jquery/1.8.2/jquery.min.js"></script>  -->
+<script src="https://cdn.bootcss.com/echarts/3.8.5/echarts.common.min.js"></script>
+<!-- 对联
+<script type=text/javascript>
+    lastScrollY = 0;
+    function heartBeat() {
+        var diffY;
+        if (document.documentElement && document.documentElement.scrollTop)
+            diffY = document.documentElement.scrollTop;
+        else if (document.body)
+            diffY = document.body.scrollTop
+        else
+        { /*Netscape stuff*/ }
+        //alert(diffY);
+        percent = .1 * (diffY - lastScrollY);
+        if (percent > 0) percent = Math.ceil(percent);
+        else percent = Math.floor(percent);
+        
+        document.getElementById("Left_bottomAd").style.top = parseInt(document.getElementById("Left_bottomAd").style.top) + percent + "px";
+        document.getElementById("Right_bottomAd").style.top = parseInt(document.getElementById("Right_bottomAd").style.top) + percent + "px";
+        lastScrollY = lastScrollY + percent;
+        
+        //alert(lastScrollY);
+
+    }
+    var www = document.documentElement.clientWidth;
+    if(www > 1600)//300+300+10+10+980
+{
+    www = (www-1600);
+} else {
+www = (www-985-20)/2-140;
+}
+    suspendcode16 = "<DIV id=Left_bottomAd style='left:" + www + "px;POSITION:absolute;TOP:215px;height:600px;'><a href='http://www.chinaautoforum.cn/' target='_blank'><img src=\"http://file.caam.org.cn//2023/04/1682644143007070614.jpg\" alt=\"\" ></img></a><BR /><a href='javascript:void(0)' onclick='javascript:ClosedivLeft_bottom()' hidefocus='true'>关闭</a></div>";
+    suspendcode18 = "<DIV id=Right_bottomAd style='right:" + www + "px;POSITION: absolute;TOP:215px;height:600px;'><a href='http://www.chinaautoforum.cn/' target='_blank'><img src=\"http://file.caam.org.cn//2023/04/1682644263341099165.jpg\" alt=\"\" ></img></a><BR /><a href='javascript:void(0)' onclick='javascript:ClosedivRight_bottom()' hidefocus='true'>关闭</a></div>"
+
+    document.write(suspendcode16);
+    document.write(suspendcode18);
+    window.setInterval("heartBeat()", 1);
+    function ClosedivLeft() {
+        LeftAd.style.visibility = "hidden";
+    }
+    function ClosedivRight() {
+        RightAd.style.visibility = "hidden";
+    }
+    function ClosedivLeft_bottom() {
+        document.getElementById('Left_bottomAd').style.visibility = "hidden";
+    }
+    function ClosedivRight_bottom() {
+        document.getElementById('Right_bottomAd').style.visibility = "hidden";
+    }
+</script>
+对联 -->
+<script type=text/javascript>
+
+//$(function(){ 
+$(document).ready(function () {
+     / *轮播图旁边专区*/
+	 $("#newsId").find("ul li").mousemove(function(){
+		 $(this).addClass("link").siblings().removeClass("link"); 
+		 var index=$(this).index();
+		 $(".topRight > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+      /*文件公告*/
+	 $("#documentId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); //切换选中的按钮高亮状态
+		 var index=$(this).index(); //获取被按下按钮的索引值，需要注意index是从0开始的
+		 $(".document1 > div").eq(index).show().siblings().hide(); //在按钮选中时在下面显示相应的内容，同时隐藏不需要的框架内容
+	 });
+	 
+	 /*协会工作专区*/
+	 $("#associationWorkId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); 
+		 var index=$(this).index();
+		 $(".associationWork > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	 /*统计数据专区*/
+	 $("#DataStatisticsId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); 
+		 var index=$(this).index();
+		 $(".DataStatisticsImg > div").eq(index).show().siblings().hide(); 
+		 $(".DataStatisticsList > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	  /*新闻中心专区*/
+	 $("#NewsCentreId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); 
+		 var index=$(this).index();
+		 $(".NewsCentre > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	 /*政策专区*/
+	 $("#policyZoneId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); 
+		 var index=$(this).index();
+		 $(".policyZone > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	 /*标准政策*/
+	 $("#standardsAndRegulationsId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); 
+		 var index=$(this).index();
+		 $(".standardsAndRegulations > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	 /*基础资料*/
+	 $("#basicDataId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); 
+		 var index=$(this).index();
+		 $(".basicData > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	 });
+	 
+  </script>
+</head>
+<body>
+	<!-- top -->
+	<div class="top">
+		<div class="header">
+			<!-- 面包屑 -->
+			<div class="bar">
+
+<ul>
+<li><a href="javascript:void(0);" onclick="openLogin();"><span class="mailIcon"></span>[邮箱登录]</a></li>
+<li style="display:none;"><a href="http://old.caam.org.cn"  target="_blank"> | 旧版网站</a></li>
+<li><a href="http://en.caam.org.cn/"  target="_blank"> | English</a></li>
+</ul>
+<form id= "win" style="display:none;position:absolute;top:30px;" name="form_wm" action="https://exmail.qq.com/cgi-bin/login" target="_blank" method="post" onsubmit="return checkInput()">
+        <input name="firstlogin" value="false" type="hidden">
+        <input name="errtemplate" value="dm_loginpage" type="hidden">
+        <input name="aliastype" value="other" type="hidden">
+        <input name="dmtype" value="bizmail" type="hidden">
+        <input name="p" value="" type="hidden">
+        <input name="domain" value="caam.org.cn" type="hidden">
+    <ul style="list-style:none;padding:0;display:flex;flex-direction:column;width:305px;height:130px;justify-content:center;align-items:center;background:#ffffff;opacity:1;position:absolute;right:-1000px">
+        <div  style="width:100%;height:30px;line-height:30px;padding-left:40px;position:absolute;top:0px">
+            <div>邮箱登陆</div>
+        </div>
+        <div  style="width:100%;height:1px;position:absolute;top:30px;background:#ddd"></div>
+        
+    
+        <li style="float:left;width:250px;height:25px;border:1px solid #65abe1;margin-bottom:5px;margin-top:30px">
+            <img src="http://www.caam.org.cn/images/username.png" alt="" style="float:left;vertical-align:top;margin-top:4px;margin-left:5px;width:16px;height:16px">
+            <input name="uin" class="input80" type="text" style="background:transparent;float:left;margin:0;padding:0 ;outline:none;border:none;width:90px;padding-left:4px;height:100%;color:#65abe1;"  placeholder=请输入邮箱地址>
+<div  style="width:100px;height:25px;float:right;color:#999">
+<div>@caam.org.cn</div></div>
+        </li>
+       
+        <li style="float:left;width:250px;height:25px;border:1px solid #65abe1;margin-bottom:5px">
+           <img src="http://www.caam.org.cn/images/passWord.png" alt="" style="float:left;vertical-align:top;margin-top:4px;margin-left:5px;width:16px;height:16px">
+            <input name="pwd" class="input80" type="password" style="background:transparent;float:left;margin:0;padding:0 ;outline:none;border:none;width:90px;padding-left:4px;height:100%;color:#65abe1;"   placeholder=请输入密码>
+        </li>
+        <li style="float:left;width:120px;height:20px;border:1px solid #ddd;background:#0988e5;text-align:center">
+            <input class="button_login" id="" value="登 录" name="" type="submit" style="vertical-align:top;margin:0;padding:0 ;outline:none;border:none;background:#0988e5;font:10px/20px '微软雅黑';width:100%;height:100%;color:#fff">
+        </li>
+    </ul>
+    </form>			</div>
+			<!-- 导航 -->
+		    <div class="menu">
+		    	<ul class="menu-list  w980">
+<li  class="menusOnlink"><a href="http://www.caam.org.cn/index.html" target="_blank">首页</a></li>
+				    <li>
+				    	<a href="http://www.caam.org.cn/xhgk"  target="_blank">协会概况</a>
+				    	<!-- 下拉框 -->
+<div class="menu-hover">
+	<div class="left clearfloat" style="display:none;">
+		<div class="box-a">
+			<div class="title-a">协会介绍</div>
+	    <div class="article-a">中国汽车工业协会（CAAM）（简称“中汽协会”）成立于1987年5月，是经中华人民共和国民政部批准的社团组织，具有社会团体法人资格，地址设在北京，是在中国境内从事汽车（摩托车）整车、零部件……
+	   <span class="more"><a href="http://www.caam.org.cn/chn/2/cate_7/con_5223237.html">【详细】</a></span>
+</div>		</div>
+<div class="box-b">
+	 <div class="title-b">主要单位</div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_4/con_5187787.html" target="_blank">会长单位</a></div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_4/con_5187620.html" target="_blank">副会长单位</a></div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_4/con_5187621.html" target="_blank">常务理事单位</a></div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_4/con_5187622.html" target="_blank">理事单位</a></div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_4/con_5113238.html" target="_blank">普通会员单位</a></div>
+
+	</div><div class="box-n">
+	<div class="title-b">分支机构</div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_12/con_5205824.html" target="_blank">机构介绍</a></div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_12/con_5086082.html" target="_blank">管理办法</a></div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_12/con_5022079.html" target="_blank">业务范围</a></div>
+	<div class="article-b"><a href="http://www.caam.org.cn/chn/2/cate_12/con_5132022.html" target="_blank">机构名单</a></div>
+</div>		<div class="box-c">
+		<ul>
+			<!--<li class="check">协会荣誉</li>-->
+			<a href="http://www.caam.org.cn/chn/2/cate_11/list_1.html" target="_blank"><li >协会荣誉</li></a>
+			<a href="http://www.caam.org.cn/chn/2/cate_8/list_1.html" target="_blank"><li>协会章程</li></a>
+			<a href="http://www.caam.org.cn/chn/2/cate_9/list_1.html" target="_blank"><li>组织机构</li></a>
+			<a href="http://www.caam.org.cn/chn/2/cate_10/list_1.html" target="_blank"><li>主要职责</li></a>
+			<a href="http://www.caam.org.cn/chn/1/cate_16/con_5223230.html" target="_blank"><li>联系方式</li></a>
+		</ul>		</div>
+	</div>
+	<div class="right">
+	<div class="title-a">领导团队</div>
+	<div class="clear">
+	<div class="box-d"  style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230920.html" target="_blank">
+		<div class="box-e" style="width:200px;height:30px;">
+			<div class="title-c">付炳锋&nbsp;&nbsp;常务副会长兼秘书长</div>
+			<div class="article-c"></div>
+		</div>  
+             </a>   
+	</div>
+	<div class="box-d"  style="float:none;height:30px;margin-top:3px;">
+		<a href="chn/2/cate_407/con_5230917.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">李邵华&nbsp;&nbsp;副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230916.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">柳　燕&nbsp;&nbsp;副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"  style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230914.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">陈士华&nbsp;&nbsp;副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5233871.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">杨中平&nbsp;&nbsp;副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="http://www.caam.org.cn//preview/1/con_5236137.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">陈兴林&nbsp;&nbsp;副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5236572.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">陈　旭&nbsp;&nbsp;副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230908.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">王&emsp;耀&nbsp;&nbsp;副总工程师</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"  style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230918.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">叶盛基&nbsp;&nbsp;总工程师、专务副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="http://www.caam.org.cn/chn/2/cate_407/con_5235826.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">魏文清&nbsp;&nbsp;专务副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5233872.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">何&emsp;毅&nbsp;&nbsp;专务副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+	<div class="box-d"  style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230912.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">许海东&nbsp;&nbsp;专务副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+    
+             </a>
+	</div>
+		<div class="box-d"  style="float:none;height:30px;margin-top:3px;">
+		<a href="chn/2/cate_407/con_5230910.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">李桂新&nbsp;&nbsp;秘书长助理</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+
+<!--
+	<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230911.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">姚杰&emsp;&nbsp;&nbsp;监事会监事长、专务副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+             </a>
+	</div>
+-->
+<!--
+<div class="box-d"   style="float:none;height:30px;margin-top:3px;" >
+		<a href="chn/2/cate_407/con_5230913.html" target="_blank">
+		<div class="box-e"  style="width:200px;height:30px;">
+			<div class="title-c">罗军民&nbsp;&nbsp;专务副秘书长</div>
+			<div class="article-c"></div>
+		</div>
+        </a>
+	</div>
+-->	</div>
+</div>				    </li>
+				  <li><a href="http://www.caam.org.cn/gzdt" target="_blank">协会工作</a></li>
+<li><a href="http://www.caam.org.cn/tjsj" target="_blank">统计数据</a></li>
+<li><a href="http://www.caam.org.cn/hyzq" target="_blank">会员专区</a></li>
+<li><a href="http://www.caam.org.cn/hyzc" target="_blank">行业政策</a></li>
+<li><a href="http://www.caam.org.cn/bzfg" target="_blank">标准法规</a></li>
+   <li><a href="http://www.caam.org.cn/ddzn" target="_blank">电动·智能</a></li>
+<li><a href="http://www.caam.org.cn/hyzx" target="_blank">行业动态</a></li>
+ <li><a href="http://www.caam.org.cn/djzl" target="_blank">党建专栏</a></li>
+<li><a href="http://www.caam.org.cn/shzr" target="_blank">社会责任</a></li>
+			    </ul>
+		    </div>
+		</div>
+	</div>
+	<!-- 新闻滚动图 -->
+	<div class="box">
+		<div class="roll w980 clear">
+			<!-- 左侧 -->
+			<div class="rollA fl">
+				<div class="rollBox">
+					<div class="box-zzsc">
+						<div class="scroll-wrap">
+							<div class="scroll_box_content" rel="scroll_box_content">
+	<div class="content_list">
+		<a href="http://www.caam.org.cn/chn/1/cate_148/con_5237264.html">
+			<img src="http://file.caam.org.cn//2026/08/cd100fc9367a4451af349de1ba6b075b.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+		</a>
+		<div class="textHd">中国汽车工业协会第十届换届会议在上海召开</div>
+		<div class="opacity"></div>
+	</div>
+	<div class="content_list">
+		<a href="http://www.caam.org.cn/chn/1/cate_148/con_5237263.html">
+			<img src="http://file.caam.org.cn//2026/08/7540f56745644bc595832e481aecc173.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+		</a>
+		<div class="textHd">中国汽车工业协会九届九次理事会议暨九届十三次常务理事会议在上海召开</div>
+		<div class="opacity"></div>
+	</div>
+	<div class="content_list">
+		<a href="http://www.caam.org.cn/chn/1/cate_148/con_5237258.html">
+			<img src="http://file.caam.org.cn//2026/08/c0d667d6af0b44a99f100335b7dabc87.jpg" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+		</a>
+		<div class="textHd">新开局、新机遇、新征程，2026中国汽车论坛圆满举行</div>
+		<div class="opacity"></div>
+	</div>
+	<div class="content_list">
+		<a href="http://www.caam.org.cn/chn/1/cate_148/con_5237257.html">
+			<img src="http://file.caam.org.cn//2026/08/c26f9dff372d424c84221cfebbdb7fa2.jpg" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+		</a>
+		<div class="textHd">锚定长期主义，凝聚发展共识，2026中国汽车论坛“闭门峰会”在上海成功召开</div>
+		<div class="opacity"></div>
+	</div>
+	<div class="content_list">
+		<a href="http://www.caam.org.cn/chn/1/cate_148/con_5237120.html">
+			<img src="http://file.caam.org.cn//2026/05/38a67cd5f3184380871ee5adae4d1690.jpg" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+		</a>
+		<div class="textHd">“驭电出海 港通全球”，2026香港车博会新闻发布会在港成功召开</div>
+		<div class="opacity"></div>
+	</div>
+							</div>
+						</div>
+						<div class="number clear ctrl-panel">
+					 		<a class="m-page" href="javascript:;" rel="js_btn_list">1</a>
+							<a class="m-page" href="javascript:;" rel="js_btn_list">2</a>
+							<a class="m-page" href="javascript:;" rel="js_btn_list">3</a>
+							<a class="m-page" href="javascript:;" rel="js_btn_list">4</a>
+							<a class="m-page" href="javascript:;" rel="js_btn_list">5</a>
+					 	</div>
+				 	</div>
+			 	</div>
+			</div>
+			<div class="rollB fr">
+				<div class="subMeus  clear" id="newsId">
+			        <ul>
+				        <li class="link"><a href ="chn/8/cate_82/list_1.html" target="_blank">行业要闻</a></li>
+				        <li class="link"><a href ="chn/3/cate_17/list_1.html" target="_blank">协会活动</a></li>
+				        <li><a href ="chn/3/cate_19/list_1.html" target="_blank">重点工作</a></li>
+			        </ul>
+			    </div>
+			    <!-- 新闻列表 -->
+			    <div class="topRight">
+	               <div class="news">
+<ul>
+                     
+             <li><a href="http://www.caam.org.cn/chn/1/cate_2/con_5237395.html" target="_blank">第七届“世界互联网大会乌镇咖荟·汽车夜话”圆满举行</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/1/cate_2/con_5237393.html" target="_blank">《电动汽车R744制冷剂替代技术示范项目》取得众多成果</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/1/cate_2/con_5237354.html" target="_blank">支持强化汽车产品创新设计与研发测试验证管理，推动产业可持续健康发展</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/1/cate_2/con_5237342.html" target="_blank">一汽与广汽开展战略合作为产业高质量发展提供合作新范本</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/1/cate_2/con_5237318.html" target="_blank">汽车产业深度变革，人才何往</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/1/cate_2/con_5237294.html" target="_blank">关于提升汽车产品生产一致性和质量安全水平的倡议</a></li>         
+       
+
+</ul>	               </div>
+	   			   <div class="news">
+<ul>
+                   <li><a href="http://www.caam.org.cn/chn/1/cate_3/con_5237409.html" target="_blank"
+>欧盟电池法案相关工作闭门研讨会成功召开</a></li>         
+                   <li><a href="http://www.caam.org.cn/chn/1/cate_3/con_5237396.html" target="_blank"
+>2026年软件定义汽车（SDV）工作会议在北京成功召开</a></li>         
+                   <li><a href="http://www.caam.org.cn/chn/1/cate_3/con_5237364.html" target="_blank"
+>即将突破一千万辆之际，中国汽车品牌出海迎来新通道</a></li>         
+                   <li><a href="http://www.caam.org.cn/chn/1/cate_3/con_5237363.html" target="_blank"
+>2026世界智能网联汽车大会“品牌边会”在京举行</a></li>         
+                   <li><a href="http://www.caam.org.cn/chn/1/cate_3/con_5237355.html" target="_blank"
+>关于召开2026中国汽车软件大会的通知</a></li>         
+                   <li><a href="http://www.caam.org.cn/chn/1/cate_3/con_5237322.html" target="_blank"
+>2026年三季度汽车行业重点企业经济运行交流会议在济南召开</a></li>         
+</ul><!--
+<ul>
+<li><a href="http://www.caam.org.cn/chn/3/cate_17/con_5225899.html" target="_blank">关于召开“2019中国汽车零部件行业年会暨高峰论坛”的通知 </a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/3/cate_17/con_5225856.html" target="_blank">中国新能源物流车联席会召开执委会会议</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/3/cate_17/con_5225776.html" target="_blank">消费引领创新 2019全球汽车产业创新大会问道行业变革</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/3/cate_17/con_5225731.html" target="_blank">付炳锋：洞察消费趋势 推动汽车产业转型升级</a></li>         
+       
+                     
+             <li><a href="http://www.caam.org.cn/chn/3/cate_17/con_5225705.html" target="_blank">中国第一汽车集团有限公司董事长、党委书记徐留平
+来协会调研指导工作</a></li>         
+</ul>-->
+	      		   </div>    
+	      		   <div class="news">
+<ul>
+        
+                   <li><a href="http://www.caam.org.cn/chn/3/cate_19/con_5237409.html"  target="_blank">欧盟电池法案相关工作闭门研讨会成功召开 </a></li>         
+
+        
+                   <li><a href="http://www.caam.org.cn/chn/3/cate_19/con_5237303.html"  target="_blank">2026年新能源汽车下乡活动（四川宜宾站）与世界动力电池大会同期启动<br>中国汽车工业协会持续推动新能源汽车普惠城乡 </a></li>         
+
+        
+                   <li><a href="http://www.caam.org.cn/chn/3/cate_19/con_5237075.html"  target="_blank">关于2026年度新能源汽车下乡车型推荐目录申报的通知 </a></li>         
+
+        
+                   <li><a href="http://www.caam.org.cn/chn/3/cate_19/con_5236954.html"  target="_blank">企业经营管理“头雁人才”培养计划汽车行业领导力研修班首期班开班 </a></li>         
+
+        
+                   <li><a href="http://www.caam.org.cn/chn/3/cate_19/con_5236796.html"  target="_blank">提质向未来，2025中国汽车论坛在上海嘉定圆满落幕 </a></li>         
+
+        
+                   <li><a href="http://www.caam.org.cn/chn/3/cate_19/con_5236767.html"  target="_blank">中国汽车工业协会关于转发五部门开展2025年新能源汽车下乡活动的通知 </a></li>         
+
+</ul>	     		   </div>
+    		    </div>
+			    
+			</div>
+		</div>
+	</div>
+	<!-- mian -->
+	<div class="mian body-body">
+		<div class="w980 clear">
+			<!-- mianLeft -->
+			<div class="mianLeft fl">
+				<!-- 文件公告 -->
+				<div class="file">
+					<div class="title">
+						<h2><i></i>文件公告</h2>
+						<a href="wjgg" target="_blank" class="more">更多&gt;&gt;</a>
+					</div>
+					<div class="box-a">
+				        <div class="list-a clearfloat clear" id="documentId">
+					        <ul>
+					            <li class="check"><a href ="chn/5/cate_68/list_1.html" target="_blank">协会文件</a></li>
+					      	    <li><a href ="chn/5/cate_70/list_1.html" target="_blank">会议通知</a></li>
+					            <li><a href ="chn/5/cate_69/list_1.html" target="_blank">公示公告</a></li>
+                                                     <li><a href ="chn/5/cate_540/list_1.html" target="_blank">行业自律</a></li>
+                                                    
+					        </ul>
+				        </div>
+				        <div class="document1">
+	        				 <div class="box-b">        
+<UL>
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_68/con_5237404.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于开展汽车企业供应商账期支付调研评估工作的通知</span>
+                <span class="time">[11.16]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_68/con_5237383.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于批准广东美的暖通设备有限公司等单位为中国汽车工业协会会员单位的通知</span>
+                <span class="time">[11.03]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_68/con_5237173.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">《2025中国汽车后市场年度发展报告》正式发布</span>
+                <span class="time">[06.25]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_68/con_5237121.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">中国汽车工业协会关于欧盟《工业加速器法案》的声明</span>
+                <span class="time">[05.22]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_68/con_5237039.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">【人才招聘】中国汽车工业协会招聘启事</span>
+                <span class="time">[05.19]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_68/con_5237111.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于开展“2026中国汽车行业可持续发展实践案例”征集活动的通知</span>
+                <span class="time">[05.11]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_68/con_5237075.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于2026年度新能源汽车下乡车型推荐目录申报的通知</span>
+                <span class="time">[04.17]</span>
+	      </a>
+         </LI>
+
+</UL>	     				     </div>
+	     		
+	      			 		  <div class="box-b">        
+<UL>
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_70/con_5237408.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于商请组织参观2026装备制造业先进技术展览会的函</span>
+                <span class="time">[11.24]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_70/con_5237373.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">2026装备制造业影像展征稿启事</span>
+                <span class="time">[10.27]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_70/con_5237314.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">2026中国汽车供应链大会会议通知</span>
+                <span class="time">[09.16]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_70/con_5237312.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于组织2026年全国行业职业技能竞赛——第二届全国汽车工业新技术技能竞赛联合地区选拔赛的通知</span>
+                <span class="time">[09.14]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_70/con_5237310.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于举办2026年全国行业职业技能竞赛—第二届全国汽车工业新技术技能竞赛的通知</span>
+                <span class="time">[09.11]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_70/con_5237189.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于征集汽车企业海外数据安全合规实践案例的通知</span>
+                <span class="time">[07.06]</span>
+	      </a>
+         </LI>
+
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_70/con_5237185.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于“双推双促工程”第二届新动能科技成果征集推荐工作启动的有关通知</span>
+                <span class="time">[07.03]</span>
+	      </a>
+         </LI>
+
+</UL>	        		  		  </div>
+	      			  		  <div class="box-b">        
+<UL>
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_69/con_5237383.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于批准广东美的暖通设备有限公司等单位为中国汽车工业协会会员单位的通知</span>
+                <span class="time">[11.03]</span>
+	      </a>
+         </LI>
+   
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_69/con_5237373.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">2026装备制造业影像展征稿启事</span>
+                <span class="time">[10.27]</span>
+	      </a>
+         </LI>
+   
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_69/con_5237356.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">中国汽车工业协会关于中欧混动汽车、电动汽车磋商共识的声明</span>
+                <span class="time">[10.14]</span>
+	      </a>
+         </LI>
+   
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_69/con_5237351.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于公布2026年全国行业职业技能竞赛—第二届全国汽车工业新技术技能竞赛技术文件和决赛理论题库的通知</span>
+                <span class="time">[09.30]</span>
+	      </a>
+         </LI>
+   
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_69/con_5237350.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">中国汽车工业协会关于欧盟拟推出单边贸易工具的立场声明</span>
+                <span class="time">[09.30]</span>
+	      </a>
+         </LI>
+   
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_69/con_5237321.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">关于2026中国汽车芯片创新成果推荐名单的公示</span>
+                <span class="time">[09.22]</span>
+	      </a>
+         </LI>
+   
+
+          <LI><a href="http://www.caam.org.cn/chn/5/cate_69/con_5237307.html"  target="_blank">
+		<span class="point">·</span>
+                <span class="cont">工业和信息化部办公厅 市场监管总局办公厅关于推动汽车企业规范供应商账款支付 优化账期管理的通知</span>
+                <span class="time">[09.07]</span>
+	      </a>
+         </LI>
+   
+</UL>	        		   		  </div>
+                                                  <div class="box-b">        
+<UL>ZQSTZQEN</UL>	        		  		  </div>
+       				    </div>
+				    </div>
+                </div>
+                <!-- 广告条 -->
+                <div class="img-a">
+<a href="http://www.hkautoexpo.com/" target="_blank">
+<img src="http://file.caam.org.cn//2026/03/1773109563234089172.jpg" title="" alt=""/>
+</a>                </div>
+                <!-- 协会工作 -->
+				<div class="file">
+					<div class="title">
+						<h2><i></i>协会工作</h2>
+						<a href="gzdt" target="_blank" class="more">更多&gt;&gt;</a>
+					</div>
+					<div class="box-a">
+				        <div class="list-a clearfloat clear" id="associationWorkId">
+					        <ul>
+					            <li class="check"><a href ="chn/3/cate_23/list_1.html" target="_blank">产业研究</a></li>
+					            <li><a href ="chn/3/cate_24/list_1.html" target="_blank">行业发展</a></li>
+					            <li><a href ="chn/3/cate_26/list_1.html" target="_blank">国际合作</a></li>
+					            <li><a href ="chn/3/cate_25/list_1.html" target="_blank">展会信息</a></li>
+					            <li><a href ="chn/3/cate_20/list_1.html" target="_blank">法规标准</a></li>
+					        </ul>
+				        </div>
+				       <div class="associationWork">
+       					 <div>
+ 
+      
+              <div class="box-d clearfloat" style="  height: 120px;">
+                   <img class="box-d-img" src="http://file.caam.org.cn//2023/04/f9d550621bbc4b48b3201a33c5d8f3d1.JPG" alt="2023年一季度中国汽车产业景气指数ACI为34" onerror="this.src='http://www.caam.org.cn/images/default.png'"  />
+                   <div class="box-d-1">
+
+                         <div class="tit"><a href="http://www.caam.org.cn/chn/3/cate_23/con_5235775.html"  target="_blank">2023年一季度中国汽车产业景气指数ACI为34</a></div>
+
+                        <div class="bot">
+                             <span class="span-1">new</span>
+                             <span class="span-2">2023.04.21 22:20</span>
+                             <span class="span-3"><span>来自:</span></span>
+                        </div>
+                  </div>
+  	      </div>
+
+
+      
+         <div class="box-b">
+<ul>
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_23/con_5235718.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >国家统计局：一季度规模以上工业增加值同比增长3.0%，汽车制造业增长4.4%</span>
+                     <span class="time">[04.20]</span></a></li>       	
+
+
+      
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_23/con_5233870.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >关于召开中国汽车产业战略发展论坛暨《中国汽车工业发展报告(2021)》发布会的通知</span>
+                     <span class="time">[06.07]</span></a></li>       	
+
+
+      
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_23/con_5233671.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >2021年一季度中国汽车产业景气指数ACI表明
+——汽车产业运行延续回升趋势，且未来仍会保持持续向好的发展态势</span>
+                     <span class="time">[04.23]</span></a></li>       	
+
+
+      
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_23/con_5232126.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >2020年三季度中国汽车产业景气指数ACI表明——  汽车产业运行较上一季度有所回暖</span>
+                     <span class="time">[10.13]</span></a></li>       	
+
+
+      
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_23/con_5231778.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >新能源汽车市场化发展研讨会暨对策研究项目启动会在京召开 </span>
+                     <span class="time">[09.12]</span></a></li>       	
+</ul>  
+ </div>
+
+       					 </div> 
+         				 <div>
+ 
+
+              <div class="box-d clearfloat" style="  height: 120px;">
+                   <img class="box-d-img" src="" alt="欧盟电池法案相关工作闭门研讨会成功召开"
+onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+                   <div class="box-d-1">
+
+                         <div class="tit">
+<a href="http://www.caam.org.cn/chn/3/cate_24/con_5237409.html"  target="_blank">欧盟电池法案相关工作闭门研讨会成功召开</a></div>
+
+                        <div class="bot">
+                             <span class="span-1">new</span>
+                             <span class="span-2">2026.11.25 16:49</span>
+                             <span class="span-3"><span>来自:</span></span>
+                        </div>
+                  </div>
+  	      </div>
+
+
+
+         <div class="box-b">
+<ul>
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_24/con_5237396.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >2026年软件定义汽车（SDV）工作会议在北京成功召开</span>
+                     <span class="time">[11.11]</span></a></li>       	
+
+
+
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_24/con_5237364.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >即将突破一千万辆之际，中国汽车品牌出海迎来新通道</span>
+                     <span class="time">[10.24]</span></a></li>       	
+
+
+
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_24/con_5237363.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >2026世界智能网联汽车大会“品牌边会”在京举行</span>
+                     <span class="time">[10.23]</span></a></li>       	
+
+
+
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_24/con_5237355.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >关于召开2026中国汽车软件大会的通知</span>
+                     <span class="time">[10.12]</span></a></li>       	
+
+
+
+  		<li><a href="http://www.caam.org.cn/chn/3/cate_24/con_5237322.html"  target="_blank"><span class="point">·</span> <span  class="cont  " >2026年三季度汽车行业重点企业经济运行交流会议在济南召开</span>
+                     <span class="time">[09.23]</span></a></li>       	
+</ul>  
+ </div>
+
+       					 </div> 
+       					 <div>
+ 

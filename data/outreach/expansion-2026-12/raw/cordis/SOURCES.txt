@@ -1,0 +1,3 @@
+https://cordis.europa.eu/data/cordis-h2020projects-csv.zip sha256 8d4baffe558b7d0a74fc538f6ddf857147aab3895cf8032fb76ca4c5ce7df0fe bytes 55260681 fetched 2026-12-07
+https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip sha256 69dc223a80864d0e6a695b3d4344a74da226a93727da564a677edcd3ed5d3f33 bytes 38336525 fetched 2026-12-07
+https://cordis.europa.eu/data/cordis-fp7projects-csv.zip sha256 886ee47973584971259db3ab3de76feb4d95c9b13fbe41241b85e5bfc97113a6 bytes 32953397 fetched 2026-12-07

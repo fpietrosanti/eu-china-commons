@@ -1,0 +1,97 @@
+<!-- https://www.nbu.gov.sk 2026-12-07 sha256 359fea3790b3f9f100a4db4574af9889a4582d4c22034a13f4adb9e59f603f6b -->
+<!doctype html><html lang="en" class="is-loading"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title></title><style>[data-wait],
+        [data-load] {
+            display: none !important;
+        }
+
+        .page-link.active {
+            background-color: blue !important;
+        }</style><style>.is-loading body {
+            overflow: hidden;
+        }
+
+        #preloader {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 1);
+            display: grid;
+            place-content: center;
+            text-align: center;
+            z-index: 5000;
+            display: none;
+            opacity: 1;
+            transition: opacity 0.2s ease-in-out;
+        }
+
+        .is-loading #preloader {
+            display: grid;
+        }
+
+        .is-loaded #preloader {
+            opacity: 0;
+        }
+
+        .spinner {
+            width: 65px;
+            height: 65px;
+            animation: rotator 1.4s linear infinite;
+        }
+
+        @keyframes rotator {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(270deg);
+            }
+        }
+
+        .path {
+            stroke-dasharray: 187;
+            stroke-dashoffset: 0;
+            stroke: #013078;
+            transform-origin: center;
+            animation:
+                dash 1.4s ease-in-out infinite;
+        }
+
+        @keyframes colors {
+            0% {
+                stroke: #4285F4;
+            }
+
+            25% {
+                stroke: #DE3E35;
+            }
+
+            50% {
+                stroke: #F7C223;
+            }
+
+            75% {
+                stroke: #1B9A59;
+            }
+
+            100% {
+                stroke: #4285F4;
+            }
+        }
+
+        @keyframes dash {
+            0% {
+                stroke-dashoffset: 187;
+            }
+
+            50% {
+                stroke-dashoffset: 46.75;
+                transform: rotate(135deg);
+            }
+
+            100% {
+                stroke-dashoffset: 187;
+                transform: rotate(450deg);
+            }
+        }</style><script defer="defer" src="/bundle.js?v=3.0"></script></head><body class="is-loading" data-wait data-alias=""><div id="preloader" aria-live="polite" aria-busy="true" aria-relevant="all" aria-label="" role="status" tabindex="-1" data-loading="Nahrávam obsah" data-loaded="Stránka je načítaná"><div class="loading-animation"><svg class="spinner" width="65" height="65" viewBox="0 0 66 66" xmlns="http://www.w3.org/2000/svg"><circle class="path" fill="none" stroke-width="6" stroke-linecap="round" cx="33" cy="33" r="30"></circle></svg></div></div><div id="app" data-version="3.0"></div></body></html>

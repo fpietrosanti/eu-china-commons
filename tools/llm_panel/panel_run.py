@@ -10,6 +10,7 @@ RAW=os.path.expanduser('~/llm-panel-raw')  # raw page text includes the logged-i
 task=sys.argv[1]; services=sys.argv[2].split(','); langs=sys.argv[3].split(',')
 URL={'chatgpt':'https://chatgpt.com/?temporary-chat=true','gemini':'https://gemini.google.com/app','qwen':'https://chat.qwen.ai/','kimi':'https://www.kimi.ai/','zai':'https://chat.z.ai/','grok':'https://grok.com/','mistral':'https://chat.mistral.ai/chat','deepseek':'https://chat.deepseek.com/'}
 NAME={'chatgpt':'ChatGPT (web, temporary chat)','gemini':'Gemini (web)','qwen':'Qwen (web)','kimi':'Kimi (web)','zai':'GLM via Z.ai (web, free)','grok':'Grok (web)','mistral':'Mistral Le Chat (web)','deepseek':'DeepSeek (web)'}
+TOGGLES={'deepseek':'Search'}  # switches that must be on: web search
 today=datetime.date.today().isoformat()
 out=f'{REPO}/reviews/llm-panel/{today}-{task}'; os.makedirs(out,exist_ok=True); os.makedirs(RAW,exist_ok=True)
 for lang in langs:
@@ -17,7 +18,8 @@ for lang in langs:
     key=prompt.split('\n')[0][:40]
     for sv in services:
         raw=f'{RAW}/{today}-{task}-{sv}-{lang}.raw.txt'
-        r=subprocess.run(['node',HERE+'/cdp_chat.js',URL[sv],pf,raw,'480'],capture_output=True,text=True,cwd=SC)
+        env=dict(os.environ); env['ENSURE_ON']=TOGGLES.get(sv,'')
+        r=subprocess.run(['node',HERE+'/cdp_chat.js',URL[sv],pf,raw,'480'],capture_output=True,text=True,cwd=SC,env=env)
         print(sv,lang,r.stdout.strip()[-80:],r.stderr.strip()[-120:],flush=True)
         if not os.path.exists(raw): time.sleep(30); continue
         t=open(raw,encoding='utf8').read(); href,_,body=t.partition('\n')

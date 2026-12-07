@@ -1,0 +1,566 @@
+{
+ "by_country": {
+  "FR": {
+   "orgs": 435,
+   "participations": 912
+  },
+  "CN": {
+   "orgs": 521,
+   "participations": 1249
+  },
+  "ES": {
+   "orgs": 426,
+   "participations": 849
+  },
+  "NL": {
+   "orgs": 252,
+   "participations": 616
+  },
+  "IT": {
+   "orgs": 416,
+   "participations": 908
+  },
+  "BE": {
+   "orgs": 246,
+   "participations": 501
+  },
+  "DE": {
+   "orgs": 544,
+   "participations": 1147
+  },
+  "GB": {
+   "orgs": 474,
+   "participations": 1309
+  },
+  "DK": {
+   "orgs": 92,
+   "participations": 225
+  },
+  "CH": {
+   "orgs": 109,
+   "participations": 274
+  },
+  "GR": {
+   "orgs": 143,
+   "participations": 339
+  },
+  "SE": {
+   "orgs": 118,
+   "participations": 290
+  },
+  "US": {
+   "orgs": 154,
+   "participations": 303
+  },
+  "HK": {
+   "orgs": 14,
+   "participations": 56
+  },
+  "FI": {
+   "orgs": 91,
+   "participations": 213
+  },
+  "IE": {
+   "orgs": 68,
+   "participations": 150
+  },
+  "AT": {
+   "orgs": 113,
+   "participations": 221
+  },
+  "NO": {
+   "orgs": 81,
+   "participations": 210
+  },
+  "SI": {
+   "orgs": 43,
+   "participations": 81
+  },
+  "BR": {
+   "orgs": 48,
+   "participations": 105
+  },
+  "PT": {
+   "orgs": 147,
+   "participations": 242
+  },
+  "ZA": {
+   "orgs": 27,
+   "participations": 78
+  },
+  "AR": {
+   "orgs": 28,
+   "participations": 60
+  },
+  "CZ": {
+   "orgs": 85,
+   "participations": 144
+  },
+  "AU": {
+   "orgs": 37,
+   "participations": 95
+  },
+  "JP": {
+   "orgs": 50,
+   "participations": 99
+  },
+  "LU": {
+   "orgs": 11,
+   "participations": 23
+  },
+  "MX": {
+   "orgs": 11,
+   "participations": 21
+  },
+  "IN": {
+   "orgs": 61,
+   "participations": 101
+  },
+  "SG": {
+   "orgs": 4,
+   "participations": 13
+  },
+  "": {
+   "orgs": 20,
+   "participations": 27
+  },
+  "IL": {
+   "orgs": 50,
+   "participations": 78
+  },
+  "NZ": {
+   "orgs": 14,
+   "participations": 27
+  },
+  "HU": {
+   "orgs": 69,
+   "participations": 112
+  },
+  "PL": {
+   "orgs": 107,
+   "participations": 169
+  },
+  "CL": {
+   "orgs": 24,
+   "participations": 32
+  },
+  "EE": {
+   "orgs": 15,
+   "participations": 28
+  },
+  "KR": {
+   "orgs": 43,
+   "participations": 63
+  },
+  "LT": {
+   "orgs": 19,
+   "participations": 28
+  },
+  "CA": {
+   "orgs": 51,
+   "participations": 97
+  },
+  "RU": {
+   "orgs": 66,
+   "participations": 88
+  },
+  "BG": {
+   "orgs": 33,
+   "participations": 52
+  },
+  "CO": {
+   "orgs": 16,
+   "participations": 22
+  },
+  "MY": {
+   "orgs": 15,
+   "participations": 29
+  },
+  "TR": {
+   "orgs": 72,
+   "participations": 93
+  },
+  "TH": {
+   "orgs": 23,
+   "participations": 38
+  },
+  "UA": {
+   "orgs": 32,
+   "participations": 43
+  },
+  "SA": {
+   "orgs": 4,
+   "participations": 8
+  },
+  "KZ": {
+   "orgs": 3,
+   "participations": 7
+  },
+  "SK": {
+   "orgs": 23,
+   "participations": 31
+  },
+  "MA": {
+   "orgs": 10,
+   "participations": 17
+  },
+  "TW": {
+   "orgs": 13,
+   "participations": 22
+  },
+  "RS": {
+   "orgs": 30,
+   "participations": 38
+  },
+  "VN": {
+   "orgs": 28,
+   "participations": 35
+  },
+  "IS": {
+   "orgs": 8,
+   "participations": 12
+  },
+  "LV": {
+   "orgs": 11,
+   "participations": 15
+  },
+  "CY": {
+   "orgs": 34,
+   "participations": 41
+  },
+  "RO": {
+   "orgs": 60,
+   "participations": 80
+  },
+  "GL": {
+   "orgs": 2,
+   "participations": 4
+  },
+  "SN": {
+   "orgs": 2,
+   "participations": 4
+  },
+  "BO": {
+   "orgs": 2,
+   "participations": 4
+  },
+  "MT": {
+   "orgs": 9,
+   "participations": 11
+  },
+  "UY": {
+   "orgs": 4,
+   "participations": 5
+  },
+  "ID": {
+   "orgs": 12,
+   "participations": 13
+  },
+  "NG": {
+   "orgs": 5,
+   "participations": 6
+  },
+  "CR": {
+   "orgs": 4,
+   "participations": 5
+  },
+  "MO": {
+   "orgs": 2,
+   "participations": 4
+  },
+  "ET": {
+   "orgs": 6,
+   "participations": 8
+  },
+  "BY": {
+   "orgs": 6,
+   "participations": 8
+  },
+  "EG": {
+   "orgs": 10,
+   "participations": 12
+  },
+  "IR": {
+   "orgs": 7,
+   "participations": 8
+  },
+  "PH": {
+   "orgs": 12,
+   "participations": 15
+  },
+  "HR": {
+   "orgs": 27,
+   "participations": 32
+  },
+  "CV": {
+   "orgs": 2,
+   "participations": 3
+  },
+  "KE": {
+   "orgs": 14,
+   "participations": 16
+  },
+  "PK": {
+   "orgs": 3,
+   "participations": 4
+  },
+  "PE": {
+   "orgs": 6,
+   "participations": 8
+  },
+  "NP": {
+   "orgs": 3,
+   "participations": 4
+  },
+  "VE": {
+   "orgs": 1,
+   "participations": 2
+  },
+  "TN": {
+   "orgs": 11,
+   "participations": 12
+  },
+  "GH": {
+   "orgs": 4,
+   "participations": 5
+  },
+  "FO": {
+   "orgs": 3,
+   "participations": 4
+  },
+  "MZ": {
+   "orgs": 1,
+   "participations": 2
+  },
+  "AM": {
+   "orgs": 3,
+   "participations": 3
+  },
+  "BD": {
+   "orgs": 7,
+   "participations": 7
+  },
+  "BW": {
+   "orgs": 3,
+   "participations": 3
+  },
+  "CU": {
+   "orgs": 6,
+   "participations": 6
+  },
+  "EC": {
+   "orgs": 7,
+   "participations": 7
+  },
+  "MK": {
+   "orgs": 3,
+   "participations": 3
+  },
+  "GE": {
+   "orgs": 7,
+   "participations": 7
+  },
+  "BA": {
+   "orgs": 5,
+   "participations": 5
+  },
+  "SR": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "MN": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "CI": {
+   "orgs": 2,
+   "participations": 2
+  },
+  "KH": {
+   "orgs": 6,
+   "participations": 6
+  },
+  "DO": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "TZ": {
+   "orgs": 2,
+   "participations": 2
+  },
+  "PY": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "MG": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "GI": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "ME": {
+   "orgs": 2,
+   "participations": 2
+  },
+  "DZ": {
+   "orgs": 3,
+   "participations": 3
+  },
+  "LY": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "NE": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "CM": {
+   "orgs": 2,
+   "participations": 2
+  },
+  "TG": {
+   "orgs": 2,
+   "participations": 2
+  },
+  "ML": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "PF": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "NC": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "AO": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "MW": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "UG": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "LA": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "LK": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "UZ": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "KG": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "QA": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "OM": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "MC": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "NI": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "ZM": {
+   "orgs": 1,
+   "participations": 1
+  },
+  "LI": {
+   "orgs": 1,
+   "participations": 1
+  }
+ },
+ "by_type": {
+  "EU|REC": {
+   "orgs": 674,
+   "participations": 1955
+  },
+  "CN|HES": {
+   "orgs": 180,
+   "participations": 772
+  },
+  "EU|HES": {
+   "orgs": 619,
+   "participations": 2604
+  },
+  "INTL|HES": {
+   "orgs": 637,
+   "participations": 2053
+  },
+  "EU|PRC": {
+   "orgs": 1711,
+   "participations": 2118
+  },
+  "INTL|REC": {
+   "orgs": 311,
+   "participations": 589
+  },
+  "INTL|PUB": {
+   "orgs": 140,
+   "participations": 213
+  },
+  "INTL|PRC": {
+   "orgs": 557,
+   "participations": 640
+  },
+  "EU|PUB": {
+   "orgs": 243,
+   "participations": 296
+  },
+  "EU|OTH": {
+   "orgs": 364,
+   "participations": 458
+  },
+  "CN|REC": {
+   "orgs": 131,
+   "participations": 252
+  },
+  "CN|PUB": {
+   "orgs": 54,
+   "participations": 74
+  },
+  "CN|OTH": {
+   "orgs": 19,
+   "participations": 27
+  },
+  "CN|PRC": {
+   "orgs": 144,
+   "participations": 170
+  },
+  "CN|": {
+   "orgs": 9,
+   "participations": 14
+  },
+  "INTL|OTH": {
+   "orgs": 153,
+   "participations": 172
+  },
+  "EU|": {
+   "orgs": 26,
+   "participations": 29
+  },
+  "INTL|": {
+   "orgs": 12,
+   "participations": 13
+  }
+ }
+}

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="">
+
+  <link rel="icon" href="https://ras.gov.rs/themes/siepa/assets/favicon.png" type="image/x-icon">
+
+  <title> Development Agency of Serbia  | Ras</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/material-design-iconic-font/2.2.0/css/material-design-iconic-font.min.css">
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/language-selector.css" rel="stylesheet" type="text/css" media="all" />
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/language-selector-click.css" rel="stylesheet" type="text/css" media="all" />
+
+  <!-- Bootstrap -->
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/animate.css" rel="stylesheet">
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+  <!--   <link href="https://ras.gov.rs/themes/siepa/assets/css/style.css?ver=&lt;? echo time(); ?&gt;" rel="stylesheet" type="text/css"> -->
+
+  <link href="https://fonts.googleapis.com/css?family=Raleway:300,400" rel="stylesheet">
+
+  <!-- <link href="https://ras.gov.rs/themes/siepa/assets/css/style.css?ver=1796643927" rel="stylesheet" > -->
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/owl.carousel.min.css" rel="stylesheet">
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/style.css" rel="stylesheet">
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/second_style.css" rel="stylesheet">
+  <link href="https://ras.gov.rs/themes/siepa/assets/css/new-style.css" rel="stylesheet">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+  <script src="https://ras.gov.rs/themes/siepa/assets/js/bootstrap.min.js"></script>
+  <script src="https://ras.gov.rs/themes/siepa/assets/js/owl.carousel.min.js"></script>
+  <script src="https://ras.gov.rs/themes/siepa/assets/js/wow.min.js"></script>
+  <script src="https://ras.gov.rs/themes/siepa/assets/js/scripts.js"></script>
+
+      <link href="https://ras.gov.rs/themes/siepa/assets/css/lightslider.css" rel="stylesheet">
+    <script src="https://ras.gov.rs/themes/siepa/assets/js/lightslider.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            var slider = $('#content-slider').lightSlider({
+                slideMargin:25,
+                pager: false,
+                controls: false,
+                responsive: [
+                    {
+                        breakpoint:992,
+                        settings: {
+                            item:3,
+                            slideMove:1,
+                            slideMargin:20,
+                        }
+                    },
+                    {
+                        breakpoint:600,
+                        settings: {
+                            item:2,
+                            slideMargin:10,
+                            slideMove:1
+                        }
+                    }
+                ]
+            });
+
+            $('#goToPrevSlide').on('click', function () {
+                slider.goToPrevSlide();
+            });
+            $('#goToNextSlide').on('click', function () {
+                slider.goToNextSlide();
+            });
+
+            var story_slider = $('#story-slider').lightSlider({
+                slideMargin:25,
+                item:3,
+                pager: false,
+                controls: false,
+                responsive: [
+                    {
+                        breakpoint:992,
+                        settings: {
+                            item:2,
+                            slideMove:1,
+                            slideMargin:20,
+                        }
+                    },
+                    {
+                        breakpoint:500,
+                        settings: {
+                            item:1,
+                            slideMargin:10,
+                            slideMove:1
+                        }
+                    }
+                ]
+            });
+
+            $('#story_goToPrevSlide').on('click', function () {
+                story_slider.goToPrevSlide();
+            });
+            $('#story_goToNextSlide').on('click', function () {
+                story_slider.goToNextSlide();
+            });
+        });
+
+    </script>
+
+  
+  <!-- Header includes -->
+  
+
+</head>
+
+    <body class="row-style style-d">
+    
+  <!-- Navigation -->
+  <header>
+    <!-- Header up -->
+    <div class="header_up">
+        <div class="container-fluid pl-pr-header">
+            <div class="logo_wrapper">
+                <a href="/"><img src="https://ras.gov.rs/themes/siepa/assets/img/logo-ras-eng.png" class="img-responsive logo"></a>
+            </div>
+
+            <div class="wrap_search_lng_bar lang-d">
+                <div id="lang_sel_click" onclick="wpml_language_selector_click.toggle();" class="lang_sel_click">
+    <ul class="parent_list visibility-hidden-lang-d">
+        <li>
+            <a href="#" class="lang_sel_sel icl-en">
+                                                                                EN
+                                                                                                                                                                </a>
+            <ul>
+                                                        
+                                                                            
+                                            <li class="icl-sr">
+                            <a href="/sr">
+                                <span>LAT</span>
+
+                            </a>
+                        </li>
+                                                                            
+                                            <li class="icl-sr">
+                            <a href="/rs">
+                                <span>ЋИР</span>
+
+                            </a>
+                        </li>
+                                                </ul>
+        </li>
+    </ul>
+</div>            </div>
+
+            <div class="phone-wrap phone-wrap-desk">
+                <a href="tel:+381113398510" class="color-a-header-d"><img src="https://ras.gov.rs/themes/siepa/assets/img/fa-tel.png" alt=""> +381113398510 </a>
+            </div>
+
+            <div class="phone-wrap phone-wrap-desk">
+                <a href="mailto:office@ras.gov.rs" class="color-a-header-d"><img src="https://ras.gov.rs/themes/siepa/assets/img/fa-mail.png" alt=""> office@ras.gov.rs </a>
+            </div>
+                        <a href="/">
+                <h1 class="ras-title-blue-line">Development Agency of Serbia</h1>
+                <h1 class="ras-title-blue-line-mob">Development <br class="none-on-768"> Agency of Serbia</h1>
+            </a>
+            ;
+
+            <!--  Mobile  -->
+            <div class="phone-wrap phone-wrap-mobile">
+                <a href="mailto:office@ras.gov.rs" class="color-a-header-d"><img src="https://ras.gov.rs/themes/siepa/assets/img/fa-mail.png" alt=""> </a>
+            </div>
+            <div class="phone-wrap phone-wrap-mobile">
+                <a href="tel:+381113398500" class="color-a-header-d"><img src="https://ras.gov.rs/themes/siepa/assets/img/fa-tel.png" alt=""></a>
+            </div>
+            <!-- End Mobile  -->
+
+            <div class="social-wraper">
+            <a href="https://www.linkedin.com/company/razvojnaagencijasrbije" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/fa-link.png" alt=""></a>
+            <a href="https://www.facebook.com/ras.gov.rs/" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/fa-face.png" alt=""></a>
+            <a href="https://www.youtube.com/channel/UCX-3Th6TjZW6cRwfLSaqyRw" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/fa-yt.png" alt=""></a>
+            </div>
+
+
+            <div class="col-xs-6 mobile_menu_wrapper">
+                <a href="#" class="menu_link navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
+                   aria-expanded="false" aria-controls="navbar">Links
+                    <span class="img_close"></span>
+                    <span class="img_open"></span>
+                </a>
+            </div>
+
+            <div class="col-lg-12 col-sm-12 col-xs-6 header_up_right">
+
+                <!-- <ul class="second_menu">
+                    <li><a href="/"><img src="https://ras.gov.rs/themes/siepa/assets/img/home_menu.png"></a></li>
+                    <li ><a href="/about-us/vision-statement"   >About Us </a></li><li ><a href="/en/about-us/public-procurement"   >Public procurement </a></li><li ><a href="/en/about-us/contact-us"   >Contact Us </a></li>
+
+                </ul> -->
+
+                <!-- <div class="wrap_search_lng_bar">
+                    <div id="lang_sel_click" onclick="wpml_language_selector_click.toggle();" class="lang_sel_click">
+    <ul class="parent_list visibility-hidden-lang-d">
+        <li>
+            <a href="#" class="lang_sel_sel icl-en">
+                                                                                EN
+                                                                                                                                                                </a>
+            <ul>
+                                                        
+                                                                            
+                                            <li class="icl-sr">
+                            <a href="/sr">
+                                <span>LAT</span>
+
+                            </a>
+                        </li>
+                                                                            
+                                            <li class="icl-sr">
+                            <a href="/rs">
+                                <span>ЋИР</span>
+
+                            </a>
+                        </li>
+                                                </ul>
+        </li>
+    </ul>
+</div>                </div> -->
+
+
+            </div>
+        </div>
+
+        <!-- <nav class="navbar navbar-default">
+            <div class="container-fluid">
+                <div id="navbar" class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav">
+                        <li ><a href="/about-us/vision-statement"   >About Us </a></li><li ><a href="/en/about-us/public-procurement"   >Public procurement </a></li><li ><a href="/en/about-us/contact-us"   >Contact Us </a></li>
+                    </ul>
+
+                </div> -->
+                <!--/.nav-collapse -->
+            <!-- </div> -->
+            <!--/.container-fluid -->
+        <!-- </nav> -->
+    </div>
+    <!-- End header up -->
+
+    <div class="header_down" style="min-height:110px;height:auto !important;">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 main_menu_wrapper pr-0-nav">    
+                    <nav class="navbar navbar-default">
+                        <div class="container-fluid container-fluid-nav">
+                            <!-- Brand and toggle get grouped for better mobile display -->
+                            <div class="navbar-header">
+                            <button type="button" id="n" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                                <span class="sr-only">Toggle navigation</span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <span class="menu-title">Menu</span>
+                            </button>
+                           
+                            </div>
+                            <!-- Collect the nav links, forms, and other content for toggling -->
+                            <div class="collapse navbar-collapse pr-0-nav" id="bs-example-navbar-collapse-1">
+                                <ul class="nav navbar-nav nav-ul">
+                                <!-- class="active" -->
+                                <!-- <span class="sr-only">(current)</span> -->
+                                                             
+
+                                    <!-- INVEST IN SERBIA -->
+                                    <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle msp-nav" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" id="ddlNav">Invest in Serbia<span class="caret"></span></a>
+                                    <ul class="dropdown-menu" aria-labelledby="about-us">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/join-the-pool-of-the-successful" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Join the pool of successful</a></li>
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/highly-qualified-labor" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Highly qualified labor</a></li>  
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/competitive-operating-costs" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Competitive operating costs</a></li>         
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/free-access-to-a-market-of-11bn-consumers" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Free Access to a Market of 1.3 bn users</a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/free-zones" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Free Zones</a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/financial-benefits-and-incentives" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Financial Benefits and Incentives</a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/optimal-geographic-location" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Optimal Geografic location</a></li>  
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/successful-stories" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Success Stories </a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/invest-in-serbia/why-serbia/local-suppliers" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Local Suppliers</a></li>                                                                   
+                                        <hr class="project-hr mob-show-hr">
+                                    </ul>
+                                    <!-- END INVEST IN SERBIA -->
+                                    
+                                    <!-- SECTORS -->
+                                    <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle msp-nav" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" id="ddlNav">Sectors<span class="caret"></span></a>
+                                    <ul class="dropdown-menu" aria-labelledby="about-us">
+                                        <li><a href="/en/sector/automotive" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Automotive Industry</a></li>
+                                        <hr class="project-hr">
+                                        <li><a href="/en/sector/electronics-industry" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Electronics Industry</a></li>  
+                                        <hr class="project-hr">
+                                        <li><a href="/en/sector/forest-based-industry-sector" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Forest-based industry</a></li>         
+                                        <hr class="project-hr">
+                                        <li><a href="/en/sector/agri-food-industry" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Agri-Food Industry</a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/sector/metal-machinery-equipment" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Metal Machinery &amp; Equipment </a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/sector/ict" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>ICT</a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/sector/textile-industry-sector" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Textile Industry</a></li>    
+                                        <hr class="project-hr">
+                                        <li><a href="/en/sector/chemical-pharmaceutical-industry" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Chemical &amp; Pharmaceutical Industry</a></li>                        
+                                        <hr class="project-hr mob-show-hr">
+                                    </ul>
+                                    <!-- END SECTORS -->
+
+                                    <!-- SUCCES STORIES -->
+                                    <!-- <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle msp-nav" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" id="ddlNav">Success stories<span class="caret"></span></a>
+                                    <ul class="dropdown-menu" aria-labelledby="about-us">
+                                        <li><a href="/en/zf-friedrichshafen" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>ZF</a></li>
+                                        <hr class="project-hr">
+                                        <li><a href="/en/siemens" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Siemens</a></li>  
+                                        <hr class="project-hr">
+                                        <li><a href="/en/bosch" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Bosch</a></li>         
+                                        <hr class="project-hr">
+                                        <li><a href="/en/continental-group" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Continental</a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/hemofarm-stada" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Hemofarm </a></li> 
+                                        <hr class="project-hr">
+                                        <li><a href="/en/the-vorwerk-sohn-group" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Vorwerk &amp; Sohn </a></li>                     
+                                        <hr class="project-hr">
+                                        <li><a href="/en/cooper-tire" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Cooper Tire &amp; Rubber Company </a></li>                                                                                                    
+                                        <hr class="project-hr mob-show-hr">
+                                    </ul> -->
+                                    <!-- END SUCCES STORIES -->
+
+                                    <!--NEWS -->
+                                    <!-- <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle msp-nav" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" id="ddlNav">News<span class="caret"></span></a>
+                                    <ul class="dropdown-menu" aria-labelledby="about-us">
+                                        <li><a href="/en/zf-friedrichshafen" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Director RAS Interview for CorD magazine - Vitality In Confronting Challenges</a></li>
+                                        <hr class="project-hr">
+                                        <li><a href="/en/siemens" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Vorwerk starts production: Car components for famous brands will be made in Serbia</a></li>  
+                                        <hr class="project-hr">
+                                        <li><a href="/en/bosch" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>New production hall of Martini gradnja in Indjija</a></li>                    
+                                        <hr class="project-hr mob-show-hr">
+                                    </ul> -->
+                                    <!-- END NEWS -->
+                                    <li><a href="/en/category/news">News</a></li>
+
+                                    <!-- PROJECT -->
+                                    <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Projects<span class="caret"></span></a>
+                                    <ul class="dropdown-menu" aria-labelledby="about-us">
+                                        <li><a href="/en/sme-development/projects/international-projects/support-to-entrepreneurship"><span class="menu_icon gear_icon"></span> Enterprise Europe Network </a></li>
+                                            <hr class="project-hr">
+                                        <li><a href="/en/sme-development/projects/international-projects/japan-international-cooperation-agency-jica"><span class="menu_icon gear_icon"></span> Japan International Cooperation Agency (JICA)  </a></li>
+                                            <hr class="project-hr">
+                                        <li><a href="/en/sme-development/projects/international-projects/sippo-swiss-import-promotion-program"><span class="menu_icon gear_icon"></span> SIPPO - SWISS IMPORT PROMOTION PROGRAM  </a></li>
+                                            <!-- <hr class="project-hr">
+                                        <li><a href="/en/sme-development/projects/international-projects/the-danube-transnational-programme"><span class="menu_icon gear_icon"></span> The Danube Transnational Programme  </a></li> -->
+                                            <hr class="project-hr mob-show-hr">
+                                    </ul>
+                                    </li>
+                                    <!-- END PROJECT -->
+
+
+                                    <li><a href="/en/publications">Publications</a></li>
+
+                                    <!-- ABOUT US -->
+                                    <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle msp-nav" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" id="ddlNav">About us<span class="caret"></span></a>
+                                    <ul class="dropdown-menu" aria-labelledby="about-us">
+                                        <li><a href="/en/about-us/vision-statement" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Vision Statement</a></li>
+                                        <hr class="project-hr">
+                                        <li><a href="/en/about-us/our-services" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Our Services </a></li>  
+                                        <hr class="project-hr">
+                                        <li><a href="/en/about-us/our-organization" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Our organization</a></li>                    
+                                        <hr class="project-hr">
+                                        <li><a href="/en/about-us/public-procurement-ipa-program" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Public Procurement (IPA Program)</a></li>
+                                        <hr class="project-hr">
+                                        <!-- <li><a href="/en/about-us/public-procurement-prag-procedures" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Public Procurement (PRAG procedures)</a></li>
+                                       <hr class="project-hr"> -->
+                                       <!--  <li><a href="/en/about-us/contact-us" class="ddl-nav-font"><i class="zmdi zmdi-caret-right arrow-right-icon"></i>Contact us</a></li> -->
+                                        <hr class="project-hr mob-show-hr">
+                                    </ul>
+                                    <!-- END ABOUT US -->
+
+                                    <!-- <li><a href="/en/about-us/vision-statement">About us</a></li> -->
+
+
+                                    <li><a href="/en/about-us/contact-us">Contact us</a></li>
+
+                                    <li class="social-a li-social-nav nav-social-mob mob-d-block-social-nav"> 
+                                        <a href="https://www.linkedin.com/company/razvojnaagencijasrbije" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/nav-ln.png" alt=""></a> 
+                                        <a href="https://www.facebook.com/ras.gov.rs/" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/nav-fb.png" alt=""></a> 
+                                        <a href="https://www.youtube.com/channel/UCX-3Th6TjZW6cRwfLSaqyRw" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/nav-yt.png" alt=""></a> 
+                                    </li>
+
+                                                                </ul>
+                            </div><!-- /.navbar-collapse -->
+                        </div><!-- /.container-fluid -->
+                    </nav>      
+                    
+                    
+                    <!-- <div class="top_content">
+                        <ul class="social">
+                            <li><a href="https://www.facebook.com/ras.gov.rs/" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/fb.png"></a></li>
+                            <li><a href="https://www.youtube.com/channel/UCX-3Th6TjZW6cRwfLSaqyRw" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/yt.png"></a></li>
+                            <li><a href="https://www.linkedin.com/company/razvojnaagencijasrbije" target="_blank"><img src="https://ras.gov.rs/themes/siepa/assets/img/in.png"></a></li>
+                        </ul>
+
+                        <div class="search">
+                            <form action="/search" id="searchform" method="get">
+                                <input type="text" id="s" name="text" class="ui-autocomplete-input"
+                                    placeholder="Search...">
+                                <input type="submit" class="button-search" value="Find">
+                            </form>
+                        </div>
+                    </div> -->
+
+                    <div class="bottom_content clearfix d-none-mob-glavni-meni">
+                        <div class="navbar navbar-default  navbar-right">
+                            <div class="navbar-header">
+                                <button data-target="#main_menu" data-toggle="collapse" class="navbar-toggle"
+                                        type="button">
+                                    <div class="f-left main_menu_icon">
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                        <span class="close_img"></span>
+                                    </div>
+                                    <span>MENU </span>
+                                </button>
+                            </div>
+
+                            <div id="main_menu" class="navbar-collapse collapse">
+                                <ul class="nav navbar-nav main_menu">
+                                    <li ><a href="/invest-in-serbia/why-serbia/join-the-pool-of-the-successful"   >Invest in Serbia </a></li><li ><a href="/en/category/news"   >News </a></li><li ><a href="/international-exhibitions"   >International Exhibitions  </a></li><li ><a href="/en/publications"   >Publications </a></li><li class="dropdown"><a href="/sme-development/projects"  class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false" ><span class="menu_icon gear_icon"></span> Projects <span class="caret"></span></a><ul class="dropdown-menu" class="dropdown-menu"><div class="col-md-6 col-sm-4 mega_menu_bg menu_bg_1"></div><div class="col-md-6 col-sm-8 submenu_content"><li ><a href="/sme-development/projects/international-projects"   >International projects </a></li><li ><a href="/sme-development/projects/international-projects/support-to-entrepreneurship"   >Support To Entrepreneurship </a></li></div></ul></li>
+
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+  <div class="container">
+          </div>
+
+  <!-- Page Content -->
+  
+    <div class="slider" style="min-height: 160px;">
+
+    <!-- <a href="https://www.youtube.com/watch?v=v9pDJio92ZA">
+<video width="100%" height="500" muted autoplay loop style="object-fit: fill;">
+  <source src="/themes/siepa/assets/video/RAS.mp4" type="video/mp4">
+
+Your browser does not support the video tag.
+</video></a> -->
+
+
+
+
+        <div id="myCarousel" class="carousel slide" data-ride="carousel">
+      
+        <ol class="carousel-indicators">
+            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#myCarousel" data-slide-to="1"></li>
+        </ol>
+
+        
+        <div class="carousel-inner" role="listbox">
+
+                              
+                    <div class="item active">
+                    
+                    <!-- DESK -->
+                    <a href="/en/bosch" class="d-none-mob-slider">
+                      <img src="/themes/siepa/assets/img/slider/bosh-slider.jpg" alt="&lt;h1&gt;Bosch&lt;/h1&gt;
+&lt;p&gt;&lt;i&gt;The attractiveness of the location, logistics advantages, availability of skilled workforce, and  a very good support of the Government of the Republic of Serbia are the main reasons why the Bosch Group decided to invest in the municipality of Pecinci and the Republic of Serbia. &lt;/i&gt;&lt;br&gt;&lt;br&gt;
+&lt;strong&gt;Mrs. Jovanka Jovanovic &lt;br&gt;
+General Manager of Robert Bosch d.o.o Srbija&lt;/strong&gt;
+&lt;/p&gt;" class="slide img-responsive">
+                      <div class="slider_text bg-slider bot-left">
+                            <h1>Bosch</h1>
+<p><i>The attractiveness of the location, logistics advantages, availability of skilled workforce, and  a very good support of the Government of the Republic of Serbia are the main reasons why the Bosch Group decided to invest in the municipality of Pecinci and the Republic of Serbia. </i><br><br>
+<strong>Mrs. Jovanka Jovanovic <br>
+General Manager of Robert Bosch d.o.o Srbija</strong>
+</p>
+                        </div>  
+                    </a>     
+                    
+                    <!-- MOB -->
+                    <div class="d-none-desk-slider">
+                      <img src="/themes/siepa/assets/img/slider/bosh-slider.jpg" alt="&lt;h1&gt;Bosch&lt;/h1&gt;
+&lt;p&gt;&lt;i&gt;The attractiveness of the location, logistics advantages, availability of skilled workforce, and  a very good support of the Government of the Republic of Serbia are the main reasons why the Bosch Group decided to invest in the municipality of Pecinci and the Republic of Serbia. &lt;/i&gt;&lt;br&gt;&lt;br&gt;
+&lt;strong&gt;Mrs. Jovanka Jovanovic &lt;br&gt;
+General Manager of Robert Bosch d.o.o Srbija&lt;/strong&gt;
+&lt;/p&gt;" class="slide img-responsive">
+                        <a href="/en/bosch" > 
+                            <div class="slider_text bg-slider bot-left">
+                                <h1>Bosch</h1>
+<p><i>The attractiveness of the location, logistics advantages, availability of skilled workforce, and  a very good support of the Government of the Republic of Serbia are the main reasons why the Bosch Group decided to invest in the municipality of Pecinci and the Republic of Serbia. </i><br><br>
+<strong>Mrs. Jovanka Jovanovic <br>
+General Manager of Robert Bosch d.o.o Srbija</strong>
+</p>
+                            </div>  
+                        </a>  
+                    </div>
+
+
+                    </div>
+               
+                    
+                
+                              
+                    <div class="item ">
+                    
+                    <!-- DESK -->
+                    <a href="/en/zf-friedrichshafen" class="d-none-mob-slider">
+                      <img src="/themes/siepa/assets/img/slider/zf-slider.jpg" alt="&lt;h1&gt;ZF Friedrichshafen&lt;/h1&gt;
+&lt;p&gt;&lt;i&gt;Numerous factors have influenced the decision where to build the factory, and we picked Pancevo thanks to the excellent infrastructure. We have plenty of room to expand the factory, potentials for its development, several transportation roads, and there’s also the proximity of the capital of Serbia.&lt;/i&gt; &lt;br&gt;&lt;br&gt;
+&lt;strong&gt;Mr. Michael Hankel, Member-Mgmt Board, ZF Friedrichshafen&lt;/strong&gt;
+&lt;/p&gt;" class="slide img-responsive">
+                      <div class="slider_text bg-slider bot-left">
+                            <h1>ZF Friedrichshafen</h1>
+<p><i>Numerous factors have influenced the decision where to build the factory, and we picked Pancevo thanks to the excellent infrastructure. We have plenty of room to expand the factory, potentials for its development, several transportation roads, and there’s also the proximity of the capital of Serbia.</i> <br><br>
+<strong>Mr. Michael Hankel, Member-Mgmt Board, ZF Friedrichshafen</strong>
+</p>
+                        </div>  
+                    </a>     
+                    
+                    <!-- MOB -->
+                    <div class="d-none-desk-slider">
+                      <img src="/themes/siepa/assets/img/slider/zf-slider.jpg" alt="&lt;h1&gt;ZF Friedrichshafen&lt;/h1&gt;
+&lt;p&gt;&lt;i&gt;Numerous factors have influenced the decision where to build the factory, and we picked Pancevo thanks to the excellent infrastructure. We have plenty of room to expand the factory, potentials for its development, several transportation roads, and there’s also the proximity of the capital of Serbia.&lt;/i&gt; &lt;br&gt;&lt;br&gt;
+&lt;strong&gt;Mr. Michael Hankel, Member-Mgmt Board, ZF Friedrichshafen&lt;/strong&gt;
+&lt;/p&gt;" class="slide img-responsive">
+                        <a href="/en/zf-friedrichshafen" > 
+                            <div class="slider_text bg-slider bot-left">
+                                <h1>ZF Friedrichshafen</h1>
+<p><i>Numerous factors have influenced the decision where to build the factory, and we picked Pancevo thanks to the excellent infrastructure. We have plenty of room to expand the factory, potentials for its development, several transportation roads, and there’s also the proximity of the capital of Serbia.</i> <br><br>
+<strong>Mr. Michael Hankel, Member-Mgmt Board, ZF Friedrichshafen</strong>
+</p>
+                            </div>  
+                        </a>  
+                    </div>
+
+
+                    </div>
+               
+                    
+                
+                              
+                    <div class="item ">
+                    
+                    <!-- DESK -->
+                    <a href="/en/continental-group" class="d-none-mob-slider">
+                      <img src="/themes/siepa/assets/img/slider/conentials-slider.jpg" alt="&lt;h1&gt;Continental Group&lt;/h1&gt;
+&lt;p&gt;&lt;i&gt;People in Serbia are recognized as ambitious, persistent and hardworking. They stand out with a unique competitive spirit, and that is what makes their performances in the project great and their contribution to the projects outstanding.&lt;/i&gt;&lt;br&gt;&lt;br&gt;
+&lt;strong&gt;Sasa Cioringa &lt;br&gt;
+General Manager of Continental Automotive Serbia (September, 2019)
+&lt;/strong&gt;
+&lt;/p&gt;" class="slide img-responsive">
+                      <div class="slider_text bg-slider bot-left">
+                            <h1>Continental Group</h1>
+<p><i>People in Serbia are recognized as ambitious, persistent and hardworking. They stand out with a unique competitive spirit, and that is what makes their performances in the project great and their contribution to the projects outstanding.</i><br><br>
+<strong>Sasa Cioringa <br>
+General Manager of Continental Automotive Serbia (September, 2019)
+</strong>
+</p>
+                        </div>  
+                    </a>     
+                    
+                    <!-- MOB -->
+                    <div class="d-none-desk-slider">
+                      <img src="/themes/siepa/assets/img/slider/conentials-slider.jpg" alt="&lt;h1&gt;Continental Group&lt;/h1&gt;
+&lt;p&gt;&lt;i&gt;People in Serbia are recognized as ambitious, persistent and hardworking. They stand out with a unique competitive spirit, and that is what makes their performances in the project great and their contribution to the projects outstanding.&lt;/i&gt;&lt;br&gt;&lt;br&gt;
+&lt;strong&gt;Sasa Cioringa &lt;br&gt;
+General Manager of Continental Automotive Serbia (September, 2019)
+&lt;/strong&gt;
+&lt;/p&gt;" class="slide img-responsive">
+                        <a href="/en/continental-group"

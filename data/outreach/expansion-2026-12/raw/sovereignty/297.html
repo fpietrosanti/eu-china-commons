@@ -1,0 +1,413 @@
+<!-- https://www.tc260.org.cn 2026-12-07 sha256 1665a6f0e028f22092cf9158220e71539561ceb90f93fddfebf216d35597cf3a -->
+<html lang="zh">
+	<head>
+		<meta charset="utf-8">
+		
+<meta name="SiteName" content="全国网络安全标准化技术委员会"/>
+<meta name="SiteDomain" content=""/>
+<meta name="SiteIDCode" content=""/>
+
+<meta name="others" content="页面生成时间 2026-12-07 14:51:34" />
+<title>
+			全国网络安全标准化技术委员会
+		</title>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<meta name="viewport"
+			content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no" />
+		<link rel="stylesheet" href="/tc260-webapp/febs/css/febs.css"/>
+		<link rel="stylesheet" href="/tc260-webapp/layui/css/layui.css"/>
+		<link rel="stylesheet" href="/tc260-webapp/layui/css/layer.css" />
+		<link rel="stylesheet" href="/tc260/xhtml/css/layui1.css" media="all">
+		<link rel="stylesheet" href="/tc260/xhtml/css/common1.css" media="all">
+		<link rel="stylesheet" href="/tc260/xhtml/css/style1.css" media="all">
+		<!-- 依 赖 脚 本 -->
+		<script src="/tc260/xhtml/layui/layui.js" type="text/javascript"></script>
+		<script src="/tc260/xhtml/js/jquery.min.js"></script>
+		<script src="/tc260/xhtml/js/echarts.min.js"></script>
+		<style>
+			.iyunwen_js_class {
+				width: 100px !important;
+				top: 540px !important;
+			}
+
+			.title1 a {
+				color: #fff;
+			}
+
+			.c-title span i {
+				display: inline-block;
+				width: 8px;
+				height: 8px;
+				background: #3d55a7;
+				border-radius: 50%;
+				margin-right: 6px;
+			}
+
+			.news .layui-tab-item .item .cont .c-title a {
+				display: contents;
+				justify-content: space-between;
+			}
+
+			.inZjwy {
+				padding: 20px 0 30px;
+			}
+
+			.inZjwy img {
+				width: 100%;
+			}
+
+			@media screen and (max-width:750px) {
+				.inZjwy {
+					padding: 20px 3% 30px;
+				}
+			}
+		</style>
+	</head>
+
+	<body>
+		<div>
+    <!-- top搜索 -->
+    <div class="top">
+        <div class="top-header">
+            <div class="logo">
+                <a href="/tc260/index.shtml"><img src="/tc260/xhtml/images/new/logo.png" /></a>
+            </div>
+            <div class="search">
+					<form name="searchFrom" class="searchForm" action="/tc260/search/search.shtml" method="get" onsubmit="return advsearch()">
+									
+                  <input id="searchword" name="keyword" type="text" autocomplete="off" lay-affix="search" placeholder="请输入您要搜索的内容" class="layui-input search-text">
+                <button type="button" class="layui-btn layui-btn-primary" onclick="javascript:document.searchFrom.submit();">
+                   <img src="/tc260/xhtml/images/new/ssico.png" />
+                </button>
+				</form>
+              <a href="/tc260/cydwsq/cydwsq.shtml" class="link sqcydw"><img src="/tc260/xhtml/images/new/cysqico.png" />申请成员单位</a>
+              <span class="line">|</span>
+                <a href="/tc260-webapp/login" class="link" target="_blank">登录</a>
+            </div>
+        </div>
+    </div>
+    <!-- 导航 -->
+    <div class="layui-bg-064eaf">
+        <ul class="nav">
+            <li class="layui-nav-item"><a href="/tc260/index.shtml">首页</a></li>
+            <li class="layui-nav-item"><a href="/tc260/xwdt1/list.shtml">新闻动态</a></li>
+            <li class="layui-nav-item"><a href="/tc260/hygd1/list.shtml">行业观点</a></li>
+            <li class="layui-nav-item"><a href="/tc260/bzzqyj/yjzj_list.shtml">标准征求意见</a></li>
+
+            <li class="layui-nav-item"><a href="/tc260/sjzn/list.shtml">出版物</a></li>
+            <li class="layui-nav-item"><a href="/tc260/ldsz/list_cont.shtml">关于我们</a></li>
+
+        </ul>
+
+<style>
+
+</style>
+    </div>
+
+</div>
+<script>
+	function advsearch() {
+		var sSearchWord = document.getElementById("searchword").value;
+		var sSearchWordNew = "";
+		sSearchWord = sSearchWord.replace(/(^\s*)|(\s*$)/g, "");
+		if (sSearchWord == '' || sSearchWord == '请输入您要搜索的内容') {
+			alert('关键字不能为空！');
+			return false;
+		} else {
+			var sSearchWords = sSearchWord.split(" ");
+			if (sSearchWords.length > 1) {
+				for (var i = 0; i < sSearchWords.length; i++) {
+					sWord = sSearchWords[i];
+					if (sWord != "") {
+						if (sSearchWordNew != "") {
+							sSearchWordNew += " " + sWord;
+						} else {
+							sSearchWordNew = sWord;
+						}
+					}
+				}
+				document.getElementById("searchword").value = sSearchWordNew;
+			}
+		}
+	}
+</script>
+<script language="javascript" type="text/javascript">
+	$(document).ready(function() {
+		// 获取当前栏目名称
+		var columnName = $('.dqlmName').text().trim();
+		
+		// 如果栏目名称为空或不存在，默认高亮首页
+		if (!columnName) {
+			$('.nav li:first-child').addClass('layui-current');
+			return;
+		}
+		
+		// 遍历顶部导航菜单
+		var matched = false;
+		$('.nav .layui-nav-item').each(function() {
+			var linkText = $(this).find('a').text().trim();
+			// 如果菜单文字与栏目名称匹配
+			if (linkText === columnName) {
+				$(this).addClass('layui-current');
+				matched = true;
+			} else {
+				$(this).removeClass('layui-current');
+			}
+		});
+		
+		// 如果没有匹配到，高亮首页
+		if (!matched) {
+			$('.nav li:first-child').addClass('layui-current');
+		}
+	});
+</script>
+<!-- 内容 -->
+		<!-- 内容 -->
+		<div class="main inMain">
+			<div class="inBanner">
+				<!-- banner -->
+				<div class="banner-wrap">
+					<div class="right-info">
+						<div class="title">— 领导设置 —</div>
+						<div class="item">
+							<div class="sm-title">主任委员</div>
+							<ul>
+								 
+
+									<li>
+										王京涛
+
+									</li>
+
+
+							</ul>
+						</div>
+						<div class="item">
+							<div class="sm-title">副主任委员</div>
+							<ul>
+								 
+
+									<li>
+										高　林
+
+									</li>
+
+									<li>
+										刘伯超
+
+									</li>
+
+									<li>
+										李　彤
+
+									</li>
+
+									<li>
+										温　哲
+
+									</li>
+
+									<li>
+										李春晓
+
+									</li>
+
+
+							</ul>
+						</div>
+						<div class="item">
+							<div class="sm-title">秘书长</div>
+							<ul>
+								 
+
+									<li>
+										杨旭东
+
+									</li>
+
+
+							</ul>
+						</div>
+						<div class="item">
+							<div class="sm-title">副秘书长</div>
+							<ul>
+
+								 
+
+									<li>
+										胡　影
+
+									</li>
+
+									<li>
+										曲天光
+
+									</li>
+
+									<li>
+										姜　伟
+
+									</li>
+
+							</ul>
+						</div>
+					</div>
+					<div class="left-banner">
+						<div class="layui-carousel" id="js_banner">
+							<div carousel-item>
+								 
+									<div class="item">
+										<a href="/tc260/xwdt1/202609/82b38e25c8904dcf906450f99f489759.shtml" target="_blank">
+<img
+													src='/tc260/tpxw/202609/82b38e25c8904dcf906450f99f489759/images/9135e6238d244ee1af8f36632c8348b8.jpg' />
+										</a>
+										<p class="title title1">
+											<a href="/tc260/xwdt1/202609/82b38e25c8904dcf906450f99f489759.shtml" target="_blank" title='全国网络安全标准化技术委员会2026年第二次“标准周”活动圆满收官'  >全国网络安全标准化技术委员会2026年第二次“标准周”活动圆满收官</a>
+										</p>
+									</div>
+									<div class="item">
+										<a href="/tc260/xwdt1/202604/03df3b74b6ea4e1d8b2a40e2364b030e.shtml" target="_blank">
+<img
+													src='/tc260/tpxw/202604/03df3b74b6ea4e1d8b2a40e2364b030e/images/2f62e285252f4177873cdeb4468ebced.jpg' />
+										</a>
+										<p class="title title1">
+											<a href="/tc260/xwdt1/202604/03df3b74b6ea4e1d8b2a40e2364b030e.shtml" target="_blank" title='全国网络安全标准化技术委员会2026年第一次全体委员会议在珠海召开'  >全国网络安全标准化技术委员会2026年第一次全体委员会议在珠海召开</a>
+										</p>
+									</div>
+									<div class="item">
+										<a href="/tc260/xwdt1/202504/06f1f18511474d2885d622b05616f2dc.shtml" target="_blank">
+<img
+													src='/tc260/tpxw/202504/06f1f18511474d2885d622b05616f2dc/images/6cb4cd5124f64bc186fd49ba5d1f8210.jpg' />
+										</a>
+										<p class="title title1">
+											<a href="/tc260/xwdt1/202504/06f1f18511474d2885d622b05616f2dc.shtml" target="_blank" title='全国网络安全标准化技术委员会2025年第一次全体委员会议在苏州召开'  >全国网络安全标准化技术委员会2025年第一次全体委员会议在苏州召开</a>
+										</p>
+									</div>
+									<div class="item">
+										<a href="/tc260/xwdt1/202404/83debc7e404846c9b3d7fd3236016a8e.shtml" target="_blank">
+<img
+													src='/tc260/tpxw/202404/83debc7e404846c9b3d7fd3236016a8e/images/1c2e2cdc5547488cbbe9ba73c5743392.png' />
+										</a>
+										<p class="title title1">
+											<a href="/tc260/xwdt1/202404/83debc7e404846c9b3d7fd3236016a8e.shtml" target="_blank" title='全国网络安全标准化技术委员会2024年第一次全体会议在京召开'  >全国网络安全标准化技术委员会2024年第一次全体会议在京召开</a>
+										</p>
+									</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="inZtzl">
+				<div class="content">
+					<!-- 专题专栏 -->
+					<!-- <div class="inTitle">
+						<a href="/tc260/ztzl/tllist.shtml"  target="_parent">专题专栏</a>
+						<a href="/tc260/ztzl/tllist.shtml" target="_parent"
+							class="more">查看更多></a>
+					</div> -->
+					<div class="con">
+						 
+							<dl>
+								<dt><a href="/tc260/xqzj/xqzj.shtml" target="_blank"
+										title="需求征集">
+<img
+												src="/tc260/ztzl/202611/3475fabb34f641a4a506fc9d6baf50df/images/d1948528a65f468fbe4f842d869cab8a.jpg" />
+									</a></dt>
+								<dd><a href="/tc260/xqzj/xqzj.shtml" target="_blank"
+										title="需求征集">
+										需求征集
+									</a></dd>
+							</dl>
+
+						
+					</div>
+				</div>
+			</div>
+			<div class="inNews">
+				<!-- 新闻动态/通知公告 -->
+				<div class="content news">
+					<div class="left">
+						<div class="inTitle">
+							<a href="/tc260/xwdt1/list.shtml"  target="_parent">新闻动态</a>
+							<a href="/tc260/xwdt1/list.shtml" target="_parent"
+								class="more">查看更多></a>
+						</div>
+						<ul class="inList">
+							 
+
+								<li><a href="/tc260/xwdt1/202611/f0a7797e4e2944938b68f8082179b169.shtml" target="_blank"
+										title="《网络安全标准化工作月报》2026年10月"><span
+											class="date">
+											2026-11-23
+										</span>
+										《网络安全标准化工作月报》2026年10月
+									</a></li>
+
+								<li><a href="/tc260/xwdt1/202611/bf8e0cf132e8428cafbeb42c8d7951a0.shtml" target="_blank"
+										title="我国牵头提出的国际标准《信息技术 安全技术 匿名实体鉴别 第4部分：基于弱秘密的机制 补篇1》正式发布"><span
+											class="date">
+											2026-11-04
+										</span>
+										我国牵头提出的国际标准《信息技术 安全技术 匿名实体鉴别 第4部分：基于弱秘密的机制 补篇1》正式发布
+									</a></li>
+
+								<li><a href="/tc260/xwdt1/202610/5ed247fd520f4130ae1413ff0232fa60.shtml" target="_blank"
+										title="“网络安全国家标准进中小学校园”活动在北京一零一中未来科学城学校举办"><span
+											class="date">
+											2026-10-22
+										</span>
+										“网络安全国家标准进中小学校园”活动在北京一零一中未来科学城学校举办
+									</a></li>
+
+						</ul>
+					</div>
+					<div class="right">
+						<div class="inTitle">
+							<a href="/tc260/tzgg/list.shtml"  target="_parent">通知公告</a>
+							<a href="/tc260/tzgg/list.shtml" target="_parent"
+								class="more">查看更多></a>
+						</div>
+						<ul class="inList">
+							 
+
+								<li><a href="/tc260/tzgg/202612/48b510ff68e448fab4e435834260a47f.shtml" target="_blank"
+										title="关于征集ISO/IEC JTC1/SC27、SC44网络安全及隐私保护国际标准提案的通知"><span
+											class="date">
+											2026-12-01
+										</span>
+										关于征集ISO/IEC JTC1/SC27、SC44网络安全及隐私保护国际标准提案的通知
+									</a></li>
+
+								<li><a href="/tc260/tzgg/202611/b713a5af222043d2afdeee8300078a11.shtml" target="_blank"
+										title="关于对《网络安全标识 消费类智能门锁安全要求》等3项网络安全标准实践指南公开征求意见的通知"><span
+											class="date">
+											2026-11-20
+										</span>
+										关于对《网络安全标识 消费类智能门锁安全要求》等3项网络安全标准实践指南公开征求意见的通知
+									</a></li>
+
+								<li><a href="/tc260/tzgg/202611/94a30961349844b686e443607dcc7932.shtml" target="_blank"
+										title="关于征集2027年网络安全国家标准需求建议的通知"><span
+											class="date">
+											2026-11-13
+										</span>
+										关于征集2027年网络安全国家标准需求建议的通知
+									</a></li>
+
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="inEpie">
+				<div class="content">
+					<div class="l">
+						<div class="inTitle">
+							<a>已发布/在研标准数量</a>
+							<a href="/tc260/yfbzybzsl/yfbzybzsl.shtml" target="_parent"
+								class="more">查看详情></a>
+						</div>
+						<div id="pieLeft"></div>
+					</div>
+					<div class="r">
+					

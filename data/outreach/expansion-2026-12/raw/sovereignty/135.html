@@ -1,0 +1,183 @@
+<!-- https://prosa.dk 2026-12-07 sha256 37630b8e8cffc11d380b83c74a57e49ebbe663de661acc40f3cb9ca0f6b53014 -->
+<!DOCTYPE html>
+<html lang="da">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        
+<title>PROSA &#x2013; Din IT-fagforening</title>
+
+    <meta name="description" content="PROSA er Danmarks IT-fagforening for IT-professionelle og studerende. F&#xE5; hj&#xE6;lp til l&#xF8;n, kontrakter, juridisk r&#xE5;dgivning, karriere, kurser og et st&#xE6;rkt fagligt f&#xE6;llesskab." />
+
+
+<link rel="canonical" href="https://www.prosa.dk/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.prosa.dk/" />
+
+    <meta property="og:title" content="Danmarks st&#xE6;rkeste IT-fagforening" />
+
+    <meta property="og:description" content="Bliv medlem af PROSA og f&#xE5; juridisk r&#xE5;dgivning, l&#xF8;nhj&#xE6;lp, kurser, karrierer&#xE5;dgivning og et st&#xE6;rkt fagligt f&#xE6;llesskab for IT-professionelle og studerende." />
+
+    <meta property="og:image" content="https://www.prosa.dk/media/iw0fkenv/16-image-it-professionelle-i-moede.webp?width=1200&amp;height=630&amp;quality=80&amp;v=1dd66d1b269f770&amp;hmac=11c3647dbc78b03787b60167935c5ceafd6880c29a8287cb5421caf6f4dcb0f0" />
+    <meta property="og:image:secure_url" content="https://www.prosa.dk/media/iw0fkenv/16-image-it-professionelle-i-moede.webp?width=1200&amp;height=630&amp;quality=80&amp;v=1dd66d1b269f770&amp;hmac=11c3647dbc78b03787b60167935c5ceafd6880c29a8287cb5421caf6f4dcb0f0" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+<meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:title" content="Danmarks st&#xE6;rkeste IT-fagforening" />
+
+    <meta name="twitter:description" content="Bliv medlem af PROSA og f&#xE5; juridisk r&#xE5;dgivning, l&#xF8;nhj&#xE6;lp, kurser, karrierer&#xE5;dgivning og et st&#xE6;rkt fagligt f&#xE6;llesskab for IT-professionelle og studerende." />
+
+    <meta name="twitter:image" content="https://www.prosa.dk/media/iw0fkenv/16-image-it-professionelle-i-moede.webp?width=1200&amp;height=630&amp;quality=80&amp;v=1dd66d1b269f770&amp;hmac=11c3647dbc78b03787b60167935c5ceafd6880c29a8287cb5421caf6f4dcb0f0" />
+
+        <link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg" />
+<link rel="icon" type="image/x-icon" href="/favicons/favicon.ico?v=20260527" />
+<link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png?v=20260527" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2eee3" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202020" />
+<link rel="manifest" href="/favicons/manifest.webmanifest?v=20260527" />
+
+        <link rel="preload" href="/dist/fonts/IBMPlexSans-latin.woff2" as="font" type="font/woff2" crossorigin/>
+        <link rel="preload" href="/dist/fonts/IBMPlexMono-400-latin.woff2" as="font" type="font/woff2" crossorigin/>
+        <link rel="stylesheet" href="/dist/styles/global.css?_=639318198640129925"/>
+        <style>
+            html {
+                /* Token-driven so the page background follows the OS appearance
+                   setting (prefers-color-scheme, light/dark). Fallback keeps the
+                   beige until global.css loads. */
+                background-color: var(--mode-light-bg, #f2eee3);
+                /* Offset in-page anchor jumps by the sticky header height so the
+                   target isn't hidden behind <header class="sticky top-0">.
+                   --prosa-header-height is kept in sync with the live header
+                   height by the ResizeObserver below (and by prosa-top-menu on
+                   drawer-open). The 106px fallback (≈ mobile header height)
+                   guards a rare timing window: the var is normally set before
+                   the jump, but if a deep-link jumps before DOMContentLoaded
+                   (no var → var() invalid → scroll-padding-top 0) the fallback
+                   keeps the target near the right spot instead of buried. */
+                scroll-padding-top: var(--prosa-header-height, 106px);
+            }
+            /* Anchor block (Views/Partials/blocklist/Components/anchor.cshtml).
+               Page sections are spaced by per-block margin-bottom, so an empty
+               0-height marker would collapse its margins "through" and land at
+               the TOP of the previous section's gap. The 1px min-height stops
+               collapse-through so the marker sits flush with the next section,
+               making #anchor jumps land exactly on the following element. */
+            .prosa-anchor {
+                display: block;
+                min-height: 1px;
+            }
+            /* FOUC guard: hide custom elements until they upgrade.
+               prosa-top-menu is excluded because it is a behaviour-only
+               wrapper whose entire visual content lives in light DOM
+               (Header.cshtml) — hiding it during load would collapse the
+               whole nav bar and cause layout shift. Nested custom elements
+               inside still fade in individually as they get defined. */
+            :not(:defined):not(prosa-top-menu) {
+                opacity: 0;
+            }
+        </style>
+        <script type="module">
+            import {initLoader} from '/dist/loader.js?_=639318198640129925';
+
+            initLoader();
+        </script>
+        <script>
+            // Keep --prosa-header-height in sync with the live sticky-header
+            // height. The header is content-dependent (alert banner, streamer,
+            // breakpoint, web-component upgrade, font swap), so we observe its
+            // rendered height rather than hardcode a value. Consumed by the
+            // scroll-padding-top above (anchor jumps) and the mobile drawer's
+            // top offset. The header lives in the body, so wait for the DOM.
+            document.addEventListener("DOMContentLoaded", function () {
+                var header = document.querySelector("header");
+                if (!header || !("ResizeObserver" in window)) {
+                    return;
+                }
+                var updateHeaderHeight = function () {
+                    document.documentElement.style.setProperty("--prosa-header-height", header.offsetHeight + "px");
+                };
+                new ResizeObserver(updateHeaderHeight).observe(header);
+                updateHeaderHeight();
+            });
+        </script>
+    </head>
+    <body>
+        
+
+<header class="sticky top-0 z-50 transition-[translate,opacity] duration-300 ease-in motion-reduce:transition-none data-[scrolled-away]:-translate-y-full data-[scrolled-away]:pointer-events-none">
+
+
+
+    <div class="bg-off-black h-[39px] overflow-hidden">
+        <prosa-streamer>
+                <span>STIFTET 1967</span>
+                <span>IT-F&#xC6;LLESSKAB</span>
+                <span>FAGFORENING FOR ALLE I IT</span>
+                <span>GRATIS FOR STUDERENDE</span>
+                <span>HJ&#xC6;LP TIL KONTRAKTER</span>
+                <span>NETV&#xC6;RK FOR IT PROFESSIONELLE</span>
+                <span>DIN STEMME I IT BRANCHEN</span>
+                <span>HJ&#xC6;LP N&#xC5;R DU HAR BRUG FOR DET</span>
+                <span>MEDLEMSFORDELE DER BETALER SIG</span>
+        </prosa-streamer>
+    </div>
+<div class="hidden lg:block bg-light-bg border-b border-solid border-divider">
+    <div class="max-w-page mx-auto px-page-gutter xl:px-large py-extra-small flex items-center justify-end gap-small-medium">
+        
+
+
+<nav aria-label="Utility navigation">
+    <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-x-small xl:gap-x-small-medium">
+            <li>
+                <a href="/studerende/"
+                   class="inline-block py-nano font-sans text-p16 lg:text-p14 lg:font-medium text-text no-underline hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue focus-visible:outline-offset-2">
+                    Studerende
+                </a>
+            </li>
+            <li>
+                <a href="https://prosabladet.dk/"
+                   class="inline-block py-nano font-sans text-p16 lg:text-p14 lg:font-medium text-text no-underline hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue focus-visible:outline-offset-2">
+                    Prosabladet
+                </a>
+            </li>
+            <li>
+                <a href="https://minakasse.dk/prosa/"
+                   target="_blank"
+                   class="inline-block py-nano font-sans text-p16 lg:text-p14 lg:font-medium text-text no-underline hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue focus-visible:outline-offset-2">
+                    A-kasse
+                </a>
+            </li>
+            <li>
+                <a href="/om-prosa/hjaelp-og-kontakt/"
+                   class="inline-block py-nano font-sans text-p16 lg:text-p14 lg:font-medium text-text no-underline hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue focus-visible:outline-offset-2">
+                    Hj&#xE6;lp og kontakt
+                </a>
+            </li>
+    </ul>
+</nav>
+
+        
+
+
+<nav aria-label="Sprog" class="inline-flex items-center">
+    <prosa-icon name="globe" size="16" class="text-blue shrink-0 mr-extra-small"></prosa-icon>
+        <a href="/" hreflang="da" class="inline-block py-nano font-sans text-p14 text-secondary-black no-underline hover:text-blue lang-current:text-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue focus-visible:outline-offset-2 after:content-[&#x27;/&#x27;] after:mx-nano after:text-secondary-black after:pointer-events-none">DA</a>
+        <a href="/en/" hreflang="en" class="inline-block py-nano font-sans text-p14 text-secondary-black no-underline hover:text-blue lang-current:text-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue focus-visible:outline-offset-2">EN</a>
+</nav>
+
+    </div>
+</div>
+
+<prosa-top-menu class="block bg-light-bg border-b border-solid border-divider">
+
+    <div class="max-w-page mx-auto px-page-gutter py-[14px] lg:py-small lg:h-[100px] flex items-center justify-between gap-large lg:gap-none xl:gap-large">
+        
+
+
+    <a href="/" class="block leading-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue focus-visible:outline-offset-2 w-[153px] lg:w-[100px] xl:w-[129px]" aria-label="PROSA - Til forsiden">
+        <svg viewBox="0 0 129 33" width="129" height="33" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="block h-auto w-full">
+            <path d="M120.994 15.7007C120.994 17.021 120.644 18.0525 119.922 18.7745C119.22 19.4966 118.209 19.8473 116.889 19.8473C115.569 19.8473 115.218 19.6204 114.661 19.1665C114.125 18.7127 113.836 18.0938 113.836 17.2892C113.836 16.4846 114.186 15.8451 114.867 15.4531C115.424 15.123 116.311 14.8961 117.508 14.7723L120.994 14.4216V15.7007ZM128.421 24.2621V9.51163C128.421 6.76783 127.514 4.58104 125.677 3.01315C123.821 1.404 121.221 0.599426 117.879 0.599426C114.537 0.599426 112.577 1.32148 110.7 2.78622C108.823 4.20969 107.729 6.14892 107.358 8.58327H114.393C114.475 7.81996 114.826 7.20106 115.424 6.7472C116.043 6.25207 116.848 6.02514 117.859 6.02514C118.87 6.02514 119.674 6.29333 120.231 6.80909C120.747 7.30421 120.994 7.96437 120.994 8.81021V9.77982L116.311 10.1718C112.99 10.44 110.556 11.1414 109.008 12.2967C107.42 13.4726 106.615 15.2262 106.615 17.5367C106.615 19.8473 107.337 21.4977 108.761 22.818C110.184 24.1384 112.123 24.7779 114.517 24.7779C116.91 24.7779 117.529 24.4272 118.746 23.7258C119.922 23.0656 120.726 22.1991 121.18 21.147V24.2415H128.38L128.421 24.2621Z" fill="var(--mode-blue)" />
+            <path d="M103.709 8.19126C103.503 5.77754 102.513 3.92083 100.718 2.57987C98.9435 1.25954 96.5917 0.578751 93.621 0.578751C90.6502 0.578751 88.2159 1.28017 86.3798 2.70365C84.5

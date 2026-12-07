@@ -12,6 +12,10 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const send = (method, params = {}) => new Promise(r => { const id = ++n; pend[id] = r; ws.send(JSON.stringify({id, method, params})); });
   const ev = async e => (await send('Runtime.evaluate', {expression: e, returnByValue: true, awaitPromise: true})).result?.result?.value;
   await sleep(8000);
+  for (const lab of (process.env.ENSURE_ON || '').split(',').filter(Boolean)) {
+    const r = await ev(`(()=>{const sp=[...document.querySelectorAll('span,div,button')].find(x=>x.innerText&&x.innerText.trim()===${JSON.stringify(lab)}&&x.children.length<=2);if(!sp)return 'nolabel';let p=sp;for(let i=0;i<3&&p;i++){if(/toggle|switch|chip|btn|button/i.test(p.className+' '+p.tagName)){break}p=p.parentElement}p=p||sp;if(/selected|active|checked/i.test(p.className)||p.getAttribute('aria-pressed')==='true')return 'already-on';p.click();return 'clicked'})()`);
+    console.log('toggle', lab, r); await sleep(800);
+  }
   const ok = await ev(`(()=>{const c=[...document.querySelectorAll('textarea,[contenteditable=true],[contenteditable=plaintext-only]')].filter(e=>e.offsetParent&&e.offsetWidth*e.offsetHeight>0).sort((a,b)=>b.offsetWidth*b.offsetHeight-a.offsetWidth*a.offsetHeight);const e=c[0];if(!e)return 'nobox';e.focus();return e.tagName})()`);
   console.log('box', ok); if (ok === 'nobox') { process.exit(2); }
   await send('Input.insertText', {text: prompt}); await sleep(2500);

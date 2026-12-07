@@ -1,0 +1,381 @@
+<!-- https://gxt.guizhou.gov.cn 2026-12-07 sha256 c037fb0d70f4d583129c153dd63a398cea9b19ebf8f6adda1e5e7cdaaa2507ed -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="SiteName" content="贵州省工业和信息化厅">
+<meta name="SiteDomain" content="https://gxt.guizhou.gov.cn">
+<meta name="SiteIDCode" content='5200000072'>
+<meta name="Keywords" content="贵州省工业和信息化厅,工业和信息化厅,工信厅">
+<meta name="Description" content='2018年11月，党中央、国务院批准了《贵州省机构改革方案》，将贵州省经济和信息化委员会更名为贵州省工业和信息化厅。'>
+<meta name="ColumnName" content="贵州省工业和信息化厅">
+<meta name="ColumnKeywords" content="贵州省工业和信息化厅">
+<meta name="ColumnDescription" content="贵州省工业和信息化厅,工业和信息化厅,工信厅">
+<meta name="ColumnType" content="贵州省工业和信息化厅,工业和信息化厅,工信厅">
+<title>贵州省工业和信息化厅</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="renderer" content="webkit">
+<meta name="viewport" content="width=device-width">
+
+<script type="text/javascript" src="/images/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="/images/jquery.SuperSlide.2.1.1.js"></script>
+<script type="text/javascript" src="/images/TouchSlide.1.1.js"></script>
+<script type="text/javascript" src="/material/trsigi/js/layui/layui.js"></script>
+<link rel="stylesheet" type="text/css" href="/material/trsigi/js/layui/css/layui.css">
+<script type="text/javascript">
+var layer;
+layui.use('layer', function(){
+  layer = layui.layer;
+});
+</script>
+<script type="text/javascript" src="/images/index.js"></script>
+<script type="text/javascript" src="/images/mobile_index.js?t=20220712"></script>
+<script type="text/javascript" src="/material/trsigi/js/sm2.js?t=20220712"></script>
+<script src="/material/js/guolv_sqlzr.js?t=20220712"></script>
+<!-- 归档图章js -->
+<script type="text/javascript" src="/images/Arctext.js" ignore="1"></script>
+<script>
+/*添加归档图章*/
+$(document).ready(function () {
+function SetIsArchive() {
+    let DocIsArchive = ($("meta[name='DocIsArchive']").length > 0) ? ($("meta[name='DocIsArchive']").attr("content").split("|")) : [0, 0];
+    let ChannelIsArchive = ($("meta[name='ChannelIsArchive']").length > 0) ? ($("meta[name='ChannelIsArchive']").attr("content").split("|")) : [0, 0];
+    if (parseInt(DocIsArchive[0]) == 1) {
+        AddArchiveHtml(DocIsArchive[1]);
+    } else if (parseInt(ChannelIsArchive[0]) == 1) {
+        //AddArchiveHtml(ChannelIsArchive[1]);
+        if (ChannelIsArchive[1] && ChannelIsArchive[1].indexOf('归档时间【') > -1) {
+            let gdsj = ChannelIsArchive[1].substring(ChannelIsArchive[1].indexOf('归档时间【') + 5, ChannelIsArchive[1].indexOf('】'));
+            AddArchiveHtml(gdsj);
+        } else {
+            AddArchiveHtml(ChannelIsArchive[2]);
+        }
+    }
+}
+/*填充图章html结构，根据图章情况编写*/
+function AddArchiveHtml(date) {
+    if (date.indexOf('-') > -1) {
+        date = date.replace("-", "年").replace("-", "月") + "日";
+    }
+    $("body").append('<div class="ArchiveGdPart"><p>' + date + '</p><style type="text/css">.ArchiveGdPart{ position: absolute; width: 200px;height:165px; background: url(/images/gd_red.png) no-repeat center top; padding: 0px 0px 25px; z-index: 99; top: 460px; right: 50%; margin-right:-570px; transform: rotateZ(-20deg); }.ArchiveGdPart p{ font-size: 12px; color: #F00; margin-top:125px;display: block; text-align: center; line-height: 20px; letter-spacing: -1px;}@media screen and (max-width:750px ) {.ArchiveGdPart{margin-right: 0px;right: 0;zoom: 0.7;}}</style></div>');
+
+		$(".ArchiveGdPart p").arctext({
+        dir: 0,
+        radius: 60
+    });
+    // 执行文字弯曲
+}
+// 加载归档图章
+SetIsArchive();
+});
+</script>
+<link rel="stylesheet" type="text/css" href="/images/index.css" />
+
+
+<script type="text/javascript">
+function timetrans(date) {
+    var date = new Date(parseInt(date));//如果date为10位不需要乘1000
+    var Y = date.getFullYear() + '-';
+    var M = (date.getMonth() + 1 < 10 ? '0' + (date.getMonth() + 1) : date.getMonth() + 1) + '-';
+    var D = (date.getDate() < 10 ? '0' + (date.getDate()) : date.getDate()) + ' ';
+    var h = (date.getHours() < 10 ? '0' + date.getHours() : date.getHours()) + ':';
+    var m = (date.getMinutes() < 10 ? '0' + date.getMinutes() : date.getMinutes()) + ':';
+    var s = (date.getSeconds() < 10 ? '0' + date.getSeconds() : date.getSeconds());
+    return Y + M + D;
+}
+</script>
+<style>
+			.xxxt_slide {
+				width: 100%;
+				height: 120px;
+				margin-top: 15px;
+				position: relative;
+			}
+
+			.xxxt_slide_prev {
+				width: 30px;
+				height: 50px;
+				position: absolute;
+				top: 35px;
+				left: 0;
+				background: none;
+				z-index: 2;
+				cursor: pointer;
+			}
+
+			.xxxt_slide_next {
+				width: 30px;
+				height: 50px;
+				position: absolute;
+				top: 35px;
+				right: 0;
+				background: none;
+				z-index: 2;
+				cursor: pointer;
+			}
+
+			.xxxt_list {
+				width: 1136px;
+				margin: 0 auto;
+				position: relative;
+				z-index: 1;
+			}
+
+			.xxxt_list li {
+				width: 142px;
+				height: 120px;
+				overflow: hidden;
+				float: left;
+				font-size: 12px;
+			}
+
+			.xxxt_list li img {
+				width: 60px;
+				height: 60px;
+				margin: 0 41px;
+				float: left;
+			}
+
+			.xxxt_list li p {
+				width: 100%;
+				line-height: 20px;
+				text-align: center;
+				float: left;
+			}
+			
+			.fl {
+				float: left;
+			}
+
+			.fr {
+				float: right;
+			}
+
+			.clearfix:after {
+				visibility: hidden;
+				display: block;
+				font-size: 0;
+				content: ".";
+				clear: both;
+				height: 0;
+			}
+
+			.clearfix {
+				*zoom: 1;
+			}
+
+			.myfocus {
+				position: relative;
+				width: 595px;
+				height: 357px;
+				overflow: hidden;
+				background: #FFF;
+				margin: 0 auto;
+				float: left;
+			}
+
+			.myfocus .bd li {
+				width: 595px;
+				height: 357px;
+				display: none;
+			}
+
+			.myfocus .bd li:first-child {
+				display: block;
+			}
+
+			.myfocus .bd img {
+				width: 595px;
+				height: 357px;
+				display: block;
+			}
+
+			.myfocus .bd p {
+				position: absolute;
+				bottom: 0;
+				z-index: 2;
+				width: 100%;
+				height: 36px;
+				background: rgba(0, 0, 0, .4);
+				color: #FFF;
+				font: normal 14px/36px "microsoft yahei";
+				text-indent: 10px;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+				overflow: hidden;
+			}
+
+			.myfocus .hd {
+				position: absolute;
+				z-index: 3;
+				bottom: 10px;
+				right: 8px;
+			}
+
+			.myfocus .hd li {
+				float: left;
+				position: relative;
+				width: 8px;
+				height: 8px;
+				overflow: hidden;
+				margin-right: 9px;
+				cursor: pointer;
+				border-radius: 50%;
+				border: 2px solid #fff;
+                                background:none;
+			}
+
+			.myfocus .hd li.on {
+				background: #fff;
+			}
+			.focusBox .hd li:hover {
+				background: #fff;
+			}
+
+			.myfocus .prev,
+			.myfocus .next {
+				width: 60px;
+				height: 60px;
+				display: block;
+				position: absolute;
+				top: 150px;
+				z-index: 999;
+				display: none;
+			}
+
+			.myfocus .prev {
+				left: 0px;
+				background: url(http://gxt.guizhou.gov.cn/images/ys_left_arr.png) -6px 0 no-repeat;
+			}
+
+			.myfocus .next {
+				right: 0;
+				background: url(http://gxt.guizhou.gov.cn/images/sy_right_arr.png) 13px 0 no-repeat;
+			}
+		</style>
+<style>
+.zwfw_fpzx a{    width: 400px;    font-size: 18px;}
+.zwfw_fpzx b{    margin-left: 14px;    font-size: 18px;}
+.zwfw_fpzx span{    margin-left: 5px;}
+
+
+
+
+
+</style>
+<link rel="stylesheet" type="text/css" href="/images/mobile_index.css?t=20220705" name="mobile" media="screen and (max-width:600px)" />
+</head>
+<body class="ScrollStyle">
+<input id="Chid" value="12138" type="hidden" />
+<input id="P1Chid" value='12138' type="hidden" />
+<input id="ParentChid" value="12138" type="hidden" />
+<!-- 访问量埋码 -->
+<div id="NewsEditionNumber" style="display:none;">500653</div>
+<div id="NewsEditionName" style="display:none;"></div>
+<!-- 访问量埋码 -->
+<div class="warp"> 
+
+    <!--头部-->
+    <div class="header aBox" id="Html_Header">
+	<div class="section">
+        <canvas id="space"></canvas>
+        <script type="text/javascript" src="/images/topBg_StarrySky.js"></script>
+    </div>
+    <div class="Top_Con aBox w1200 auto" >
+        <!--天气-->
+        <div class="tq f_l mgL15">
+
+            
+        </div>
+        <!--顶部按钮-->
+        <div class="a_link f_r">
+           
+           <a href="https://smrz.zwfw.guizhou.gov.cn/sso/login?utype=0&redirect=istrue&client_id=MBFSQUBNF&goto=http%3A//www.guizhou.gov.cn/personalhomepage/"  target="_blank">个人中心</a><span>| </span>
+            <a href="https://www.guizhou.gov.cn/zmhd/znwz/" target="_blank">智能问答</a> <span>| </span>
+            <a href="https://gxt.guizhou.gov.cn/syqt/ydb/" target="_blank">移动版</a> <span>| </span>
+            <a href="https://gxt.guizhou.gov.cn/syqt/yx/">邮箱</a>   <span>| </span>                               
+            <a class="qrcode2026" href="JavaScript:void(0);">微信
+              <div><img src="https://gxt.guizhou.gov.cn/gzcy/zwwx/images/P020191022611245909725.jpg" width="130px" />  </div>
+             </a>   <span>| </span>
+            <a href="https://weibo.com/gzjxwgov?is_hot=1" target="_blank">微博</a> <span>| </span>
+            <a href="https://gxt.guizhou.gov.cn/syqt/rssdy/"  target="_blank">RSS订阅</a> <span>| </span>
+	    <a  href="javascript:void(0)" class="wza" id="assist-open">无障碍</a>  <span>| </span>
+            <a  href="javascript:void(0)" id="bh_oldFixed">适老版</a> <span>| </span>
+            <a href="http://zwfw.guizhou.gov.cn" target="_blank">贵州政务服务网</a>
+        <style>
+           .qrcode2026{
+                 position: relative;
+           }
+         .qrcode2026>div{
+            display: none;left: 0;position: absolute;width: 130px;transform: translateX(-50%);Z-index: 999;
+         }
+         .qrcode2026:hover>div {
+                display:block;
+               
+           }
+
+  </style>
+       
+
+<!-- 无障碍新接入方式 -->
+<script type="text/javascript">
+
+    function addWzaScriptToHeader(id) {
+        var script = document.createElement('script');
+        script.src = 'https://wza.gogbh.cn/wza/wza.min.js';
+        script.id = 'wzaScript';
+        script.setAttribute('data', '5f60581a596edce7353ed8f39d1f75e0'); // 自定义属性
+
+        if (document.querySelector('script[id="wzaScript"]')) {
+            console.log('已经附加过');
+        } else {
+            document.head.appendChild(script);
+            script.onload = function() {
+                var button = document.querySelector(id);
+                if (button) {
+                    $(id).click();
+                }
+            };
+        }
+    }
+    $(function() {
+        $("#assist-open").click(function() {
+            addWzaScriptToHeader('#assist-open');
+        })
+        $("#bh_oldFixed").click(function() {
+            addWzaScriptToHeader('#bh_oldFixed');
+        })
+        var bhAria = JSON.parse(localStorage.getItem('bh-aria'));
+        var bh_useOldFixed = localStorage.getItem('bh_useOldFixed')
+        if (bhAria && bhAria.isShow) {
+            // 执行相应的操作
+            if (bh_useOldFixed == 'true') {
+                addWzaScriptToHeader('#bh_oldFixed');
+            } else {
+                addWzaScriptToHeader('#assist-open');
+            }
+        }
+    })
+</script> 
+        </div>
+        <!--LOGO-->
+        <div class="logo Box">
+            <a href="/"><img src="/images/header_logo.png" width="543" height="69" alt="" /></a>
+        </div>
+        <!--检索框-->
+        <div class="search Box">
+            <input class="searching" id="keyword" name="keyword" type="text" value="" placeholder="请输入关键字" onkeydown="entersearch()" autocomplete="off" v-model="keyWord" @keypress="search($event)" />
+            <div class="btn">
+                <a href="JavaScript:searchval();" @click="search()">搜 索</a>
+            </div>
+            <div class="rs">
+                <span>热搜：</span>
+                
+<span><a href="/so/search.shtml?tenantId=264&tenantIds=&configTenantId=&dataTypeId=1635&sign=&searchWord=十大工业产业">十大工业产业</a></span>
+
+<span><a href="/so/search.shtml?tenantId=264&tenantIds=&configTenantId=&dataTypeId=1635&sign=&searchWord=能源">能源</a></span>
+
+<span><a href="/so/search.shtml?tenantId=264&tenantIds=&configTenantId=&dataTypeId=1635&sign=&searchWord=高端装备">高端装备</a></span>
+
+<span><a href="/so/search.shtml?tenantId=264&tenantIds=&configTenantId=&dataTypeId=1635&sign=&searchWord=5G">5G</
