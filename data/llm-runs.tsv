@@ -59,3 +59,14 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-07	Gemini (web)	gemini.google.com	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/gemini-zh.md	2789 chars captured
 2026-12-07	Grok (web)	grok.com	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/grok-zh.md	2097 chars captured
 2026-12-07	Mistral Le Chat (web)	chat.mistral.ai	default	pilot cra-sbom-cn (en)	protocols/llm-panel/cra-sbom-cn-en.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/mistral-en.md	5928 chars captured
+2026-12-07	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot contribution-flows (en)	protocols/llm-panel/contribution-flows-en.txt	reviews/llm-panel/2026-12-07-contribution-flows/chatgpt-en.md	14505 chars captured
+2026-12-07	GLM via Z.ai (web, free)	chat.z.ai	default	pilot contribution-flows (en)	protocols/llm-panel/contribution-flows-en.txt	reviews/llm-panel/2026-12-07-contribution-flows/zai-en.md	10864 chars captured
+2026-12-07	Mistral Le Chat (web)	chat.mistral.ai	default	pilot contribution-flows (en)	protocols/llm-panel/contribution-flows-en.txt	reviews/llm-panel/2026-12-07-contribution-flows/mistral-en.md	7324 chars captured
+2026-12-07	Gemini (web)	gemini.google.com	default	pilot contribution-flows (en)	protocols/llm-panel/contribution-flows-en.txt	reviews/llm-panel/2026-12-07-contribution-flows/gemini-en.md	6639 chars captured
+2026-12-07	Grok (web)	grok.com	default	pilot contribution-flows (en)	protocols/llm-panel/contribution-flows-en.txt	reviews/llm-panel/2026-12-07-contribution-flows/grok-en.md	6304 chars captured
+2026-12-07	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot contribution-flows (zh)	protocols/llm-panel/contribution-flows-zh.txt	reviews/llm-panel/2026-12-07-contribution-flows/chatgpt-zh.md	5983 chars captured
+2026-12-07	GLM via Z.ai (web, free)	chat.z.ai	default	pilot contribution-flows (zh)	protocols/llm-panel/contribution-flows-zh.txt	reviews/llm-panel/2026-12-07-contribution-flows/zai-zh.md	3497 chars captured
+2026-12-07	Mistral Le Chat (web)	chat.mistral.ai	default	pilot contribution-flows (zh)	protocols/llm-panel/contribution-flows-zh.txt	reviews/llm-panel/2026-12-07-contribution-flows/mistral-zh.md	3802 chars captured
+2026-12-07	Qwen (web)	chat.qwen.ai	default	pilot contribution-flows (zh)	protocols/llm-panel/contribution-flows-zh.txt	reviews/llm-panel/2026-12-07-contribution-flows/qwen-zh.md	1810 chars captured
+2026-12-07	Gemini (web)	gemini.google.com	default	pilot contribution-flows (zh)	protocols/llm-panel/contribution-flows-zh.txt	reviews/llm-panel/2026-12-07-contribution-flows/gemini-zh.md	3946 chars captured
+2026-12-07	Grok (web)	grok.com	default	pilot contribution-flows (zh)	protocols/llm-panel/contribution-flows-zh.txt	reviews/llm-panel/2026-12-07-contribution-flows/grok-zh.md	3192 chars captured
