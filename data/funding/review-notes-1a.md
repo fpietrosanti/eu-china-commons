@@ -1,0 +1,1 @@
+*2025: the EU side has only KDE e.V. (FSFE's 2025 report is not yet published), so no 2025 ratio is given. KDE's corporate line was about 11% of its 2025 income; individual supporting members and donations gave €607k (A).*

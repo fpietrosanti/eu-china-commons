@@ -48,5 +48,19 @@
     "instrument": "关于建设国家开源开放信创产业高地的若干措施: matching for national/municipal major tasks",
     "reason": "信创 matching (最高1:1配套, 3000万元/项目/年) for national/municipal major tasks; open-source base not a condition despite 开源开放 in the title.",
     "source": "https://kfqgw.beijing.gov.cn/zwgkkfq/2024zcwj/202510/W020251023555057368953.docx"
+  },
+  {
+    "side": "CN",
+    "jurisdiction": "China (Huawei, corporate)",
+    "instrument": "2026 HarmonyOS application developer incentive (up to ¥1M per developer)",
+    "reason": "Rewards apps published on Huawei AppGallery (HarmonyOS store), not work on OpenHarmony; not open-source funding and not to be counted as Huawei open-source spending (review 7 Dec 2026; page not yet archived).",
+    "source": "https://developer.huawei.com/consumer/cn/activity/harmonyos-incentive/2026"
+  },
+  {
+    "side": "CN",
+    "jurisdiction": "Beijing (Economic-Technological Development Area)",
+    "instrument": "2026 platform-reward guide under 京技管发〔2025〕3号 art. 4 (up to ¥30M a year for up to three years)",
+    "reason": "Funds AI, quantum and other future-industry platforms (rent, capex, operations), not open-source projects, despite '开源开放信创' in the measures' title (review 7 Dec 2026).",
+    "source": "https://kfqgw.beijing.gov.cn/zwgkkfq/2024zcwj/202603/W020260326337267148138.docx"
   }
 ]

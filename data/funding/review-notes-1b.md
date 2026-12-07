@@ -1,0 +1,1 @@
+Beijing's 2026 compute vouchers pay part of the compute bill of firms doing AI open-source work. They are counted as a grant here. No EU equivalent is recorded in this chapter. Whether "compute subsidy" becomes its own instrument type is a schema decision still open.

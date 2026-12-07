@@ -10,8 +10,8 @@
     "side": "CN",
     "jurisdiction": "Beijing",
     "searched": true,
-    "result": "policy-without-amount",
-    "note": "北京市开源生态体系建设实施方案(2026—2028): 开源首方案 support as share of procurement, ratio/cap not stated; only E-Town 信创 matching cap recorded."
+    "result": "found (cap only)",
+    "note": "北京市开源生态体系建设实施方案(2026—2028): 开源首方案 support as share of procurement, ratio/cap not stated. One capped municipal instrument: 2026 compute vouchers for AI open-source innovation projects (¥1M per firm, A). E-Town: the 2026 platform-reward guide under its '开源开放信创' measures (京技管发〔2025〕3号, art. 4) gives up to ¥30M a year for up to three years to AI, quantum and other future-industry platforms (rent, capex, operations), not to open-source projects, so it is kept out of the caps table ([kfqgw.beijing.gov.cn](https://kfqgw.beijing.gov.cn/zwgkkfq/2024zcwj/202603/W020260326337267148138.docx), A). Inference: '开源' in a Chinese policy title often bundles 信创 industrial policy and is not by itself OSS money."
   },
   {
     "side": "CN",
@@ -214,7 +214,7 @@
     "jurisdiction": "EU",
     "searched": true,
     "result": "found",
-    "note": "NGI0 (CORDIS), OpenEuroLLM, DARE, Chips JU RISC-V, DC-EDIC. Not found: OSOR/EC OSPO/EU-FOSSA annual budgets. IPCEI-CIS public share not researched."
+    "note": "NGI0 (CORDIS), OpenEuroLLM, DARE, Chips JU RISC-V, DC-EDIC, Open Internet Stack Initiative (2026 calls). Not found: OSOR/EC OSPO/EU-FOSSA annual budgets. IPCEI-CIS public share not researched."
   },
   {
     "side": "EU",
@@ -424,7 +424,7 @@
     "jurisdiction": "KDE e.V.",
     "searched": true,
     "result": "found",
-    "note": "Patrons/corporate line 2020-2024 (A) (private corporate pass, 2026-11-03)."
+    "note": "Patrons/corporate line 2020-2025 (A) (private corporate pass, 2026-11-03; 2025 added 7 Dec 2026)."
   },
   {
     "side": "EU",
@@ -467,5 +467,12 @@
     "searched": true,
     "result": "none found",
     "note": "No published amounts found in light search (private corporate pass, 2026-11-03)."
+  },
+  {
+    "side": "CN",
+    "jurisdiction": "Huawei HarmonyOS developer incentive (corporate)",
+    "searched": true,
+    "result": "excluded",
+    "note": "Huawei's 2026 HarmonyOS app developer incentive offers cash of up to ¥1M per developer for apps published on Huawei AppGallery (page description checked 7 Dec 2026, not yet archived: [developer.huawei.com](https://developer.huawei.com/consumer/cn/activity/harmonyos-incentive/2026)). Excluded on purpose: it rewards apps in Huawei's own store, not work on OpenHarmony. It should not be counted as Huawei open-source spending."
   }
 ]

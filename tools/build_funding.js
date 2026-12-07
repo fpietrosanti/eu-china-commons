@@ -9,6 +9,8 @@ const rd = (p, d) => { try { return JSON.parse(fs.readFileSync(path.join(root, p
 const fx = rd('data/funding/fx_ecb_cny.json', { rates: {} });
 const recs = [...rd('data/funding/eu.json', []), ...rd('data/funding/cn.json', [])];
 const coverage = rd('data/funding/coverage.json', []);
+// Hand-written reviewer notes kept as Markdown in data/funding/ (optional; inserted verbatim).
+const notes = (f) => { try { return fs.readFileSync(path.join(root, 'data/funding', f), 'utf8').trim() + '\n\n'; } catch { return ''; } };
 
 const REPO = 'https://github.com/fpietrosanti/eu-china-commons';
 const ISSUES = `${REPO}/issues/new?labels=funding-data&title=Funding%20data%3A%20`;
@@ -44,7 +46,9 @@ md += `## Method\n- Amounts kept in the original currency and converted to EUR a
 
 // 1. Summable totals by year and side, public and private money kept apart
 const isPrivate = (r) => /^private-/.test(r.level) || r.instrument_type === 'donation' || r.instrument_type === 'membership-fees' || r.instrument_type === 'sponsorship';
-function totalsTable(title, pick, note) {
+// years where one side is known to be incomplete: no ratio (e.g. EU private 2025: FSFE report not yet published)
+const INCOMPLETE = { private: { 2025: 'EU' } };
+function totalsTable(title, pick, note, kind) {
   const sum = {};
   for (const r of rows.filter((r) => r.summable && r.eur != null && pick(r))) {
     const k = `${r.year}|${r.side}`;
@@ -54,14 +58,16 @@ function totalsTable(title, pick, note) {
   let t = `## ${title}\n\n| Year | EU | China | CN/EU |\n|---|---|---|---|\n`;
   for (const y of ys) {
     const e = sum[`${y}|EU`] || 0, c = sum[`${y}|CN`] || 0;
-    t += `| ${y} | ${e ? fmt(e) : 'not documented'} | ${c ? fmt(c) : 'not documented'} | ${e && c ? (c / e).toFixed(2) : 'n/a'} |\n`;
+    const inc = (INCOMPLETE[kind] || {})[y];
+    t += `| ${y} | ${e ? fmt(e) + (inc === 'EU' ? ' (incomplete)' : '') : 'not documented'} | ${c ? fmt(c) + (inc === 'CN' ? ' (incomplete)' : '') : 'not documented'} | ${e && c && !inc ? (c / e).toFixed(2) : 'n/a'} |\n`;
   }
   return t + `\n${note}\n\n`;
 }
 md += totalsTable('1. Public money: annual totals (summable records only, EUR)', (r) => !isPrivate(r),
   '*Inference warning: the totals reflect what is documented, which is much more for the EU (published budgets) than for China (caps and envelopes dominate).*');
 md += totalsTable('1a. Private corporate money via foundations and company programmes (summable records only, EUR)', isPrivate,
-  '*Never added to public money. China: OpenAtom filed donation income; EU: European foundations\' corporate income (membership, donations, sponsorship). Donor nationality matters: see the records\' notes.*');
+  '*Never added to public money. China: OpenAtom filed donation income; EU: European foundations\' corporate income (membership, donations, sponsorship). Donor nationality matters: see the records\' notes.*', 'private');
+md += notes('review-notes-1a.md');
 
 // 1b. By instrument type: how money reaches beneficiaries (grants, adoption subsidies, tax credits…)
 const it = {};
@@ -78,6 +84,7 @@ for (const t of types) {
   md += `| ${t} | ${e.n} | ${fmt(e.eur)} | ${c.n} | ${fmt(c.eur)} |\n`;
 }
 md += `\nGrants (*fondo perduto*), adoption subsidies and tax credits for firms adopting strategic national open-source technologies are in scope; when only a rate or a cap is published they are listed but not summed.\n\n`;
+md += notes('review-notes-1b.md');
 
 // 1c. Per-project caps: China funds mostly through ceilings, so compare the ceilings themselves
 const caps = rows.filter((r) => r.amount_type === 'cap-per-project' && r.eur != null).sort((a, b) => b.eur - a.eur);
@@ -110,6 +117,8 @@ for (const r of rows.sort((a, b) => a.side.localeCompare(b.side) || order.indexO
   md += `| ${r.jurisdiction}${r.province ? ` (${r.province})` : ''} | ${r.funder} · ${r.instrument} | ${r.period || r.year} | ${fmtOrig(r)} | ${fmt(r.eur)}${r.approxRate ? '*' : ''} | ${r.amount_type}${r.summable ? ' ✓' : ''} | ${r.oss_share} | ${r.evidence} | ${src ? `[link](${src})` : '–'} |\n`;
 }
 md += `\n✓ = counted in totals. * = latest available ECB rate used.\n`;
+const rn = notes('review-notes.md');
+if (rn) md += `\n${rn.trimEnd()}\n`;
 
 // 4. Coverage
 if (coverage.length) {
@@ -120,7 +129,12 @@ if (coverage.length) {
 }
 md += `\n---\n${NOTICE}\n`;
 
-fs.writeFileSync(path.join(root, 'docs/FUNDING-COMPARISON.md'), md);
+// Keep the section appended by tools/research_loop/apply_updates.py (it lives only in the chapter).
+const docPath = path.join(root, 'docs/FUNDING-COMPARISON.md');
+const prev = fs.existsSync(docPath) ? fs.readFileSync(docPath, 'utf8') : '';
+const upd = prev.indexOf('\n## Updates (continuous research)');
+if (upd >= 0) md += prev.slice(upd);
+fs.writeFileSync(docPath, md);
 fs.mkdirSync(path.join(root, 'site/data'), { recursive: true });
 fs.writeFileSync(path.join(root, 'site/data/funding.json'), JSON.stringify({
   generated: new Date().toISOString(),
