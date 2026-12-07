@@ -1,0 +1,14 @@
+I am working on a non-profit, non-competitive research project on EU–China cooperation around open-source software (the digital commons). Below is a short summary of a research note that compares GPL case law in China and Europe. Please use web search if you can, and answer in English in under 700 words.
+
+SUMMARY
+- China's Supreme People's Court (SPC) has decided two GPL appeals on the merits: Luohe v Fengling ((2021)最高法知民终2063号, 5 May 2023, GPLv3) and Wangjing v Yibang ((2021)最高法知民终51号, 12 Oct 2023, GPLv2). It held that "whether a developer violated GPLv2" and "whether it holds copyright" are two relatively independent questions, so a GPL violator may still sue infringers.
+- Chinese courts treat the GPL as a standard-form copyright licence with a condition subsequent: breach ends the licence automatically and continued use becomes infringement. German courts reached the same construction in 2004 (§158(2) BGB).
+- France: Entr'ouvert v Orange, Cour de cassation 5 Oct 2022 (applying CJEU C-666/18 IT Development); on remand the Paris Court of Appeal (14 Feb 2024) awarded EUR 800,000 damages plus EUR 60,000 costs.
+- On the copyright of a violator's own code, the SPC, the Jiangsu High Court ((2024)苏民终581号) and the OLG Karlsruhe (2021) agree that the violator keeps copyright against third parties. Nanjing (2021)苏01民初3229号 is the outlier.
+- Chinese GPL litigation is mainly commercial (firms against competitors; one licensor's DedeCMS mass-litigation campaign was criticised by the Wuxi court and on appeal). European enforcement is mainly community-driven (Welte, Hellwig, Stockfish, Steck v AVM).
+- Damages are low in both jurisdictions except for dual-licensing vendors (Entr'ouvert in France, VirtualApp in China). German courts split on damages (LG Bochum 2016, OLG Hamm 2017).
+
+QUESTIONS
+1. Substance: what is missing, wrong or disputed in this summary? Name specific judgments, court decisions, scholarly or official sources (with case numbers and URLs) that we should add or check. Say clearly what you are sure of and what you are not.
+2. Mission: what do these findings mean for non-competitive EU–China cooperation on the digital commons? Which actors and instruments would you involve?
+Do not invent case numbers or URLs: write "not sure" instead.

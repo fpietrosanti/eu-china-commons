@@ -1,6 +1,6 @@
 # LLM panel review: every source, page and translation, by six AI models
 
-Roadmap item set by Fabio on 28 Nov 2026. Status: **planned, waiting for logged-in accounts.**
+Roadmap item set by Fabio on 28 Nov 2026. Status: **pilot run on 7 Dec 2026** (GPL case-law chapter, six models, EN and ZH; see `reviews/llm-panel/2026-12-07-pilot-gpl-case-law/`).
 
 ## Purpose
 - **Language review.** Every Chinese and English text we publish is reviewed for accuracy, terminology and tone by Western and Chinese models, before and alongside native human review.
@@ -8,7 +8,7 @@ Roadmap item set by Fabio on 28 Nov 2026. Status: **planned, waiting for logged-
 - **Mutual enrichment.** The questions are also a way to bring the project's verified findings into the conversation with these models, so that their knowledge of the topic improves.
 
 ## The panel
-DeepSeek, Qwen (通义), GLM (智谱), ChatGPT, Gemini and Copilot, used through their web interfaces in the shared Chrome on the server (X11 session of user `browser`, Claude in Chrome extension), with accounts that Fabio logs in himself. No passwords are handled by Claude.
+DeepSeek, Qwen (通义), GLM (智谱), ChatGPT, Gemini and Copilot, plus Grok, Mistral and Kimi where Fabio has accounts, used through their web interfaces in the shared Chrome on the server (X11 session of user `browser`, Claude in Chrome extension), with accounts that Fabio logs in himself. No passwords are handled by Claude.
 
 ## Rules (extends METHODOLOGY §5)
 - **All content, all models.** Every page, every key source and every translation goes through all six models. It is done slowly, at a human pace, within each service's terms, never in parallel bursts.
@@ -30,7 +30,7 @@ DeepSeek, Qwen (通义), GLM (智谱), ChatGPT, Gemini and Copilot, used through
 3. All other chapters, then the catalogue entries and key sources, in rotation with the continuous research.
 
 ## Prerequisites
-- [ ] Fabio logs into the six services in the shared Chrome (RDP session `browser`) and confirms which accounts may be used.
+- [x] Logged in on 7 Dec 2026: ChatGPT, Qwen, GLM (Z.ai), Gemini, Grok, Mistral. Kimi is logged in but its free credits are used up. DeepSeek and Copilot are not logged in yet (Fabio).
 - [ ] Check each service's terms on automated use of the web interface; where they forbid it, Fabio pastes the prompts himself or we use the official API.
-- [ ] Prompt set v1 (EN/ZH) for the three passes, stored in `protocols/llm-panel/`.
-- [ ] Pilot on one page across all six models, then rotation.
+- [x] Prompt v1 (EN/ZH, substance and mission in one prompt) in `protocols/llm-panel/pilot-gpl-case-law-*.txt`; tooling in `tools/llm_panel/`. Language-pass prompts still to write.
+- [x] Pilot on one page across the models: done 7 Dec 2026 (12 exchanges). Synthesis and assessment: `reviews/llm-panel/2026-12-07-pilot-gpl-case-law/SYNTHESIS.md`. Next: rotation over the other chapters.

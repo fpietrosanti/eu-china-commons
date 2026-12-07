@@ -2,3 +2,5 @@ sources/*
 !sources/archive/
 tools/registry/.cache/
 data/cn_worker/
+tools/llm_panel/node_modules
+tools/llm_panel/__pycache__
