@@ -39,6 +39,8 @@ cd "$RUN" && timeout 2h claude -p "$PROMPT" --add-dir "$REPO" \
   > "$RUN/agent.out" 2> "$RUN/agent.err"
 RC=$?
 echo "$(date -u +%FT%TZ) agent exit $RC" >> "$LOG"
+# a failed agent (login, billing, timeout) must not count as a run: the topic stays first in line
+if [ $RC -ne 0 ]; then echo "$(date -u +%FT%TZ) $T: agent failed ($(head -c 200 "$RUN/agent.err" | tr '\n' ' ')), not recorded" >> "$LOG"; exit 1; fi
 
 V=$(python3 "$REPO/tools/research_loop/verify_archive.py" "$RUN" 2>&1)
 A=$(python3 "$REPO/tools/research_loop/apply_updates.py" "$RUN" "$DOC" "$T" 2>&1)
