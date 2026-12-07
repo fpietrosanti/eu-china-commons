@@ -20,31 +20,31 @@
 | PaddlePaddle | CN | Baidu (company project) | corporate (Baidu) | Baidu | CN | yes | B |
 | MindSpore | CN | Huawei (company project) | corporate (Huawei), hardware-driven | Huawei | CN | yes | B |
 | Qwen (open-weight LLMs) | CN | Alibaba Cloud (Tongyi Lab) | corporate (Alibaba) | Alibaba | CN | no | B |
-| DeepSeek (open-weight LLMs) | CN | DeepSeek (Hangzhou), owned by High-Flyer quant fund | corporate (High-Flyer) | High-Flyer | CN | no | B |
+| DeepSeek (open-weight LLMs) | CN | DeepSeek (Hangzhou), founded by Liang Wenfeng / High-Flyer quant fund | founder/High-Flyer + strategic domestic investors incl. SOEs (external rounds from 2026) | Liang Wenfeng / High-Flyer | CN | yes, as state-owned equity (China Mobile, China Telecom in the Nov 2026 round, B); Big Fund stake reported only (C) | B/C |
 | Apache Doris | CN-origin | Apache Software Foundation (donated by Baidu) | employer-developers (VeloDB) | VeloDB/SelectDB | CN | no | B |
 | Apache ECharts | CN-origin | ASF (donated by Baidu) | employer-developers (Baidu, declining) | Baidu | CN | no | C |
 | Apache Dubbo | CN-origin | ASF (donated by Alibaba) | corporate (Alibaba) | Alibaba | CN | no | B |
 | Apache RocketMQ | CN-origin | ASF (donated by Alibaba) | corporate (Alibaba) | Alibaba | CN | no | B |
 | Apache APISIX | CN-origin | ASF (donated by API7.ai, Shenzhen) | employer-developers (API7.ai) | API7.ai | CN | no | B |
 | TiDB | CN | PingCAP (company); TiKV donated to CNCF | corporate (PingCAP, VC) | PingCAP | CN (+ foreign investors) | no | B |
-| Dify | CN-origin | LangGenius Inc. (company) | corporate (LangGenius, VC) | LangGenius | CN | no | B |
+| Dify | CN-origin | LangGenius Inc. (company) | corporate (LangGenius, VC; US$30M Series Pre-A, Mar 2026, led by HSG) | LangGenius | CN (incorporation to verify) | no | A (round) / B |
 | XiangShan (RISC-V CPU) | CN | Institute of Computing Technology, CAS + Beijing Institute of Open Source Chip (BOSC) | public (CAS + Beijing) with corporate members | CAS / Beijing municipality | CN | yes | B |
 | Ant Design | CN | Ant Group (company) | corporate (Ant Group) | Ant Group | CN | no | A |
 | KubeSphere | CN | QingCloud (company) | corporate (QingCloud) | QingCloud | CN | no | B |
 | Eclipse SDV / Tractus-X (Catena-X) | EU | Eclipse Foundation AISBL (Brussels) | employer-developers across automakers + working-group fees | Bosch / SAP / BMW (multi) | DE | yes | B |
-| Sovereign Cloud Stack | EU | OSBA (Open Source Business Alliance, DE); now Forum SCS | public grant (German BMWK) | German federal government | DE | yes | B |
+| Sovereign Cloud Stack | EU | OSBA (Open Source Business Alliance, DE); now Forum SCS | member-funded standards forum (OSBA Forum SCS-Standards, 17 firms) + providers' commercial services; formerly BMWK grant (Mar 2021–Dec 2024) | Forum SCS-Standards members (formerly German federal government) | DE | yes (until 2024; amount to verify, C) | A (timeline) |
 | Nextcloud | EU | Nextcloud GmbH (Stuttgart) | commercial subscriptions (Nextcloud GmbH) | Nextcloud GmbH | DE | yes | B |
 | LibreOffice / The Document Foundation (+ Collabora Online) | EU | The Document Foundation (Stiftung, Berlin); Collabora Productivity (UK) | individual donations (TDF) + employer-developers (Collabora) | individual donors / Collabora | DE / UK | yes | B |
 | Open-Xchange (OX App Suite, Dovecot, PowerDNS) | EU | Open-Xchange AG (DE), private-equity owned | commercial (ISP licences) | Open-Xchange AG | DE (PE owners) | yes | C |
 | OpenEuroLLM / EuroLLM | EU | Consortium of 20+ EU organisations; EuroLLM: Unbabel, IST Lisbon, Edinburgh and others | public grant (EU) | European Commission | EU | yes | A |
 | Mistral open-weight models | EU | Mistral AI SAS (Paris) | commercial + VC | Mistral AI (investors incl. ASML) | FR (investors NL/US) | no | B |
 | VLC / VideoLAN | EU | VideoLAN (French non-profit association); VideoLabs SAS | employer-developers (VideoLabs consulting) + volunteers | VideoLabs | FR | yes | C |
-| Matrix / Element | EU | Matrix.org Foundation (UK CIC) + Element (New Vector Ltd, UK) | commercial (Element government contracts) | Element | UK | yes | B |
+| Matrix / Element | EU | Matrix.org Foundation (UK CIC) + Element (New Vector Ltd, UK) | commercial (Element government contracts) | Element (ecosystem); Foundation: Automattic (US, 50% of revenue) / Element in kind (UK) | UK / US | yes | B (A for Foundation) |
 | KDE | EU | KDE e.V. (Berlin) | individual donations + STF grant + dispersed employers | Sovereign Tech Fund (single largest identified) | DE / global | yes | A |
 | Qt | EU | The Qt Company (Helsinki, listed) | commercial dual licensing | The Qt Company | FI | no | A |
 | SUSE / openSUSE | EU | SUSE S.A. (Luxembourg; EQT-owned); openSUSE Project | commercial subscriptions (SUSE) | SUSE (owner EQT, Sweden) | LU / DE (owner SE) | no | B |
 | curl | EU | Daniel Stenberg (SE), employed by wolfSSL | employer (wolfSSL support) + donations + STF | wolfSSL / Open Collective donors | SE / US | yes | A |
-| GnuPG | EU | g10 Code GmbH (Düsseldorf) | German public-sector licences (VS-Desktop) | German administration | DE | yes | B |
+| GnuPG | EU | g10 Code GmbH (Düsseldorf) | German public-sector licences (VS-Desktop); no Sovereign Tech Fund investment found | German administration | DE | yes | B |
 | OpenSSL | EU | OpenSSL Foundation (US) + OpenSSL Corporation (CH) | support contracts + sponsors (mixed) | OpenSSL Corporation customers | CH / US / DE | yes | A |
 | RISC-V: DARE / OpenHW (CORE-V) | EU | DARE: EuroHPC JU consortium (coord. BSC); OpenHW Foundation under Eclipse Foundation | public grant (EuroHPC) + member employer-developers | EuroHPC JU / EU | EU | yes | A |
 
@@ -53,29 +53,34 @@
 |---|---|---|
 | OpenHarmony | OpenAtom spending 2023 ¥25.83M, of which ¥6.49M to Huawei Cloud; Huawei = 37% of OpenAtom donations | OpenAtom 2023 report (CN-FOUNDATIONS.md) |
 | openEuler | OpenAtom spending 2023 ¥8.65M | idem |
-| curl | Open Collective US$498,859 all-time (yearly ~US$91k); STF €195,000 | opencollective.com/curl; sovereign.tech |
+| curl | Open Collective US$505,058 all-time (yearly budget ~US$94k), 3 Dec 2026 (platform self-reported, C); STF €195,000 | api.opencollective.com (GraphQL, account curl); sovereign.tech |
 | OpenSSL | STF €405,888 | sovereign.tech |
-| KDE | STF €1,285,200; patrons €67,378 (2024) | sovereign.tech; ev.kde.org |
+| KDE | STF €1,285,200, a current investment for 2026–27, i.e. a commitment being disbursed, not a past payment; patrons €67,378 (2024) | https://www.sovereign.tech/tech/kde (A); ev.kde.org |
+| Sequoia PGP (OpenPGP, context for GnuPG) | STF €200,000 (2022–23) + €900,000 (2023–24) + €225,000 (2026) = €1.325M | https://www.sovereign.tech/tech/sequoia-pgp-2023 (A) and the 2022/2026 entries |
 | LibreOffice/TDF | TDF income €2.18M (2025) | TDF annual report |
 | OpenEuroLLM | €20.6M EU envelope | digital-strategy.ec.europa.eu |
 | DARE (RISC-V) | €120M EuroHPC envelope | eurohpc-ju.europa.eu |
-| Ant Design | Open Collective US$18,412 all-time | opencollective.com |
-| KubeSphere | Open Collective US$0 | opencollective.com |
+| Ant Design | Open Collective US$18,520 all-time, 3 Dec 2026 (C) | api.opencollective.com (GraphQL) |
+| KubeSphere | Open Collective US$0, 3 Dec 2026 (C) | api.opencollective.com (GraphQL) |
+| Matrix.org Foundation | FY2025 (Nov 2024–Oct 2025): Automattic = 50% of revenue; no grants; Element's Platinum membership supported in kind, not booked as revenue | https://matrix.org/foundation/reports/2025%20Public%20Annual%20Report.pdf (A) |
+| Dify | US$30M Series Pre-A (10 Mar 2026), led by HSG with GL Ventures, Alt-Alpha Capital, 5Y Capital (returning), Mizuho Leaguer Investment, NYX Ventures | https://dify.ai/blog/dify-raises-30m-tomorrow-s-organizations-will-be-built-by-people-and-agents (A, company announcement) |
 
 ## EU vs CN patterns — findings
 1. **FACT (A).** The two Chinese state-flagship projects (OpenHarmony, openEuler) are financed through one channel stack: an anchor company (Huawei) that writes the code, OpenAtom as foundation budget (itself 37% Huawei-funded in 2023), and local adoption subsidies that pay *users* to deploy them. Part of the foundation money returns to the donor (¥6.49M to Huawei Cloud).
-2. **INFERENCE (B).** Every other Chinese project in the sample is single-company: Alibaba (Qwen, Dubbo, RocketMQ, Anolis), Baidu (Paddle, ECharts), Tencent (OpenCloudOS), Ant (Ant Design), PingCAP, API7, LangGenius, QingCloud, High-Flyer (DeepSeek). Concentration on the top funder is near-total.
-3. **FACT (A/B).** Chinese projects show almost no individual-donation channel: Ant Design ~US$18k all-time, KubeSphere US$0, none for the others found. curl alone collected US$499k on Open Collective.
+2. **INFERENCE (B).** Every other Chinese project in the sample is single-company: Alibaba (Qwen, Dubbo, RocketMQ, Anolis), Baidu (Paddle, ECharts), Tencent (OpenCloudOS), Ant (Ant Design), PingCAP, API7, LangGenius, QingCloud, High-Flyer (DeepSeek). Concentration on the top funder is near-total. *Update 7 Dec 2026:* DeepSeek took external capital for the first time in 2026: a first round of over RMB 50bn (36Kr, Jun 2026, C) and a second round registered on 17 Nov 2026 with 31 new partners, incl. Tencent- and CATL-linked funds, China Mobile and China Telecom; investors reported it at over RMB 105bn (NBD via https://finance.eastmoney.com/a/202611223936964321.html, B). Investors enter via a Liang-managed partnership without voting rights (36Kr, C). **INFERENCE:** for DeepSeek the pattern still holds for control but no longer for money. A direct Big Fund stake is reported only via 36Kr citing Reuters (C) and is not recorded as fact.
+3. **FACT (A/B).** Chinese projects show almost no individual-donation channel: Ant Design ~US$18k all-time, KubeSphere US$0, none for the others found. curl alone collected US$505k on Open Collective (all-time, 3 Dec 2026, C).
 4. **INFERENCE (B).** Chinese-origin Apache projects (Doris, ECharts, Dubbo, RocketMQ, APISIX) use the ASF for neutral governance and global reach, but the money is still the founding Chinese company or its VC-funded spin-off; the ASF pays no developers.
-5. **FACT/INFERENCE (B).** European projects are more mixed: commercial subscriptions or dual licensing (Nextcloud, Qt, SUSE, Open-Xchange, Element) carry most of the engineering, with small public grants (STF, NGI) and donations covering maintenance gaps (curl, KDE, OpenSSL, GnuPG).
+5. **FACT/INFERENCE (B).** European projects are more mixed: commercial subscriptions or dual licensing (Nextcloud, Qt, SUSE, Open-Xchange, Element) carry most of the engineering, with small public grants (STF, NGI) and donations covering maintenance gaps (curl, KDE, OpenSSL, GnuPG). *Update 7 Dec 2026:* Sovereign Cloud Stack shows a transition from grant to industry consortium: the BMWK grant ran Mar 2021–Dec 2024; standardisation is now financed by the OSBA Forum SCS-Standards (founded by 14 firms, 17 by Apr 2025) and software work by providers' commercial services (https://alt.scs.community/release/2025/04/11/final-report/, A). **INFERENCE:** this resembles Chinese company-led communities (OpenCloudOS, Anolis), but multi-vendor. For GnuPG, no Sovereign Tech Fund investment exists (see Gaps); German OpenPGP maintenance money went to Sequoia PGP instead, so government-as-customer (VS-Desktop) is GnuPG's only documented public money.
 6. **FACT (A).** European public money for named projects is mostly *creation* via large envelopes (OpenEuroLLM €20.6M, DARE €120M) or *maintenance* via STF (€0.2–1.3M per project). Chinese public money in the sample is mostly *adoption* (subsidies to deploy OpenHarmony/openEuler) and state labs (XiangShan/CAS, Peng Cheng/MindSpore).
 7. **INFERENCE (C).** The European government-as-customer model is a distinct funding channel: GnuPG (BSI VS-Desktop), Element (BwMessenger, Tchap), openDesk components (Nextcloud, Collabora, Open-Xchange). It has no clear Chinese counterpart in this sample except Xinchuang procurement of commercial openEuler distributions.
-8. **FACT (B).** Funder nationality is domestic on both sides for the flagships (OpenAtom donations 100% domestic 2022–23), but European projects draw on cross-border funders (US sponsors of curl/OpenSSL, Google/Valve for KDE, Sweden-owned SUSE, foreign VC in Mistral).
+8. **FACT (B).** Funder nationality is domestic on both sides for the flagships (OpenAtom donations 100% domestic 2022–23), but European projects draw on cross-border funders (US sponsors of curl/OpenSSL, Google/Valve for KDE, Sweden-owned SUSE, foreign VC in Mistral). *Update 7 Dec 2026:* the Matrix.org Foundation depends for 50% of its revenue on one US company (Automattic), received no grants in FY2025, and gets Element's support in kind, off its books (annual report, A). The report says that while "the wider world realises that Matrix is needed, it hasn't concretised into proper support to our work yet". **INFERENCE:** European public-sector adoption (BwMessenger, Tchap) has not yet turned into foundation funding. On the Chinese side, DeepSeek's 2026 rounds reinforce the domestic-funder pattern (Pattern 2).
 9. **FACT (B).** Licences diverge at the edges: MulanPSL-2.0 for openEuler/XiangShan; source-available drift at Dify and KubeSphere (CN), and at Mistral (some weights) and Qt (dual licence) in Europe.
 
 ## Gaps / next steps
 - Contributor affiliation from OpenDigger/Gitee for openEuler, OpenHarmony, MindSpore, Paddle (would turn inference C into B/A on employer shares).
-- Verify SCS BMWK grant amount and GnuPG STF amount; Matrix.org Foundation accounts (UK filings).
+- Verify SCS BMWK grant amount (the published final-report parts contain no euro figure; no primary source for ~€13–15M found; stays C); Matrix.org Foundation accounts (UK filings).
+- GnuPG STF: closed 7 Dec 2026. sovereign.tech/tech/gnupg returns 404 and the STA technology list has no GnuPG entry (https://www.sovereign.tech/tech/gnupg, archived 404 page, A); the STF claim is removed. The dead URL still has to be removed from data/project-funding.json.
+- Verify LangGenius (Dify) incorporation before changing the nationality cell.
 
 ## Updates (continuous research)
 

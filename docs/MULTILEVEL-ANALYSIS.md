@@ -7,7 +7,7 @@ Method: about 40 web calls. Chinese municipal texts for Beijing, Shanghai, Hangz
 
 | Level | Records | Primary | What it contains |
 |---|---|---|---|
-| EU | 12 | 4 | Open Source Strategy (3 Jun 2026), Maintenance Instrument, Open Internet Stack, Commission OSPO and network, DC-EDIC, EDCOM, EU-STF pilot, Interoperable Europe Act/OSOR, NGI, CRA Art. 24, Digital Europe (not researched), JRC (not researched) |
+| EU | 12 | 4 | Open Source Strategy (3 Jun 2026), Maintenance Instrument, Open Internet Stack, Commission OSPO and network, DC-EDIC (members FR, DE, NL, IT, LU; Poland full member from 1 Jan 2027; observers include Finland and Flanders from Mar 2026, Croatia and Norway from Oct 2026), EDCOM, EU-STF pilot, Interoperable Europe Act/OSOR, NGI, CRA Art. 24, Digital Europe (not researched), JRC (not researched) |
 | CN-central | 11 | 6 | MIIT AI+Software plan (11 Sep 2026), 14th and 15th FYP, OpenAtom, AtomGit, Gitee, Mulan, GB/T 44272-2024 (unverified), KAIYUANSHE, OpenHarmony, RISC-V guidance (unverified) |
 | EU-national | 15 | 3 | FR La Suite (+ unsourced Etalab stub), DE ZenDiS/openDesk, Sovereign Tech Agency, Deutschland-Stack, Schleswig-Holstein, IT CAD arts. 68-69 + Developers Italia, NL policy and code.overheid.nl, ES CTT, DK, EE X-Road, AT Bundesheer, BE, PL |
 | CN-provincial | 12 | 7 | Beijing, Shanghai, Zhejiang, Hangzhou, Jiangsu/Suzhou, Guangdong, Shenzhen (+Longgang), Chongqing (plan + foundation), Wuhan, Hunan |
@@ -16,6 +16,7 @@ Changes to the memo found while verifying:
 - MIIT says "5 or more" key projects by 2028, not "at least five". The text read does not mention SBOM, public-sector adoption or international cooperation.
 - Beijing's plan was issued **24 Dec 2025**. It contains no amounts, but it has a procurement-linked instrument ("open-source first solution", support as a share of actual procurement value) and SBOMs "in principle" for fiscally funded software. The memo underplayed this.
 - Shanghai: doc no. 沪府办〔2025〕33号, effective 15 Dec 2025 to 14 Dec 2028. No monetary amounts and no procurement or OSPO provisions.
+  - Caution: press reports (Economic Information Daily via eastmoney, 11 Nov 2026) attribute RMB 20m (tools) and RMB 5m (projects) caps to the plan. The plan text has none. The caps rest on an oral statement at the Dec 2025 press briefing (B for the caps; see RESEARCH-REGISTER R12). Source: [finance.eastmoney.com](https://finance.eastmoney.com/a/202611113928245554.html)
 - Hangzhou caps verified: RMB 1m / 500k, plus RMB 2m platform grants. Hangzhou 杭政办函〔2026〕9号, effective 27 May 2026 to 2028.
 - Shenzhen: 深府办规〔2026〕1号, 15% + 5%, RMB 10m cap confirmed.
 - Jiangsu: the RMB 1bn is "planned total scale"; paid-in status unstated. 16 first tenants.
@@ -23,7 +24,8 @@ Changes to the memo found while verifying:
 - Chongqing: milestones of 20,000 developers by 2027 (new); no amounts.
 - New: Wuhan (Jan 2026), explicitly encouraging fiscally funded public-body systems on OpenHarmony (secondary source); Hunan (13 Oct 2026).
 - Not found: Sichuan, Fujian, Shandong provincial open-source plans (one search; absence not proven).
-- The 15th FYP Outline (13 Mar 2026): no confirmation of an explicit open-source passage. Only the Government Work Report line "support building AI open-source communities" is reported, via secondary press.
+- DC-EDIC membership (A): Finland and Flanders joined as observers on 3 Mar 2026 ([minutes](https://digital-commons-edic.eu/documents/governance/assembly-minutes/dc-edic-assembly-minutes-2026-03-03-public-en.pdf)); on 16 Oct 2026 the Assembly approved Poland as a full member from 1 Jan 2027 and admitted Croatia and Norway as observers ([digital-commons-edic.eu](https://digital-commons-edic.eu/news/2026-10-27-assembly-decisions/)). The Digital Commons Policy Summit report (B) counts eight observer nations ([commons.ngi.eu](https://commons.ngi.eu/2026/11/18/digital-commons-policy-summit-2026-the-eu-now-has-everything-it-needs-to-make-open-source-the-main-show)).
+- The 15th FYP Outline (13 Mar 2026): the Outline commits in one sentence to build the open-source system and improve its operating mechanisms ("推进开源体系建设，完善开源运行机制", in the Digital China part). No target, budget or institution is named. Source: [news.cn](https://www.news.cn/politics/20260313/085af5de5a4b4268aa7d87d90817df2f/c.html)
 
 ## (b) Cross-level comparison
 
@@ -37,6 +39,8 @@ Changes to the memo found while verifying:
 | Creation vs maintenance | First explicit maintenance tools: Maintenance Instrument, EU-STF pilot, dependency mapping, CRA stewards | Creation and incubation dominate (key projects, incubation, projects count). Maintenance is not a named instrument in the texts read |
 | Governance | Multi-state consortium, subsidiarity, neutrality criteria | One national foundation (OpenAtom) acts as steward and platform owner; independence not assessed |
 | Public-sector demand | Procurement guidelines and open-source-first language (weak per CNLL) | Not addressed in the MIIT text read; left to provinces |
+| Place in the top plan | Open Source Strategy COM(2026) 503 | 15th FYP Outline has one line: "推进开源体系建设，完善开源运行机制". A principle only; the instruments are in MIIT plans |
+| Standards | Not compared in this registry | GB/T 44272-2024 (licence framework), GB/T 43848-2024 (open-source code security) and GB/T 48110-2026 (technical requirements for open-source AI model platforms; TC28/SC42; OpenAtom among the drafters; publication date not shown). Source: [std.samr.gov.cn](https://std.samr.gov.cn/gb/search/gbDetailed?id=2ACFE99EAA38FAE1E06397BE0A0AD0BA) |
 
 ### EU national vs China provincial
 
@@ -47,9 +51,9 @@ Changes to the memo found while verifying:
 | Reuse logic | Reuse **between administrations** (same code deployed in many bodies; Docs co-developed FR/DE) | Reuse mostly **between firms and communities** (national hosting required for Hangzhou award); public-sector reuse appears only in Beijing (SBOM, donation to platforms) and Wuhan/Longgang/Chongqing (OpenHarmony systems) |
 | Demand side | Sovereignty-driven migration (FR Visio 2027, SH LibreOffice, DK, AT) | Industrial upgrade subsidies (Shenzhen), public-body IoT systems (Wuhan, Chongqing) |
 | Maintenance | STA (DE) is the only mature example; most MS programmes build and migrate | Guangdong cost share is the closest analogue; no maintainer-level fund seen |
-| Transparency | Usage figures often press/vendor claims, critics exist (Cour des comptes) | Targets only; achieved results rarely reported |
+| Transparency | Usage figures often press/vendor claims, critics exist (Cour des comptes). DE: the federal answer of 5 Nov 2026 (Drs. 21/9020) gives EUR 3,676,484.75 for Deutschland-Stack work in 2025-26 but does not say how much of the Stack is open source ([dserver.bundestag.de](https://dserver.bundestag.de/btd/21/090/2109020.pdf)) | Targets only; achieved results rarely reported |
 
-A recurring pattern: Europe's strength is **administration-to-administration reuse and law**; China's is **fast, quantified, multi-instrument local programmes**. Neither side evidences independent outcome data.
+A recurring pattern: Europe's strength is **administration-to-administration reuse and law**; China's is **fast, quantified, multi-instrument local programmes**. Neither side evidences independent outcome data. INFERENCE: The German Bundestag answer is a written parallel to the Chinese "targets only" pattern: both sides state architecture goals without measuring the open-source share.
 
 ## (c) Pairings
 
@@ -57,7 +61,7 @@ A recurring pattern: Europe's strength is **administration-to-administration reu
 |---|---|---|---|
 | EU-01 Strategy | CNC-01 MIIT AI+Software | partial | Both make open source industrial/sovereignty infrastructure. EU stresses public administration and maintenance; MIIT stresses incubation and AI |
 | EU-05 DC-EDIC | CNC-04 OpenAtom | partial | Stewardship institutions; very different mandate (consortium of states vs. non-profit foundation) |
-| EU-12 EU-STF, EUN-DE-02 STA | CNP-HZ, CNP-GD, CNP-JS | weak | Money for open-source work. Hangzhou pays one-off incubation awards, Guangdong pays community operating costs, Jiangsu is venture finance. None funds maintainers of third-party dependencies |
+| EU-12 EU-STF, EUN-DE-02 STA | CNP-HZ, CNP-GD, CNP-JS | weak | Money for open-source work. Hangzhou pays one-off incubation awards, Guangdong pays community operating costs, Jiangsu is venture finance. None funds maintainers of third-party dependencies. The EU-STF pilot is so far 1.0-1.5 FTE of STA staff time inside EDCOM, not a fund (A, DC-EDIC minutes 3 Mar 2026) |
 | EUN-NL-01, EUN-IT-01 | CNP-BJ | partial | Only Beijing couples procurement and SBOM with open source in a public text |
 | EU-09 CRA / E6 dependency intelligence | CNP-BJ, CNP-SH (SBOM) | partial | Both lean on SBOMs; legal force differs (EU regulation vs municipal plan) |
 | EUN-FR-01, EUN-DE-01 workspace suites | CNP-SZ-LG, CNP-WH, CNP-CQ (OpenHarmony in government systems) | weak | Same goal (government systems on open base) but an OS/IoT base is not a document and messaging suite |
@@ -74,7 +78,7 @@ All are research or evidence exchanges. None implies funding or endorsement, and
 | 1 | Procurement and SBOM comparison note | EU-national / CN-provincial | Beijing EITB, NL BZK OSPO, Italy AgID | Beijing's text is public and quantifiable; NL and IT have written duties. A desk comparison needs no agreement |
 | 2 | Maintenance-funding design comparison | EU / CN-provincial | EU-STF pilot, Sovereign Tech Agency, Hangzhou, Guangdong, OpenAtom | Both sides publish caps/rates; compare grant, cost-share and venture designs and what each leaves unfunded |
 | 3 | Public-body OpenHarmony vs open-suite deployments: lessons on adoption barriers | EU-national / CN-provincial | DINUM, ZenDiS, Longgang, Wuhan | Shared problem (moving administrations off proprietary stacks); Cour des comptes critique and Longgang pilot give contrasting evidence. Not a technical exchange |
-| 4 | Shared vocabulary for "digital commons" and ownership/non-capture rules | EU / CN-provincial | DC-EDIC (E3), Shanghai Open Source Association, KAIYUANSHE | Shanghai's association already uses digital-commons language; start from the declaration text once obtained |
+| 4 | Shared vocabulary for "digital commons" and ownership/non-capture rules | EU / CN-provincial | DC-EDIC (E3), Shanghai Open Source Association, KAIYUANSHE | Shanghai's association already uses digital-commons language; start from the declaration text once obtained. INFERENCE: the widening DC-EDIC membership makes the EDIC, not the Commission, the EU-side counterparty for operational exchanges |
 | 5 | Common reading of state-of-open-source reports | EU / CN-central | E3 State of Digital Commons, KAIYUANSHE China Open Source Report, JRC, OSOR | Both publish; compare metrics and definitions to avoid reading Chinese figures as European-style indicators |
 | 6 | Licence and compliance mapping | EU / CN-central | Interoperable Europe/EUPL, OpenAtom, Mulan, GB/T 44272 | Mulan PSL v2 is OSI-approved; EUPL compatibility analysis is a bounded legal task. First verify GB/T 44272 |
 | 7 | Eclipse-OpenAtom channel as existing neutral venue | EU / CN-central | Eclipse Foundation, OpenAtom, Oniro | Agreements and sister-project mechanism already exist (S25-S28) |
@@ -88,8 +92,8 @@ Priority for next work: 1, 2, 4. They rely on published texts, need no data shar
 
 ## (e) Gaps and unknowns
 
-- **Not verified or not found:** 15th FYP Outline open-source text; GB/T 44272-2024 (title seen only in a listing); CAC and other ministries (nothing found); national RISC-V guidance; Sichuan, Fujian, Shandong; Jiangsu fund paid-in status; Shanghai declaration text; Etalab/French legal base; German OZG; Spain after 2025; Denmark 2026; Estonia, Poland, Belgium country reports (summary only); Digital Europe and JRC (not researched); art. 68 CAD text.
-- **EU budgets:** no amount for the Maintenance Instrument or Open Internet Stack; the EUR 2bn / seven years figure is secondary. EDCOM's size and funder are unknown. EU-STF start date conflicts (March vs June 2026).
+- **Not verified or not found:** GB/T 44272-2024 (title seen only in a listing); CAC and other ministries (nothing found); national RISC-V guidance; Sichuan, Fujian, Shandong; Jiangsu fund paid-in status; Shanghai declaration text; Etalab/French legal base; German OZG; Spain after 2025; Denmark 2026; Estonia, Poland, Belgium country reports (summary only); Digital Europe and JRC (not researched); art. 68 CAD text.
+- **EU budgets:** no amount for the Maintenance Instrument or Open Internet Stack; the EUR 2bn / seven years figure is secondary. EDCOM (ZenDiS, MinBZK, DINUM, STA under the DC-EDIC) has a maximum budget of EUR 5.37m of expenses, 50% covered by the Commission, over 24 months; the EU-STF pilot inside it has 1.0-1.5 FTE of STA staff and no separate fund (A). Source: [digital-commons-edic.eu](https://digital-commons-edic.eu/documents/governance/assembly-minutes/dc-edic-assembly-minutes-2026-03-03-public-en.pdf) EU-STF start date conflicts (March vs June 2026).
 - **Chinese texts read through secondary reports:** Zhejiang, Jiangsu, Guangdong, Wuhan, Hunan. Official texts would be needed for quotation.
 - **Outcome evidence:** neither side offers independent results. Chinese items are almost all targets; French and German adoption figures come from the operators.
 - **Structural:** Chinese public-administration reuse remains an open question; Wuhan, Longgang and Chongqing suggest OpenHarmony pilots rather than a reuse regime. Revisit the OFE finding that there is no formal policy.
@@ -100,7 +104,7 @@ Priority for next work: 1, 2, 4. They rely on published texts, need no data shar
 Light pass (about 15 searches/fetches). Catalogue now 56 records (added CNC-12..15, CNP-HB-WH, EU-13); notes appended to EU-01, EU-05, CNP-BJ/ZJ/HN.
 
 - **Shanghai September 2026 declaration (priority 1): not found.** Chinese and English searches return only the Dec 2025 Shanghai open-source plan and the 12 Sep 2026 Pudong Innovation Forum. Treat the declaration, including its title, as unconfirmed until a primary text appears. Listed in data/cn_vpn_needed.txt.
-- **15th FYP Outline:** Xinhua published the full text on 13 Mar 2026 (18 parts incl. Digital China); the fetched page held only the part list, so no 开源 passage could be confirmed or ruled out. Still open.
+- **15th FYP Outline:** Xinhua published the full text on 13 Mar 2026 (18 parts incl. Digital China); the fetched page held only the part list, so no 开源 passage could be confirmed or ruled out. *Resolved 2 Dec 2026 (review 7 Dec): the full text contains one open-source sentence; see Changes list.*
 - **MIIT:** 4 Sep 2026 AI SME start-up plan 2026-28 (AtomGit, funds for open-source projects); 13 Jan 2026 industrial-internet platform plan (open-source ecosystem goal); on 20 Jul 2026 MIIT said an "AI+software" action plan is coming and 50+ projects are incubating at the national foundation. No joint MIIT/NDRC open-source document found.
 - **GB/T 44272-2024: verified** on the SAMR openstd listing (current; published 2024-08-23; effective 2025-03-01). Full text not read.
 - **SASAC (new):** Huanxin AI open-source community v2.0, July 2026, China Mobile-led; Feb 2026 directive to central SOEs on open-source communities. Figures are press-only. CAC, MOST, MOE: nothing found.

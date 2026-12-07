@@ -137,11 +137,11 @@
    "operations"
   ],
   "priority": 1,
-  "official_website": "https://digital-strategy.ec.europa.eu/en/policies/edic",
-  "contact_channel": "https://digital-strategy.ec.europa.eu/en/contact",
-  "contact_type": "official institutional page (generic)",
+  "official_website": "https://digital-commons-edic.eu/",
+  "contact_channel": "https://digital-commons-edic.eu/contact/",
+  "contact_type": "official contact page",
   "language": "EN",
-  "source_url": "https://digital-strategy.ec.europa.eu/en/contact",
+  "source_url": "https://digital-commons-edic.eu/contact/",
   "verified": false,
   "web_http": 200
  },
@@ -1240,20 +1240,19 @@
   "level": "foundation",
   "country": "EU",
   "name_en": "APELL",
-  "name_original": "Association for Promotion of Open Source Entrepreneurship",
-  "role_relevance": "EU open-source companies association (name to confirm).",
+  "name_original": "APELL – The European Open Source Software Business Association",
+  "role_relevance": "European umbrella of national open-source business associations (founded 2020); active in EU policy (procurement, Cloud and AI Development Act).",
   "pillar": [
    "policy"
   ],
   "priority": 3,
-  "official_website": "https://apell.eu",
-  "contact_channel": "https://apell.eu/",
+  "official_website": "https://apell.info/",
+  "contact_channel": "https://apell.info/",
   "contact_type": "official institutional page (generic)",
   "language": "EN",
-  "source_url": "https://apell.eu/",
+  "source_url": "https://apell.info/",
   "verified": false,
-  "web_http": 0,
-  "link_note": "unreachable from the EU server on 2026-11-02 (timeout); re-check from a browser"
+  "web_http": 200
  },
  {
   "id": "fd-osba",
@@ -2286,7 +2285,7 @@
   "country": "BE",
   "name_en": "China Chamber of Commerce to the EU",
   "name_original": "中国驻欧盟商会",
-  "role_relevance": "Chinese business voice in Brussels (name to confirm).",
+  "role_relevance": "Chinese business voice in Brussels (CCCEU, Belgian company 0702.779.549, since 2018).",
   "pillar": [
    "policy"
   ],
@@ -2295,10 +2294,10 @@
   "contact_channel": "https://www.cccceu.eu/",
   "contact_type": "official institutional page (generic)",
   "language": "EN",
-  "source_url": "https://www.cccceu.eu/",
+  "source_url": "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?ondernemingsnummer=0702779549",
   "verified": false,
   "web_http": 0,
-  "link_note": "unreachable from the EU server on 2026-11-02 (timeout); re-check from a browser"
+  "link_note": "website (cccceu.eu / ccceu.eu) unreachable from the EU server on 2026-11-02 and 2026-12-03; to fetch via the China route"
  },
  {
   "id": "ms-bg-meu",
@@ -2544,14 +2543,14 @@
    "policy"
   ],
   "priority": 3,
-  "official_website": "https://www.gov.si/en/state-authorities/ministries/ministry-of-digital-transformation/",
-  "contact_channel": "https://www.gov.si/en/state-authorities/ministries/ministry-of-digital-transformation/about-the-ministry",
+  "official_website": "https://www.gov.si/en/state-administration/ministries/ministry-of-the-interior-and-public-administration/",
+  "contact_channel": "https://www.gov.si/en/state-administration/ministries/ministry-of-the-interior-and-public-administration/",
   "contact_type": "official institutional page (generic)",
   "language": "SL/EN",
-  "source_url": "https://www.gov.si/en/state-authorities/ministries/ministry-of-digital-transformation/about-the-ministry",
+  "source_url": "https://www.gov.si/en/state-administration/ministries/ministry-of-the-interior-and-public-administration/",
   "verified": true,
-  "verified_source": "https://www.gov.si/en/state-authorities/ministries/ministry-of-digital-transformation/",
-  "verified_date": "2026-11-02",
+  "verified_source": "https://www.gov.si/en/state-administration/ministries/ministry-of-the-interior-and-public-administration/",
+  "verified_date": "2026-12-07",
   "web_http": 200
  },
  {

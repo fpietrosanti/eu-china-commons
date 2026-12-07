@@ -5243,12 +5243,12 @@
     "url": "https://cdn.netzpolitik.org/wp-upload/2026/08/2026-07-31_BRH_Verwaltungsdigitalisierung.pdf",
     "url_http": "200",
     "accessed": "2026-11-08",
-    "summary": "Leaked audit report; finds federal digital ministry lacks information to steer the Deutschland-Stack.",
+    "summary": "Leaked audit report (31 Jul 2026); criticises the steering and standards of the Deutschland-Stack, not vendor dependence.",
     "key_findings": [
-      "fact: court demands BMDS address dependencies immediately",
-      "fact: related netzpolitik coverage reports recommendation of an open-source-first mindset"
+      "fact: the court asks BMDS to address dependencies between Deutschland-Stack projects; the report does not mention open source (read 7 Dec 2026)",
+      "fact: its sovereignty point concerns a non-European low-code platform; the 'open-source-first' recommendation reported by netzpolitik is not in this report (possibly MS-023, 2025)"
     ],
-    "evidence": "B"
+    "evidence": "A"
   },
   {
     "id": "MS-023",

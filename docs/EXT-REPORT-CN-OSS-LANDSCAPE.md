@@ -50,16 +50,16 @@
 - **State Council Document No. 18 (2000)** was the first joint support framework for software and integrated circuits: a VAT refund above an effective 3% rate, plus income-tax and import breaks for chips. Most industrial policy of the next 20 years followed this template. *New to the repo.*
 - **Hegaoji (核高基, 2006 plan, started 2008)** was national S&T major project no. 1, covering core electronic devices, high-end chips and basic software. It funded Loongson, Phytium, NeoKylin/Kylin, Dameng and Kingbase for a decade. The report's thesis: products funded this way gained large user bases only when external shocks created migration demand (Entity List 2019, CentOS end of life 2020). *We had 核高基 only in the registry; the narrative and the "funding without users" lesson are new.*
 - **Procurement milestones:**
-  - Windows 8 barred from central purchases (May 2014);
+  - Windows 8 barred from pre-installation on central-government PCs (Central Government Procurement Center notice, 16 May 2014; Windows 7 PCs and Microsoft server/office products stayed on the list) (B, [eol.cn](https://www.eol.cn/it_rz/hang_ye_zi_xun/201405/t20140521_1117077.shtml));
   - "secure and reliable" (安全可靠) pilots for Party and government bodies from 2016;
   - then Xinchuang (信创).
 - **State Council General Office Document No. 34 (2025)** set common rules for identifying *domestic products* and applying *price preferences* in government procurement. The Ministry of Finance (MoF) then published procurement standards by category, including operating systems. **Not yet in the repo, and important.** How "domestic product" is defined decides whether foundation-governed open source with foreign upstreams qualifies.
 - **Plans:**
   - the 14th Five-Year Plan (2021) first mentioned open source;
   - MIIT's 14th FYP for software made it a key task;
-  - "AI Plus" guidance (Aug 2025);
+  - "AI Plus" guidance (国发〔2025〕11号, 21 Aug 2025): section (十一) asks universities to count open-source contributions towards student credits and staff evaluation (A, [gov.cn](https://www.gov.cn/gongbao/2025/issue_12266/202509/content_7039598.html)). *This matches EU academic OSPO/CURIOSS work and is a possible joint topic [I].*
   - the **15th FYP outline (Mar 2026)** calls for a national integrated compute network and continues the open-source line.
-- **East Data, West Computing (东数西算, Feb 2022):** 8 hubs and 10 clusters, with a 2023 compute-network guidance (NDRC).
+- **East Data, West Computing (东数西算, Feb 2022):** 8 hubs and 10 clusters, with a 2023 compute-network guidance (发改数据〔2023〕1779号, 25 Dec 2023, NDRC with four other issuers; A, [gov.cn](https://www.gov.cn/zhengce/zhengceku/202401/content_6924596.htm)).
 
 ### R04 — Public-administration adoption [F, level C until verified]
 - **CNITSEC security and reliability evaluation (安全可靠测评).** The published lists of passing CPUs, OSs, databases and office suites, the latest being *Announcement No. 3 of 2026*, act as the **gate for procurement**: only listed products can bid in the related projects. *A structural fact missing from our PA analysis.*
@@ -93,26 +93,26 @@
   - AI → capex plus national compute planning.
 - **Amounts (chips, not open source):**
   - Big Fund phase 1: about RMB 138.7 bn (2014).
-  - Phase 2: about RMB 204.1 bn (2019).
-  - Phase 3: RMB 344 bn registered capital (May 2024), aimed at AI chips, HBM and advanced packaging.
+  - Phase 2: RMB 204.15 bn registered capital (committed, not disbursed), term Oct 2019 to Oct 2029, MoF 11.02% (A, [cninfo filing](https://static.cninfo.com.cn/finalpage/2026-01-28/1224953119.PDF)).
+  - Phase 3: RMB 344 bn registered (committed) capital (May 2024), 19 founders including MoF; CCB and ICBC subscribe RMB 21.5 bn (6.25%) each; paid in within 10 years; aimed at "the whole IC value chain" (A, [CCB](https://static.cninfo.com.cn/finalpage/2024-05-28/1220172369.PDF), [ICBC](https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0527/2024052700902_c.pdf)). The AI-chip/HBM/packaging focus is a media reading (C).
   - SMIC STAR IPO: about RMB 53.2 bn (2020).
   - Alibaba: at least RMB 380 bn over 3 years in cloud and AI (Feb 2025); capex of RMB 32.1, 86.0 and 126.1 bn in FY2024, FY2025 and FY2026 (20-F).
 - **Maintenance gap [I].** The report presents Germany's Sovereign Tech Fund as "a useful reference for Chinese foundations and governments" because it pays for maintaining shared components rather than building national substitutes. This supports our F2 "commons bridge fund" and a joint-maintenance proposal: shared upstreams that both sides depend on, such as OpenSSH, glibc, GCC/LLVM, Ceph and OpenSSL/Tongsuo.
 
 ### R11 / A3 — Foundations and hosting
-- **Foundation counts.** As of Nov 2026, the China-originated projects in the report include **27 Apache top-level projects, 8 podlings and 28 CNCF projects (6 graduated)**. The data layer alone has 23 Apache top-level projects. *A number to cross-check against our registry.*
+- **Foundation counts.** As of 22 Nov 2026 (the report's data date), the China-originated projects in the report include **27 Apache top-level projects, 8 podlings and 28 CNCF projects (6 graduated)**. The data layer alone has 23 Apache top-level projects. *A number to cross-check against our registry.* The count is moving: Apache Fesod became a TLP on 24 Nov 2026 (A, [ASF](https://news.apache.org/foundation/entry/the-apache-software-foundation-announces-new-top-level-project-6)) and Auron is another candidate; their Chinese lineage (EasyExcel/Alibaba, Blaze/Kuaishou) is not confirmed in primaries (C). Recount against the ASF committee list before reuse.
 - **Graduations and archivals:**
   - Karmada graduated from CNCF (Sep 2026), Dragonfly in 2025.
-  - HugeGraph became an Apache top-level project (Jan 2026).
-  - Curve (2024) and SuperEdge (2025) were **archived** by CNCF. Joining a foundation does not guarantee survival.
+  - HugeGraph became an Apache top-level project: incubator graduation 21 Jan 2026, ASF announcement 12 Feb 2026 (A, [incubator.apache.org](https://incubator.apache.org/projects/hugegraph.html), [ASF](https://news.apache.org/foundation/entry/the-apache-software-foundation-announces-new-top-level-project-3)).
+  - Curve (26 Oct 2024) and SuperEdge (25 Mar 2025) were **archived** by CNCF (A, [Curve](https://www.cncf.io/projects/curve/), [SuperEdge](https://www.cncf.io/projects/superedge/)). Joining a foundation does not guarantee survival.
 - **Donations to OpenAtom and CCF:**
   - Linyaps (如意玲珑) and Tongsuo (2022) went to OpenAtom.
   - TencentOS Tiny became TobudOS under OpenAtom.
-  - Nightingale went to the CCF Open Source Development Committee (2022). *That is a second Chinese host besides OpenAtom.*
+  - Nightingale went to the CCF Open Source Development Committee: DiDi donated it on 11 May 2022, the committee's first accepted project (A, project self-statement in the [README](https://github.com/ccfos/nightingale/blob/deb85b9c68b73edbfcb09625c4e7f84f00f361dc/README.md); a CCF-side announcement is still wanted). *That is a second Chinese host besides OpenAtom.*
 - **Dual-track hosting:**
   - openEuler moved Gitee → AtomGit (Dec 2025, Gitee copies archived), and OpenHarmony followed (Apr 2026).
   - Cangjie and CANN are hosted on CSDN's GitCode.
-  - The report links this partly to the Linux kernel's removal of maintainers tied to Russian companies (Oct 2024), which showed that sanctions reach community governance.
+  - The report links this partly to the Linux kernel's removal of maintainers in Oct 2024. The commit (6e90b675, 18 Oct 2024) gives only "various compliance requirements" (A, [commit](https://github.com/torvalds/linux/commit/6e90b675cf942e50c70e8394dfb5862975c3b3b2.patch)); the link to Russian companies comes from later explanations and press (C). Lesson: compliance requirements (sanctions) reached a community's maintainer list.
 
 ### R06 / A4 — Industrial stacks and standards
 - **"Bottlenecks move down the dependency chain".**
@@ -122,7 +122,7 @@
 - **Upstream-first strategy [F].**
   - Loongson upstreamed rather than forking.
   - Domestic accelerators join PyTorch, vLLM and Triton as **plug-ins and back-ends**: torch_npu, torch_musa, vLLM-Ascend, FlagGems and FlagTree.
-  - Alibaba merged its Blink fork back into Flink (1.9, 2019).
+  - Alibaba donated Blink to Flink (2019); Flink 1.9 shipped the Blink planner as a preview, not the default (A, [Flink](https://flink.apache.org/2019/08/22/apache-flink-1.9.0-release-announcement/)). The merge took several releases.
 
   *Reading [I]:* this is direct evidence for our thesis that the shared layer is cheaper to maintain together. Even the most "self-reliant" Chinese actors chose shared upstreams over parallel stacks.
 - **Standards as neutral ground:**
@@ -139,14 +139,14 @@
 
 ### R05 / D1 — Existing cross-participation (implicit collaboration) [F, level C]
 Each item below needs a primary check before it enters `data/cooperation/eu-cn.json`:
-- Inspur is a leading OpenBMC maintainer (meta-inspur) and a major OCP contributor.
+- Inspur maintained the OpenBMC meta-inspur layer until Jan 2024, when it was removed because Inspur was "no longer active" (A, [commit](https://github.com/openbmc/openbmc/commit/a01b4dd3935ae229262ce44b1dbb4212c58e07ca)); since Jul 2024 an IEIT Systems layer (meta-ieisystem) is active (A, [tree](https://github.com/openbmc/openbmc/tree/master/meta-ieisystem)). The Inspur–IEIT corporate link is not yet sourced; do not record this as current Inspur participation. OCP contribution not checked.
 - Alibaba and Tencent run SONiC at scale.
-- Ant Group and Alibaba are major contributors to Kata Containers.
-- Huawei and Alibaba are major contributors to Istio.
+- Kata Containers: Ant Group and ISCAS hold 2 of the 7 Architecture Committee seats, next to Microsoft, NVIDIA (2), IBM and Edgeless Systems; Alibaba holds none (A, [README](https://github.com/kata-containers/community/blob/main/README.md), 30 Nov 2026, raw copy in the research run).
+- Istio: Alibaba holds 1 of 13 Steering Committee seats (an elected community seat); Huawei none; no Chinese firm holds one of the nine contribution seats (Mar 2025–Feb 2026) (A, [steering README](https://github.com/istio/community/blob/master/steering/README.md), 30 Nov 2026). "Huawei and Alibaba major Istio contributors" is not supported at governance level.
 - Chinese developers are core maintainers of Gitea.
-- Intel's China team started WAMR.
-- VMware's China R&D centre started Harbor.
-- Xiaomi is a major contributor to Apache NuttX.
+- WAMR: partly supported. The first version (7 May 2019) was committed from an intel.com address with a UTC+8 timestamp (A, [repo](https://github.com/bytecodealliance/wasm-micro-runtime)); "Intel China" is an inference from the timezone and names. The 12-member TSC has four Intel members (incl. the chair), two Ant Group, one Xiaomi, two Siemens, and one each from Sony, Amazon and Midokura (A, [README](https://github.com/bytecodealliance/wasm-micro-runtime/blob/main/README.md), 30 Nov 2026).
+- Harbor: partly supported. CNCF calls it its "first project born in China" (A, [CNCF](https://www.cncf.io/announcements/2020/06/23/cloud-native-computing-foundation-announces-harbor-graduation/)), and the initial commits (Feb 2016) came from vmware.com addresses with UTC+8 timestamps (A, [repo](https://github.com/goharbor/harbor)). That it was VMware's China R&D centre is an inference.
+- Xiaomi is the largest contributor to Apache NuttX: 43% of non-merge commits (3,775 of 8,770) from xiaomi.com addresses, Dec 2025–Nov 2026, a lower bound; Espressif, Sony and TII also contribute (A, measured from [apache/nuttx](https://github.com/apache/nuttx), 5 Dec 2026). A clear case of a Chinese company carrying an ASF project with global users.
 - SAIC is in AGL.
 - Eclipse Oniro is built on OpenHarmony.
 
@@ -177,7 +177,7 @@ Each item below needs a primary check before it enters `data/cooperation/eu-cn.j
 - `docs/MULTILEVEL-ANALYSIS.md` and `data/initiatives.json`: add Doc. 18 (2000), Hegaoji, Doc. 34 (2025), the MoF OS procurement standard, the CNITSEC lists, AI Plus (2025) and the 15th FYP outline, once each has been read on its archived primary source.
 - `docs/CN-OSS-LANDSCAPE.md`: add the 157 new projects with governance stage, and add the vitality index as a second metric beside OpenRank. The two metrics share the same blind spot (AtomGit).
 - `docs/CN-FOUNDATIONS.md`: add the CCF ODC as a host, the archived CNCF projects and the AtomGit migration dates.
-- `data/cooperation/eu-cn.json`: add the §2 R05 items after verification.
+- `data/cooperation/eu-cn.json`: add the §2 R05 items after verification. Candidates as "shared upstreams" (§5 17.5): WAMR's TSC, where Siemens (EU) sits with Ant Group and Xiaomi (CN), and Kata's Architecture Committee, which seats ISCAS and Ant Group with Edgeless Systems (EU origin not yet verified). These are existing neutral-foundation venues, an alternative to new bilateral bodies [I]. Apache NuttX (Xiaomi) is a further case.
 - Literature (R02): add the report as grey literature once its authorship is known.
 
 ## 5. Further research roadmap (branch R17 and spin-offs)
@@ -186,7 +186,7 @@ Each item below needs a primary check before it enters `data/cooperation/eu-cn.j
 |---|---|---|---|---|---|
 | 17.1 | **Verify the 40 key claims** of §2 against the 55 archived primaries; upgrade C → A/B | Use the facts publicly | Read archives (pdftotext/OCR); VPN queue for failures | all | High |
 | 17.2 | **Doc. 34 (2025) and the MoF procurement standards** | Find out whether foundation-governed open source and foreign upstreams count as "domestic", and what this means for EU vendors and for joint projects | Read Doc. 34 and the MoF OS/DB standards; compare with EU procurement rules and the Interoperable Europe Act | A1, B4 | High |
-| 17.3 | **CNITSEC list time series 2019–2026** | Measure how far openEuler- and OpenHarmony-based products feed procurement, which is the real channel from upstream to PA | Scrape itsec.gov.cn announcements; classify products by upstream | A1, A5 | High |
+| 17.3 | **CNITSEC list time series 2019–2026** | Measure how far openEuler- and OpenHarmony-based products feed procurement, which is the real channel from upstream to PA | Scrape itsec.gov.cn announcements; classify products by upstream. Baseline: nine announcements, Dec 2023–Sep 2026 (A, [itsec.gov.cn](https://www.itsec.gov.cn/aqkkcp/cpgg/)). The 2023 No. 1 listings expire on 26 Dec 2026 under the three-year validity clause (A, [announcement](https://www.itsec.gov.cn/aqkkcp/cpgg/202312/t20231226_162074.html)): watch for a renewal or re-evaluation announcement around then | A1, A5 | High |
 | 17.4 | **Two-way dependency table** | Evidence for mutual interdependence: Chinese projects depend on 112 international upstreams, and Europe depends on Chinese projects such as Vue/Vite, ECharts, Ant Design, TiKV, Dragonfly, Milvus, Dify and Qwen | The report's upstream list, deps.dev and SBOMs of EU public-sector software (OSOR, code.gouv.fr, opencode.de) | B1, A5 | High |
 | 17.5 | **Joint-maintenance candidates** | Basis for the bridge-fund and joint-maintenance proposal | Intersect STF-funded components with upstreams Chinese distributions patch (openEuler/Anolis) | F2, D2 | Medium |
 | 17.6 | **Disclosure regimes** | The Log4Shell/MIIT case set against CRA vulnerability reporting and China's 2021 vulnerability rules: what a joint maintainer may do | Legal texts plus the case | B3, B4 | Medium |
@@ -211,7 +211,7 @@ Checked against `sources/archive/`, including the 24 Nov residential fetches. Ev
 |---|---|---|
 | Confirmed | 18 | 17 A, 1 A-v |
 | Partly | 28 | 25 A, 2 B, 1 C |
-| Not supported | 1 | – (Harbor/VMware China: the source does not say it) |
+| Not supported | 1 | – (Harbor/VMware China: the source does not say it). Revised 5 Dec 2026 to **Partly (A)**: CNCF calls Harbor its first project born in China, and the first commits are from vmware.com addresses in UTC+8; the China R&D centre is inferred, not stated |
 | Primary not archived | 23 | C |
 
 Round 2 (same day) added 14 non-Chinese primaries. Newly confirmed:
@@ -234,7 +234,7 @@ The Schleswig-Holstein release is still open.
 **Corrections. These replace the wording in §2:**
 1. **Doc. No. 34/2025.** "Domestic product" means place of production plus component-cost share, for goods, with a 20% price deduction. Intangible assets are excluded, and the text explicitly forbids discrimination by investor nationality, so **code origin plays no role**. This matters for the EU: the rule is about manufacturing location, not about open-source provenance.
 2. The **MoF operating-system procurement standard** (财库〔2023〕34号, Dec 2023) came *before* Doc. 34/2025, not after it.
-3. **The CNITSEC evaluation is voluntary** ("由企业和用户自主选择使用"). It becomes binding only through category standards, for example operating systems bought by Party and government bodies at township level and above. Announcement 3/2026 lists CPUs, AI chips, printer chips, operating systems and databases, and **no office suites**.
+3. **The CNITSEC evaluation is voluntary** ("由企业和用户自主选择使用"). It becomes binding only through category standards, for example operating systems bought by Party and government bodies at township level and above. Announcement 3/2026 lists CPUs, AI chips, printer chips, operating systems and databases, and **no office suites**. The evaluation results are co-issued with the 国家保密科技测评中心 (secrecy-technology evaluation centre) (A, 2023 No. 1).
 4. **The 14th Five-Year Plan was not the first national mention of open source.** 国发〔2015〕40号 (Internet Plus, 2015) already calls for open-source communities and foundations. Use: "first five-year plan outline to name open source".
 5. **Shunyi tender.** This is a WPS office-suite licence renewal for Windows and Linux desktop environments (2,500 Linux-environment clients). It is not an operating-system migration.
 6. **Beijing Tongren Hospital.** The database and storage migration is confirmed (Oct 2023), but the source does not say "domestic hardware".
@@ -251,7 +251,7 @@ The Schleswig-Holstein release is still open.
     - Hegaoji rests on a secondary source (B).
 
 **Still to fetch.** The list is in the notes kept with the table.
-- *Chinese sites:* MOST 2006 Hegaoji list, the 2014 Windows 8 notice, the MIIT 14th FYP software plan, "AI+" opinions, Big Fund 2–3 registrations, Fujian tender file, Shenzhen Metro.
+- *Chinese sites:* MOST 2006 Hegaoji list, the 2014 Windows 8 notice (B secondary found), Fujian tender file, Shenzhen Metro. (MIIT 14th FYP software plan, "AI+" opinions, Big Fund 2–3 and the 2023 compute-network guidance read 30 Nov–5 Dec 2026, A.)
 - *Fetchable directly:* Schleswig-Holstein, Federal Register 2019-10616, CentOS blog, GCC/Linux/LLVM release notes, CNCF Dragonfly, ASF HugeGraph, SMIC filing, Alibaba 20-F, ISO entries.
 - *R05 cross-participation* (8 projects) can partly be answered from the R18 OpenDigger dump.
 
@@ -301,6 +301,7 @@ The Schleswig-Holstein release is still open.
 - **Not found.** Not attempted this run: Fujian tender file (seat count), Shenzhen Metro ticketing desktops, Big Fund phase II registration, 2016 安全可靠 pilots, T/CESA 1248-2023, OpenChain ISO/IEC 5230 adoption, Inspur/OpenBMC (OpenBMC MAINTAINERS path returned 404), Gitea, NuttX/Xiaomi.
 
 ## Changelog
+- 2026-12-07: review queue: R05 cross-participation rewritten on governance and commit evidence (OpenBMC/Inspur, Kata, Istio, WAMR, Harbor, NuttX); Big Fund II/III as committed capital (A); kernel 2024 maintainer removal, Flink/Blink, Windows 8 wording corrected; HugeGraph/Curve/SuperEdge dates and Nightingale (A); Apache TLP count dated; CNITSEC baseline and expiry in 17.3; NDRC 1779号 and AI+ clause added; Harbor verdict in §7 revised to Partly (A).
 - 26 Nov 2026: 17.1 verification (§7), two rounds: 18 confirmed, 28 partly, 1 not supported, 23 not archived; 13 corrections.
 - 2026-11-24: first analysis. 55 primary sources archived: 53 by direct fetch, OceanBase/Alipay through the relay. The NDRC 2023 compute-network guidance link cited by the report (`ndrc.gov.cn/xxgk/jd/jd/202312/t20231229_1363000.html`) returns **404**, including from a residential IP; it needs a replacement source. 
 - 2026-11-24 (later): the author gave permission. The PDF and the extracted dataset are published in data/external/ and on the site.

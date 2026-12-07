@@ -6,10 +6,10 @@ Scope decision of 2 Nov 2026: besides public-administration reuse, the observato
 
 | Layer | EU | China |
 |---|---|---|
-| OS | Eclipse Oniro (on OpenHarmony; Eclipse WG) [A] | openEuler (MulanPSL2; claim >16 m installs) [A]; OpenAnolis (Mulan PSL v2, Alibaba-led) [B]; OpenHarmony [B]; Kuanghong coal-mine OS [C] |
-| Cloud | Sovereign Cloud Stack [A]; IPCEI-CIS, EUR 1.2 bn public cap [A] | (no dedicated record yet; openEuler/Anolis are the base layer) |
+| OS | Eclipse Oniro (on OpenHarmony; Eclipse WG) [A] | openEuler (MulanPSL2; claim >16 m installs) [A]; Nov 2026 summit: domestic installs of openEuler-family OS "expected to pass" 22 m (projection, not outcome), Pakistan's HEC released HECOS 1.0 on openEuler, planned collaboration with Ubuntu on supernode technology [B] ([stdaily](https://www.stdaily.com/web/gdxw/2026-11/13/content_613038.html)); inference: openEuler is spreading internationally outside the EU; OpenAnolis (Mulan PSL v2, Alibaba-led) [B]; OpenHarmony [B]; Kuanghong coal-mine OS [C] |
+| Cloud | Sovereign Cloud Stack [A]; SCS standards made binding in the German Deutschland-Stack by the IT Planning Council (Mar 2026) [B] ([heise](https://heise.de/-11222752)); IPCEI-CIS, EUR 1.2 bn public cap [A] | (no dedicated record yet; openEuler/Anolis are the base layer) |
 | Edge / IoT | IPCEI-CIS (edge-cloud continuum) [A] | OpenHarmony industrial use [B/C] |
-| Automotive | Eclipse SDV / S-CORE [A] | (not yet covered) |
+| Automotive | Eclipse SDV / S-CORE: milestone 0.10 (Nov 2026), 1.0 targeted Dec 2026 (target) [A] ([eclipse.dev](https://eclipse.dev/score/articles.html)); Eclipse-VDA MoU, 32 companies (Jan 2026) [A] ([VDA](https://vda.de/en/press/press-releases/2026/260107_Automotive-innovation-through-open-collaboration--Momentum-builds-around-open-source-software-as-a-key-driver-of-efficiency-and-success)) | EasyXMen / 开源小满 (OpenAtom + CAAM + iSOFT + FAW/Dongfeng/Changan; LGPL-2.1 with exceptions; main repos on AtomGit) [A] ([gitee.com/easyxmen](https://gitee.com/easyxmen)); claim of 25 m units in mass production [C] ([caiwennews](https://www.caiwennews.com/article/1680899.shtml)) |
 | Chips | DARE RISC-V, EuroHPC, EUR 120 m EU share [A]; RISE (global, LF) [B] | XiangShan (ICT-CAS/BOSC, Mulan PSL v2) [A] |
 | AI models | OpenEuroLLM (Digital Europe) [A]; EuroLLM, Apache-2.0 [A] | DeepSeek-R1 (MIT) [A]; Qwen3 (Apache-2.0) [A]; PaddlePaddle (Apache-2.0) [A] |
 | Code hosting / foundation | Eclipse Foundation (hosts several stacks above) | OpenAtom Foundation [A]; AtomGit [C] |
@@ -17,17 +17,22 @@ Scope decision of 2 Nov 2026: besides public-administration reuse, the observato
 
 ## Governance and funding pattern (fact)
 - EU: foundations and associations (Eclipse, Linux Foundation, AISBL, e.V.) plus explicit public money (IPCEI-CIS, EuroHPC, Digital Europe Programme).
-- China: OpenAtom Foundation as umbrella for OS projects; AI models and several OS distributions are company-led (Alibaba, Baidu, DeepSeek). Public funding is not documented in the sources read.
-- Licences: EU stacks mostly Eclipse/Apache; Chinese OS and chip projects use Mulan PSL v2 (permissive, bilingual); Chinese models use MIT/Apache-2.0.
+- China: OpenAtom Foundation as umbrella for OS projects; AI models and several OS distributions are company-led (Alibaba, Baidu, DeepSeek). Public funding is not documented in the sources read. State steering is documented: MIIT's industrial-internet-platform plan (工信部信发〔2025〕276号, 29 Dec 2025) directs platform code to the national open-source code hosting platform, encourages the Mulan licence family and asks for OpenHarmony adaptation [A] ([gov.cn](https://www.gov.cn/zhengce/zhengceku/202601/P020260113710349619214.pdf)).
+- Licences: EU stacks mostly Eclipse/Apache; Chinese OS and chip projects use Mulan PSL v2 (permissive, bilingual); Chinese models use MIT/Apache-2.0. Mulan is now also promoted by ministerial plan (MIIT 276号), not only chosen by projects [A].
 
 ## Cross-participation (fact, sourced)
 - Eclipse Oniro was established through collaboration of the Eclipse Foundation and OpenAtom and builds on OpenHarmony.
 - Tractus-X lists a China community base; Catena-X's member logo wall includes CATL and Huawei (roles not described).
 - EuroLLM supports Chinese as a language (no Chinese contributor documented).
+- AUTOSAR (Germany-based) published CAPI 1.0 (20 Aug 2026), whose code was contributed by China's iSOFT [A] ([GitHub](https://github.com/AUTOSAR/capi/releases/tag/v1.0.0); [AUTOSAR](https://www.autosar.org/news-events/detail/autosar-and-isoft-announce-major-capi-contribution-to-accelerate-sdv-and-aidv-deployment)). Caveat: CAPI is source-available; commercial use needs an AUTOSAR licence [A] ([AUTOSAR](https://www.autosar.org/capi/capi-release)). It is a standards-body bridge, not a commons bridge.
+- OpenEuroLLM's experimental Prelude 9.1B model (Apache-2.0) uses the Qwen3 architecture [A] ([openeurollm.eu](https://openeurollm.eu/prelude)).
+- ECARX is among the 32 Eclipse-VDA MoU signatories [A] ([VDA](https://vda.de/en/press/press-releases/2026/260107_Automotive-innovation-through-open-collaboration--Momentum-builds-around-open-source-software-as-a-key-driver-of-efficiency-and-success)); its Chinese origin (reported Geely-affiliated) is not yet verified from a primary.
+- Inference: these code-level ties are stronger evidence than the member logo walls above.
 
 ## Complementarity / overlap
 - Fact: both sides use RISC-V (DARE vs XiangShan) and both publish open-weight LLMs under permissive licences.
-- Inference: overlap is strongest at the OS and RISC-V layers (shared base, different governance); complementarity at data spaces and automotive, where the EU leads with documented governance and China records are missing.
+- Inference: overlap is strongest at the OS and RISC-V layers (shared base, different governance); complementarity at data spaces, where the EU leads with documented governance and China records are missing.
+- Fact: in automotive both sides now run foundation-hosted vehicle stacks: Eclipse S-CORE (pre-1.0) and EasyXMen (OpenAtom, LGPL-2.1, mass production claimed [C]) [A]. Inference: the overlap is at the standard layer, where AUTOSAR's first CAPI code baseline (1.0, Aug 2026) came from iSOFT [A].
 - Inference: Oniro is the existing institutional bridge; permissive licences on both sides (Apache, Mulan, MIT) make upstream code reuse legally low-friction.
 - Proposal: add records for Chinese automotive/data-space/cloud stacks and for Gitee; use Oniro and Tractus-X China as case studies for the bridge-opportunity criterion; seek primary sources for the 16 m openEuler claim and for Kuanghong deployments (VPN queue).
 
