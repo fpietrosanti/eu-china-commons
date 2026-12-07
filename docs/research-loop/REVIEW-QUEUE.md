@@ -11,7 +11,7 @@ Proposals and unverified facts from the research agents, newest first. A reviewe
 - [ ] Archive the pages now cited from run raw copies: c114 w241-1321758, Senate avis 162 (PLF 2027), STA Sequoia pages, the EC Open Source Strategy page of 6 Nov 2026, the WAMR/Kata/Istio READMEs, the DeepInfer and DeepSeek-V3 GitHub data and the OpenDigger files.
 - [ ] Re-run `tools/openshare_dump.py` (October 2026 file republished with 287 projects).
 - [ ] Primaries to read before raising levels: CJEU C-159/23 (Sony v Datel) on curia; AI Act Art. 53(2) and the Commission GPAI guidelines (July 2025).
-- [ ] `data/funding/` (eu.json, cn.json, coverage.json): carry over the hand edits of FUNDING-COMPARISON.md (review of 7 Dec) so that tools/build_funding.js reproduces them; archive the developer.huawei.com incentive page; fill EU 2025 when FSFE publishes its 2025 report. Fabio: are 'compute subsidy' and 'small corporate developer grant' new instrument types?
+- [x] `data/funding/`: hand edits carried over (commit af142ba). Still open: archive the developer.huawei.com incentive page; fill EU 2025 when FSFE publishes its 2025 report. Fabio: are 'compute subsidy' and 'small corporate developer grant' new instrument types?
 - [ ] CN-FOUNDATIONS §2: KAIYUANSHE FY2022 finances (from the KAIYUANSHE-CORPUS review).
 - [ ] Fabio: confirm SESEC replacing CESIP at #7 in the cooperation-map Top 25; decide whether to re-rank the CN-OSS-LANDSCAPE §1 table on the 2025 Top 15.
 
