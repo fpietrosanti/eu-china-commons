@@ -49,3 +49,13 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-07	Kimi (web, free)	www.kimi.ai	-	pilot pilot-gpl-case-law (en, zh)	protocols/llm-panel/pilot-gpl-case-law-*.txt	-	no answer: "Credits used up" (free quota exhausted); retry when credits return
 2026-12-07	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot cra-sbom-cn (en)	protocols/llm-panel/cra-sbom-cn-en.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/chatgpt-en.md	11063 chars captured
 2026-12-07	GLM via Z.ai (web, free)	chat.z.ai	default	pilot cra-sbom-cn (en)	protocols/llm-panel/cra-sbom-cn-en.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/zai-en.md	9119 chars captured
+2026-12-07	Qwen (web)	chat.qwen.ai	default	pilot cra-sbom-cn (en)	protocols/llm-panel/cra-sbom-cn-en.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/qwen-en.md	4348 chars captured
+2026-12-07	Gemini (web)	gemini.google.com	default	pilot cra-sbom-cn (en)	protocols/llm-panel/cra-sbom-cn-en.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/gemini-en.md	5811 chars captured
+2026-12-07	Grok (web)	grok.com	default	pilot cra-sbom-cn (en)	protocols/llm-panel/cra-sbom-cn-en.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/grok-en.md	4773 chars captured
+2026-12-07	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/chatgpt-zh.md	4854 chars captured
+2026-12-07	GLM via Z.ai (web, free)	chat.z.ai	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/zai-zh.md	4678 chars captured
+2026-12-07	Mistral Le Chat (web)	chat.mistral.ai	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/mistral-zh.md	3366 chars captured
+2026-12-07	Qwen (web)	chat.qwen.ai	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/qwen-zh.md	1836 chars captured
+2026-12-07	Gemini (web)	gemini.google.com	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/gemini-zh.md	2789 chars captured
+2026-12-07	Grok (web)	grok.com	default	pilot cra-sbom-cn (zh)	protocols/llm-panel/cra-sbom-cn-zh.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/grok-zh.md	2097 chars captured
+2026-12-07	Mistral Le Chat (web)	chat.mistral.ai	default	pilot cra-sbom-cn (en)	protocols/llm-panel/cra-sbom-cn-en.txt	reviews/llm-panel/2026-12-07-cra-sbom-cn/mistral-en.md	5928 chars captured

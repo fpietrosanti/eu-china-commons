@@ -1,6 +1,6 @@
 # SBOM rules compared: the EU Cyber Resilience Act and China's SBOM standards
 
-The EU makes the software bill of materials (SBOM) a legal duty from December 2027; China has published two recommended SBOM standards in 2026 and runs a state-backed SBOM platform. This note compares the Cyber Resilience Act with GB/T 47020-2026, SJ/T 12097-2026 and the NIISDRC community standard, clause by clause, and identifies where a common format and mutual recognition are possible.
+The EU makes the software bill of materials (SBOM) a legal duty from December 2027; China has published two recommended SBOM standards in 2026 and runs a state-backed SBOM platform. This note compares the Cyber Resilience Act with GB/T 47020-2026, SJ/T 12097-2026 and the NIISDRC group-standard draft (CQAE), clause by clause, and identifies where a common format and mutual recognition are possible.
 
 *EU–China Digital Commons Observatory, ad-hoc comparative note. Research cut-off: 27 November 2026.*
 *Evidence labels follow docs/METHODOLOGY.md §4: **A** = primary official text read in the original language; **A-v** = primary text via relay; **B** = reliable secondary; **C** = single secondary or self-reported; **D** = unverified (never stated as fact). Each statement is marked FACT or INFERENCE. Sources are listed in [`data/external/research-2026-11/sbom-sources.tsv`](../data/external/research-2026-11/sbom-sources.tsv) with verbatim quotes checked by script; archived copies are in [`sources/archive/`](../sources/archive/) (method `research-agent`).*
@@ -13,10 +13,10 @@ The EU makes the software bill of materials (SBOM) a legal duty from December 20
 - FACT (A): By November 2026 China has three SBOM texts at three levels. None of them is mandatory:
   - **GB/T 47020-2026** *Cybersecurity technology — Data format of software bill of materials*, a recommended national standard from TC260. It was published on 28 January 2026 and took effect on 1 August 2026.
   - **SJ/T 12097-2026** *Information technology — Software bill of materials data format specification*, a recommended MIIT electronics-industry standard. It was published on 11 March 2026 and took effect on 1 June 2026.
-  - A **community/group-standard draft** from NIISDRC, 《软件物料清单构成和要求》 (*Composition and Requirements for SBOM*). It defines its own JSON format, "DP-SBOM 1.0".
+  - A **group-standard approval draft** (报批稿) proposed by NIISDRC and lodged with the China Electronic Quality Management Association (CQAE), 《软件物料清单构成和要求》 (*Composition and Requirements for SBOM*). Its standard number is blank. It defines its own JSON format, "DP-SBOM 1.0".
 - FACT (A): The EU texts treat the SBOM as a security artefact. The CRA does not mention licences in its SBOM provisions. The Chinese texts make licence information a required field, so they combine security with open-source licence compliance.
-- FACT (A): The CRA SBOM is not public by default. It sits in the technical documentation and goes to a market surveillance authority on a reasoned request. GB/T 47020 instead names suppliers, acquirers and **regulators** as users. It also expects an "SBOM sharing platform". In parallel, a state-backed "open-source community SBOM platform" project exists, run by NIISDRC under MIIT.
-- INFERENCE: The two systems can interoperate at the level of identifiers and data fields. Both use PURL, and the NIISDRC draft maps its fields to SPDX 2.2 and CycloneDX 1.6. However, no Chinese text we read cites ISO/IEC 5962:2021 (SPDX) as a normative reference. A reseller preview of the final GB/T 47020 text (C) points the same way: its only normative reference is GB/T 25069-2022. China has chosen national formats rather than adopting SPDX or CycloneDX.
+- FACT (A): The CRA SBOM is not public by default. It sits in the technical documentation and goes to a market surveillance authority on a reasoned request. GB/T 47020 instead names suppliers, acquirers and **regulators** as users. Its project text also names SBOM sharing platforms among the intended users of the standard. In parallel, a state-backed "open-source community SBOM platform" project exists. NIISDRC built the 链图 platform with 11 consortium members under it. The link to MIIT comes from the project README (self-description); NIISDRC's own announcements do not mention MIIT.
+- INFERENCE: The two systems can interoperate at the level of identifiers and data fields. PURL is required in the NIISDRC draft and reported for SJ/T 12097 (C). On the EU side it is used in practice, for example BSI TR-03183-2 names it as an example of an "other unique identifier", but the CRA does not name it. The NIISDRC draft maps its fields to SPDX 2.2 and CycloneDX 1.6 in an informative annex. However, no Chinese text we read cites ISO/IEC 5962:2021 (SPDX) as a normative reference. The catalogue record of the final GB/T 47020 text (A-v) points the same way: its cited-standards field lists only GB/T 25069-2022. The clause text itself is still unread. China has chosen national formats rather than adopting SPDX or CycloneDX.
 
 ---
 
@@ -46,6 +46,7 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
 - FACT (A): Annex VII point 2(b) makes the SBOM part of the technical documentation. Annex VII point 8 provides that it is supplied "further to a reasoned request from a market surveillance authority provided that it is necessary in order for that authority to be able to check compliance".
 - FACT (A): Annex II point 9 covers information for users. If the manufacturer decides to make the SBOM available to the user, it must say where the SBOM can be accessed.
 - FACT (A): Article 13(25) lets ADCO, the CRA administrative cooperation group of market surveillance authorities, run a Union-wide dependency assessment, "in particular on components qualifying as free and open-source software". Recital 22 states that "in order to protect the confidentiality of SBOMs", authorities should pass dependency information to ADCO "in an anonymised and aggregated manner".
+- FACT (A): Article 13(13) requires manufacturers to keep the technical documentation, and with it the SBOM, "at the disposal of the market surveillance authorities for at least 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer". (Source: OJ text read through the r.jina.ai relay, archived `sources/archive/r.jina.ai-ef7ef25068.html`.)
 
 ### 1.4 Third-party components and open source
 
@@ -64,7 +65,9 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
 
 - FACT (A): The Commission's standardisation request is Implementing Decision C(2025)618 of 3 February 2025 (M/606). It was amended by C(2026)7861 of 10 November 2026. The amended Annex I sets 30 November 2026 as the deadline for item 15, "European standard(s) on vulnerability handling for products with digital elements".
 - FACT (B): FprEN 40000-1-3 *Vulnerability Handling* is drafted in CEN/CLC/JTC 13/WG 9. Its abstract repeats the Annex I wording on SBOMs and top-level dependencies. The iTeh catalogue, which mirrors CEN data, lists stage 50.20 (formal vote) from 19 November 2026 and a projected publication date of 10 February 2027.
-- FACT (A): On 19 November 2026 CEN-CENELEC announced the publication of EN 40000-1-1 (vocabulary) and EN 40000-1-2 (principles, product risk management and lifecycle activities). They are the first European standards under M/606. The note says that standards on vulnerability handling are still being developed. It does not claim OJ citation or a presumption of conformity. The SBOM-relevant part, EN 40000-1-3, is still in formal vote (see above). Source: [cencenelec.eu](https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/)
+- FACT (C): A vendor page quoting CEN project records ([cvdportal.com](https://cvdportal.com/standards/en-40000), read 7 December 2026, archived `sources/archive/cvdportal.com-db34cef346.html`) gives the same stage: "Final draft, under approval, Formal Vote opens 19 Nov 2026". It adds that CEN expects an Official Journal citation for EN 40000-1-3 and none for EN 40000-1-1 and -2.
+- FACT (A): On 19 November 2026 CEN-CENELEC announced the publication of EN 40000-1-1 (vocabulary) and EN 40000-1-2 (principles, product risk management and lifecycle activities). They are the first European standards under M/606. The note says that standards on vulnerability handling are still being developed. It does not claim OJ citation or a presumption of conformity. EN 40000-1-3, the vulnerability-handling part (see above), is still in formal vote. Source: [cencenelec.eu](https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/)
+- FACT (C): The same vendor page, quoting CEN project records, gives 18 November 2026 as the publication date of EN 40000-1-1 and EN 40000-1-2. The CEN-CENELEC news item gives no date. The chapter's "announced on 19 November" stands; the 18 November date is single-source.
 - FACT (B): No CRA harmonised standard has yet been cited in the Official Journal. Without OJ citation there is no presumption of conformity. This rests on secondary trackers; we did not check the OJ directly.
 - FACT (A): Germany's BSI TR-03183-2 v2.1.0 (20 August 2025) goes beyond the CRA minimum:
   - It requires JSON or XML in "CycloneDX, version 1.6 or higher" or "SPDX, version 3.0.1 or higher".
@@ -83,9 +86,10 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
   - It sets a deeper expectation than the CRA: "An SBOM should include information for all components ... including transitive dependencies. There is no minimum depth."
   - It reports that the G7 partners and the EU released *Software Bill of Materials for AI – Minimum Elements* in May 2026.
 - FACT (A): CISA announced the G7 *Software Bill of Materials for AI – Minimum Elements* on 12 May 2026, with Germany, Canada, France, Italy, Japan, the UK and the EU. No Chinese agency is a partner. Source: [content.govdelivery.com](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/416bd74)
-- FACT (A-v, text via a relay copy): The document is jointly published by BSI, ACN, ANSSI, CSE, CISA, NCSC-UK and Japan's NCO, "in collaboration with the EU Commission". Source: [dirittobancario.it](https://www.dirittobancario.it/wp-content/uploads/2026/05/Linee-guida-G7-12-maggio-2026-trasparenza-componenti-sistemi-di-IA.pdf)
-  - Its elements are "not mandatory" and come "in addition to the general SBOM minimum elements".
-  - It groups the elements in seven clusters: Metadata, System Level Properties, Models, Datasets, Infrastructure, Security Properties and KPIs.
+- FACT (A, primary text read 7 December 2026): The document is jointly published by BSI, ACN, ANSSI, CSE, CISA, NCSC-UK and Japan's NCO, "in collaboration with the EU Commission". Source: [acn.gov.it](https://www.acn.gov.it/portale/documents/d/guest/g7-sbom-for-ai-miminum-elements_12-may-2026) (archived `sources/archive/www.acn.gov.it-d1e16ac457.pdf`). BSI's press release of 12 May 2026 is archived as `sources/archive/www.bsi.bund.de-a52567734b.html`. Earlier this note used an Italian relay copy (dirittobancario.it, A-v).
+  - It builds on the G7 Cybersecurity Working Group's shared vision of SBOM for AI of June 2025.
+  - Its elements "are not mandatory; do not create requirements, standards, or legislation" and come "in addition to the general SBOM minimum elements".
+  - It groups the elements in seven clusters: Metadata, System Level Properties, Models, Datasets Properties, Infrastructure, Security Properties and Key Performance Indicators (KPIs).
   - The Models cluster includes model hash value, model hash algorithm and model licence.
 
 ---
@@ -101,11 +105,15 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
   - The 37 drafting units include the Ministry of Water Resources Information Centre, CAS IIE, CAICT, CESI, CNCERT, Huawei, Alibaba Cloud, Ant Group, JD, ZTE, Kylin Software, Qi An Xin and Changan Automobile.
 - FACT (A): The project description on std.samr.gov.cn reflects the project stage, not the final text. It lists these data blocks: software, inventory, component, file, code snippet, dependency, service, interface, **patch**, development-environment and runtime-environment information. It states that the standard "适用于指导软件供应链供方、需方和监管方之间进行软件组件信息的生成、共享和使用，软件物料清单共享平台的建设和运营可参考使用". In English: it guides generation, sharing and use between supply-chain suppliers, acquirers **and regulators**, and SBOM sharing platforms may use it as a reference.
 - FACT (A-v): TC260 consulted on the draft from 16 May to 15 July 2024. The TC260 notice is relayed by secrss.com. The original attachment links on tc260.org.cn are no longer live.
+- FACT (A-v, catalogue record of the final standard, National Digital Standards Library, read 7 December 2026): Source: [ndls.org.cn](https://www.ndls.org.cn/standard/detail/1a3e7088cd89887278835f18cbd94a63) (archived `sources/archive/www.ndls.org.cn-9544635344.html`).
+  - The cited-standards field (`a502list`) lists only GB/T 25069-2022. So no ISO/IEC 5962 is cited as a normative reference. The clause text itself is still unread.
+  - It gives the issuing committee as 全国网络安全标准化技术委员会 (TC260), 37 drafting units, publication on 28 January 2026 and effect on 1 August 2026.
+  - The openstd record (archived `sources/archive/openstd.samr.gov.cn-a903bb6187.html`) agrees on the dates; it has no cited-standards field.
 - FACT (C, reseller's machine-translated preview of the final text, ChineseStandard.net only): Source: [chinesestandard.net](https://www.chinesestandard.net/PDF/English.amp.aspx/GBT47020-2026)
-  - The only normative reference is GB/T 25069-2022 (information security terminology). **ISO/IEC 5962 is not cited** as a normative reference.
+  - The only normative reference is GB/T 25069-2022 (information security terminology). This agrees with the catalogue field above.
   - The SBOM definition is taken from GB/T 43698-2024, clause 3.8, "with modifications". It covers basic software information, composition, external dependencies, security information and signature information.
   - "Required Elements and Fields" sit in Annex A, which is **informative**.
-- Not verified: We could not read the official text, because the openstd preview was not accessible. We still do not know whether GB/T 47020 maps to SPDX or CycloneDX or sets a required dependency depth. The openstd preview would upgrade the points above to A.
+- Not verified: We could not read the official clause text, because the openstd preview was not accessible. We still do not know whether GB/T 47020 maps to SPDX or CycloneDX or sets a required dependency depth. The openstd full text would upgrade the points above to A.
 
 ### 2.2 Industry standard SJ/T 12097-2026 (MIIT, TC28)
 
@@ -138,7 +146,12 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
 - FACT (A): The repository is atomgit.com/sbomopensource/SBOMFormatAndRequirements, last commit 23 April 2025. Its Word file labelled 发布版 has a **group-standard cover**: "团体标准 CQAE*****—2024", "中国电子质量管理协会 发布" (China Electronic Quality Management Association; English name not verified), "（送审稿）".
   - The standard number is left blank.
   - We found no published T/CQAE number. We could not search ttbz.org.cn, because it is behind a CAPTCHA and we did not try to pass it.
-  - The status as a group standard is therefore **not verified**.
+  - Whether the text was adopted and published as a T/CQAE standard is therefore **not verified**.
+- FACT (A, read 7 December 2026): A later text from uip.cqae.org.cn, 39 pages, is a 2025 approval draft (archived `sources/archive/uip.cqae.org.cn-3a46eb4d52.pdf`).
+  - Cover: "团体标准 CQAE*****—2025", 《软件物料清单构成和要求》, "（报批稿）", "中国电子质量管理协会 发布", dates "202X-XX-XX". The number is still blank.
+  - Foreword: "本文件由国家工业信息安全发展研究中心提出。本文件由中国电子质量管理协会归口。" (proposed by NIISDRC; under the care of CQAE).
+  - The only normative reference is GB/T 7408.1-2023. Item 6.4 gives the example `"bomFormat": "DP-SBOM-1.0"`. Annex A (规范性) is the DP-SBOM format. Annex B (资料性) compares "DP-SBOM 1.0" with "SPDX 2.2和CycloneDX 1.6". The licence is item 7.7 of the basic fields.
+  - So "DP-SBOM 1.0" and the SPDX 2.2 / CycloneDX 1.6 comparison are A. The status is: a CQAE group-standard approval draft proposed by NIISDRC. We did not diff it against the 2024 repository text; the points above agree with the field list below, which comes from the repository.
 - FACT (A): The content of the NIISDRC text, as published in the repository:
   - "SBOM的所有数据应基于JSON格式构建" (all SBOM data shall be JSON).
   - It defines its own format identifier, "DP-SBOM-1.0".
@@ -149,7 +162,9 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
   - Delivery shall be encrypted and access-controlled. Documents shall be digitally signed.
   - Tools shall "兼容主流的SBOM格式，如SPDX、CycloneDX". Informative Annex B compares DP-SBOM with SPDX 2.2 and CycloneDX 1.6 field by field.
   - The only normative reference is GB/T 7408.1-2023 (date/time format). **ISO/IEC 5962 is not cited.**
-- FACT (A, self-description by a participating CAS institute): On 24 July 2025 NIISDRC launched the "链图·软件物料清单管理服务平台" (Lianjian/链图 SBOM management service platform) at the OpenAtom open-source ecosystem conference. It was built with 11 consortium members under the "开源社区软件物料清单（SBOM）平台" special project. It claims compatibility with BOM-SW, SPDX, CycloneDX and SWID. Source: [njis.ac.cn](http://www.njis.ac.cn/kyjz/show/287.html)
+- FACT (A): On 24 July 2025 NIISDRC launched the "链图·软件物料清单管理服务平台" (Lianjian/链图 SBOM management service platform) at the 2025 OpenAtom open-source ecosystem conference. NIISDRC's own release (CICS-CERT, 25 July 2025) says the centre "依托“开源社区软件物料清单（SBOM）平台”高质量专项，牵头11家联合体成员单位建设" the platform. Source: [cics-cert.org.cn](https://www.cics-cert.org.cn/web_root/webpage/articlecontent_102004_1948564423723454466.html) (archived `sources/archive/www.cics-cert.org.cn-b5f306a129.html`).
+  - Neither this release nor the 24 October 2024 release (`www.cics-cert.org.cn-81290211f5.agent.html`) contains 工信部 or 工业和信息化部. The MIIT link rests on the project README and the community site above (self-description).
+  - FACT (A, self-description by a participating CAS institute): the platform claims compatibility with BOM-SW, SPDX, CycloneDX and SWID. Source: [njis.ac.cn](http://www.njis.ac.cn/kyjz/show/287.html)
 - FACT (A, self-description): The platform runs at csbom.cn (accessed 4 December 2026). Source: [csbom.cn](https://www.csbom.cn/)
   - It calls itself a "国家级软件物料清单（SBOM）管理服务平台" (national-level SBOM management service platform).
   - It converts between SPDX, CycloneDX, SWID and "自研的SBOM标准（BOM-SW）", its self-developed SBOM format.
@@ -186,21 +201,21 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
 
 | Dimension | EU – CRA (Reg. 2024/2847) | China – GB/T 47020-2026 / SJ/T 12097-2026 / NIISDRC draft |
 |---|---|---|
-| **Legal nature** | Binding regulation, directly applicable (Art. 71) — A | Recommended national (GB/T) and industry (SJ/T) standards; NIISDRC text is a community/group draft — A. No binding SBOM rule found — D for claimed 2026 CII rule |
+| **Legal nature** | Binding regulation, directly applicable (Art. 71) — A | Recommended national (GB/T) and industry (SJ/T) standards; NIISDRC text is a CQAE group-standard approval draft (报批稿, number blank) — A. No binding SBOM rule found — D for claimed 2026 CII rule |
 | **Scope** | All "products with digital elements" placed on the EU market; non-monetised FOSS out of scope (Rec. 18) — A | Software supply chain generally (suppliers, acquirers, regulators) — A (GB/T project text); software life-cycle incl. procurement and O&M — A (NIISDRC) |
 | **Required depth** | "At the very least the top-level dependencies" (Annex I II(1)) — A | GB/T 47020: not verified. GB/T 43698 graph (CNITSEC): basic level no component list, general level direct references, enhanced level indirect references — A. NIISDRC: foundational software at least all direct dependencies; four tool depth levels — A. SJ/T 12097: not verified |
 | **Format** | Any "commonly used and machine-readable" format; Commission may specify (Art. 13(24)), not done — A. In practice CycloneDX/SPDX (BSI TR: CDX ≥1.6, SPDX ≥3.0.1) — A | National formats. NIISDRC: JSON-only "DP-SBOM 1.0" — A. SJ/T 12097: JSON/XML/YAML — C. GB/T 47020: own data model — A (project text) |
-| **Reference to ISO/IEC 5962 (SPDX)** | Not in the Regulation; cited by ENISA advisory and CISA Min. Elements — A | Not cited in NIISDRC normative references — A; not cited in GB/T 47020 normative references (only GB/T 25069-2022) — C (reseller preview); SJ/T 12097: not verified |
+| **Reference to ISO/IEC 5962 (SPDX)** | Not in the Regulation; cited by ENISA advisory and CISA Min. Elements — A | Not cited in NIISDRC normative references — A; not cited in GB/T 47020 normative references (only GB/T 25069-2022) — A-v (catalogue field; clause text unread); SJ/T 12097: not verified |
 | **Mapping to SPDX/CycloneDX** | n/a (these are the de facto formats) | NIISDRC Annex B: field comparison with SPDX 2.2 / CycloneDX 1.6 — A. SJ/T uses PURL for "interoperability with global ecosystems" — C |
 | **Core data fields** | Not specified in law; BSI: creator, timestamp, component creator, name, version, filename, dependencies, distribution licences, hash — A | NIISDRC mandatory: author, supplier, name, version, hash, PURL, licence, timestamp, dependencies — A. SJ/T adds SM3 hashes and AI-generated-code fields — C. GB/T adds patch, dev/runtime environment, service, interface blocks — A (project text) |
 | **Licence compliance** | Not part of CRA SBOM wording — A (absence) | Licence is a mandatory field (NIISDRC); SBOM framed for "安全与合规" — A |
 | **Vulnerability data in SBOM** | CRA silent; BSI forbids vulnerability info inside SBOM — A | NIISDRC includes vulnerability, patch, security-test fields (optional) — A; GB/T includes patch information — A |
-| **Who sees the SBOM** | Not public by default (Rec. 77); MSA on reasoned request (Annex VII(8)); optional to users (Annex II(9)); ADCO gets anonymised aggregates (Rec. 22) — A | Supplier → acquirer, and regulator ("监管方"); SBOM sharing platform envisaged — A (GB/T project text); encrypted delivery, access control, signatures — A (NIISDRC) |
+| **Who sees the SBOM** | Not public by default (Rec. 77); MSA on reasoned request (Annex VII(8)); optional to users (Annex II(9)); ADCO gets anonymised aggregates (Rec. 22) — A | Supplier → acquirer, and regulator ("监管方"); SBOM sharing platforms named among intended users — A (GB/T project text); encrypted delivery, access control, signatures — A (NIISDRC) |
 | **Open-source carve-out** | Non-commercial FOSS excluded; stewards light regime, no fines (Arts 24, 64(10)(b)) — A | None found; standards address OSS risk directly (GB/T 43848 OSS code security evaluation) — A |
 | **Vulnerability reporting link** | Art. 14: 24 h early warning / 72 h notification to CSIRT + ENISA (from 11 Sep 2026); Art. 13(6) report to component maintainer — A | 2021 Rules: report to MIIT platform within 2 days; notify upstream immediately; no disclosure of unpublished vulns abroad — A |
 | **Enforcement** | Fines up to €15 m / 2.5 % turnover; market surveillance; CE marking — A | No sanctions attached to the standards (voluntary) — A; uptake via procurement/certification — INFERENCE |
-| **State platform** | No EU SBOM repository; ADCO dependency assessment only — A | MIIT special project "开源社区软件物料清单（SBOM）平台" (since 2023), NIISDRC-led SBOM Standards Community (39 members, Sep 2024) — A. 链图 platform (csbom.cn) launched 24 Jul 2025, with a sector-supervision view of single enterprises — A (self-description) |
-| **Standard-setting actors** | CEN/CENELEC/ETSI (M/606), ENISA, national agencies (BSI) — A | TC260 (CAC-linked), TC28/CESI (MIIT), NIISDRC (MIIT), OpenAtom Foundation, large vendors (Huawei, Alibaba, Ant, ZTE) — A |
+| **State platform** | No EU SBOM repository; ADCO dependency assessment only — A | MIIT special project "开源社区软件物料清单（SBOM）平台" (since 2023), NIISDRC-led SBOM Standards Community (39 members, Sep 2024) — A. 链图 platform (csbom.cn) launched 24 Jul 2025 — A (NIISDRC release); sector-supervision view of single enterprises — A (self-description) |
+| **Standard-setting actors** | CEN/CENELEC/ETSI (M/606), ENISA, national agencies (BSI) — A | TC260 (CAC-linked), TC28/CESI (MIIT), NIISDRC and CQAE (group standard), OpenAtom Foundation, large vendors (Huawei, Alibaba, Ant, ZTE) — A |
 
 ---
 
@@ -235,7 +250,7 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
 | 12 Nov 2024 | T/CCSA 569-2024 reportedly published | C |
 | 31 Dec 2024 | National standard plan 20243686-T-469 issued | A |
 | 3 Feb 2025 | M/606 standardisation request C(2025)618 | A |
-| 24 Jul 2025 | NIISDRC launches the 链图 SBOM management service platform (csbom.cn) | A (self-description) |
+| 24 Jul 2025 | NIISDRC launches the 链图 SBOM management service platform (csbom.cn) | A (NIISDRC release) |
 | 23 Apr 2025 | Last commit in NIISDRC standard repository (draft with CQAE group-standard cover) | A |
 | 20 Aug 2025 | BSI TR-03183-2 v2.1.0 | A |
 | 3 Sep 2025 | *Shared Vision of SBOM* (CISA + partners; 7 EU Member State agencies; no China) | A |
@@ -252,8 +267,8 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
 | Oct 2026 | ENISA *Technical Advisory for SBOM* | A |
 | 10 Nov 2026 | M/606 amended (C(2026)7861); vulnerability-handling standard deadline 30 Nov 2026 | A |
 | 17 Nov 2026 | Commission CRA guidance C/2026/6013 (no SBOM content) | A |
-| 19 Nov 2026 | CEN-CENELEC announce publication of EN 40000-1-1 and EN 40000-1-2 (first M/606 standards; not cited in OJ) | A |
-| 19 Nov 2026 | FprEN 40000-1-3 formal vote starts; projected publication 10 Feb 2027 | B |
+| 19 Nov 2026 | CEN-CENELEC announce publication of EN 40000-1-1 and EN 40000-1-2 (first M/606 standards; not cited in OJ). A vendor page quoting CEN records gives 18 Nov as the publication date | A (announcement); C (18 Nov) |
+| 19 Nov 2026 | FprEN 40000-1-3 (vulnerability handling) formal vote starts (also C: CEN records via vendor page); projected publication 10 Feb 2027 | B |
 | 11 Dec 2027 | CRA fully applicable, including the SBOM obligation | A |
 
 ---
@@ -262,7 +277,7 @@ FACT (A): The CRA itself names no format. "Commonly used and machine-readable" i
 
 **Chinese manufacturers selling in the EU.** FACT (A): From 11 December 2027, any manufacturer placing a product with digital elements on the EU market, Chinese ones included, must hold a CRA-compliant SBOM. FACT (A): The CRA accepts any "commonly used" machine-readable format. INFERENCE:
 - A DP-SBOM or SJ/T 12097 document is unlikely to count as "commonly used" in the EU market. Chinese vendors will in practice need to emit CycloneDX or SPDX as well, or a lossless conversion.
-- PURL identifiers and hashes, which the Chinese texts require, make such conversion feasible.
+- PURL identifiers and hashes, which the NIISDRC text requires (SJ/T 12097 uses PURL, C), make such conversion feasible.
 - SM3-only hashes would not be readable by most EU tooling. Dual hashing (SM3 + SHA-256) avoids the problem.
 
 **A common reference: ISO/IEC 5962.** FACT (A): SPDX 2.2.1 is an international standard (ISO/IEC 5962:2021), and China is an ISO member. INFERENCE: Two practical steps follow:
@@ -285,7 +300,7 @@ This would reduce divergence without either side giving up its own field set. Th
 
 A realistic first step is a technical crosswalk (GB/T 47020 / SJ/T 12097 ↔ CycloneDX / SPDX), produced by standards bodies or open-source foundations.
 
-**AI-BOM.** FACT (A): China has registered two AI-BOM guidance documents (20263049-Z-469, 20263051-Z-469), still being drafted. The G7 *SBOM for AI – Minimum Elements* (May 2026, A-v) is non-mandatory and organised in seven clusters. INFERENCE: A crosswalk of the Chinese AI-BOM drafts to the G7 clusters would be a possible low-politics cooperation item, since neither text is binding.
+**AI-BOM.** FACT (A): China has registered two AI-BOM guidance documents (20263049-Z-469, 20263051-Z-469), still being drafted. The G7 *SBOM for AI – Minimum Elements* (May 2026, A) is non-mandatory and organised in seven clusters. INFERENCE: A crosswalk of the Chinese AI-BOM drafts to the G7 clusters would be a possible low-politics cooperation item, since neither text is binding.
 
 ## 7. Risks
 
@@ -299,9 +314,9 @@ A realistic first step is a technical crosswalk (GB/T 47020 / SJ/T 12097 ↔ Cyc
 
 ## 8. Not verified / open questions
 
-1. GB/T 47020-2026 official text: field list, required depth, any mapping to SPDX/CycloneDX, and serialisation formats. Normative references (GB/T 25069-2022 only, no ISO/IEC 5962) and the informative Annex A rest on a reseller preview (C); the openstd preview is needed to upgrade to A.
+1. GB/T 47020-2026 official text: field list, required depth, any mapping to SPDX/CycloneDX, and serialisation formats. The normative references (GB/T 25069-2022 only, no ISO/IEC 5962) are read in a catalogue field (A-v); the informative Annex A rests on a reseller preview (C). The clause text is needed to upgrade to A.
 2. SJ/T 12097-2026 full text: everything beyond the std.samr metadata rests on one drafter's blog (C). "BOM-SW" is the name csbom.cn gives to NIISDRC's self-developed SBOM format (A, self-description). How it relates to SJ/T 12097 is not verified.
-3. NIISDRC 《软件物料清单构成和要求》: was it published as a T/CQAE group standard, and with what number? The repository file shows "CQAE*****—2024 (送审稿)". ttbz.org.cn sits behind a CAPTCHA.
+3. NIISDRC 《软件物料清单构成和要求》: was it published as a T/CQAE group standard, and with what number? The repository file shows "CQAE*****—2024 (送审稿)"; the 2025 approval draft from uip.cqae.org.cn shows "CQAE*****—2025 (报批稿)" (A, read 7 Dec 2026). Both have a blank number. ttbz.org.cn sits behind a CAPTCHA. Also open: whether the 2024 and 2025 texts are identical.
 4. Whether the national SBOM platform (csbom.cn, NIISDRC-operated, launched July 2025) collects SBOMs from companies on a mandatory basis, and on what legal basis. Its sector-supervision view is documented (A, self-description); usage numbers are not.
 5. Whether any binding MIIT, CAC or sectoral rule (CII, finance, energy) requires SBOM delivery. The reported 2026 CAC/MIIT CII software-supply-chain rules are **D (unverified)**.
 6. The exact SBOM wording of GB/T 43698-2024. Its three-level graph is known from CNITSEC (A, see §2.4); the standard text itself was not read.
@@ -329,5 +344,8 @@ A realistic first step is a technical crosswalk (GB/T 47020 / SJ/T 12097 ↔ Cyc
 - **Not found.** Searched (WebSearch en, Commission pages via secondary results) for an Art. 13(24) SBOM implementing act, a draft act or consultation, or a CRA Expert Group SBOM subgroup, as of 4 Dec 2026: nothing found beyond secondary blogs saying none adopted.
 - **Not found.** Searched for the T/CQAE group-standard number of NIISDRC's 软件物料清单构成和要求 (WebSearch zh); ttbz.org.cn file links return a CAPTCHA/HTML page, not attempted further. Still unverified.
 - **Not found.** Searched for approval or publication of companion standards 2025-1696T-SJ (SBOM tool capability) and 2025-1697T-SJ (SBOM implementation guide) in MIIT 2026 announcements (Nos. 18, 22, 29, 30 via search results): no entry found; MIIT No. 18 annex is a scanned PDF and was not OCR-checked.
-- **Not found.** Searched for a new BSI TR-03183-2 version in 2026: none found; v2.1.0 remains the latest seen. NIISDRC's own site cics-cert.org.cn returned 504 (direct and via residential tunnel), so the NIISDRC press release on the 链图 platform was not read.
+- **Not found.** Searched for a new BSI TR-03183-2 version in 2026: none found; v2.1.0 remains the latest seen.
 - **Not found.** Searched for TC260/TC28 consultation drafts of the AI BOM data format (20263049-Z-469) and implementation guide (20263051-Z-469): only the std.samr registration ('正在起草') appears in search results; no draft text found.
+
+### 2026-12-07 (review of llm-panel round 2)
+- Reviewed changes in the text above: the third Chinese text is now read as a 2025 CQAE approval draft (§2.3); the 链图 launch is read in NIISDRC's own release and the "under MIIT" wording is removed (§2.3, Summary); the GB/T 47020 cited-standards field is read in a catalogue record (A-v, §2.1); the G7 SBOM for AI text is read in the ACN original (A, §1.7); the "Not found" note that cics-cert.org.cn returned 504 (2026-12-04) is deleted, because the host loads from the data centre; PURL and "sharing platform" wording corrected; Art. 13(13) 10-year retention and the C-level 18 Nov date for EN 40000-1-1/-2 added.
