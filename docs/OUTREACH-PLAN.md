@@ -32,7 +32,7 @@ The aim is contributors and cooperation, not audience numbers. The success measu
 
 | Segment | Source | Order of size | Channel notes |
 |---|---|---|---|
-| **A. Italian public administrations** (the *linee di indirizzo* audience) | IndicePA open data of official institutional addresses; enriched data already held by the visibilita-pa project | about 20,000+ bodies | institutional or PEC addresses only; Italian letter; reuse licence of the IPA data to be checked |
+| ~~A. Italian public administrations~~ (excluded by D1, 7 Dec 2026) (the *linee di indirizzo* audience) | IndicePA open data of official institutional addresses; enriched data already held by the visibilita-pa project | about 20,000+ bodies | institutional or PEC addresses only; Italian letter; reuse licence of the IPA data to be checked |
 | B. EU institutions, national and regional OSPOs, ministries, agencies, standards bodies, funders, foundations, universities and research centres, companies in open-source associations | our directory (DIRECTORY-EU: about 400 organisations) plus organisations' own public contact pages | a few thousand after expansion | role addresses (info@, press@, OSPO contact); EN |
 | C. Chinese counterparts (KAIYUANSHE, OpenAtom, universities, local industry bodies) | their public contact pages | hundreds | mainland mail delivery is unreliable and PIPL applies; WeChat or a personal introduction works better; ZH |
 
@@ -81,7 +81,7 @@ Together with the 969 already mapped, the map now holds about **6,800 organisati
 ## 7. Decisions needed from Fabio
 | # | Decision | Recommendation |
 |---|---|---|
-| D1 | Who are the 20,000: segment A only, A + B, other? Which languages? | Start with B (a few hundred, EN) as a pilot to test deliverability and replies, then A in IT |
+| D1 | **Decided 7 Dec 2026 by Fabio: bridge organisations only (B, C and the expansion segments); the Italian public administrations (A) are out.** Languages still open. | Pilot with B in EN (a few hundred), then widen |
 | D2 | Legal check by an Italian lawyer or DPO before any send; who pays and who is named as controller | Yes, before the pilot |
 | D3 | Sender identity (association or person), sending provider, and subdomain name | EU-hosted provider on a separate subdomain |
 | D4 | Who signs the letters and the report | Fabio, in his own name |
@@ -95,4 +95,5 @@ Together with the 969 already mapped, the map now holds about **6,800 organisati
 4. **Ramp** as in §5, with a weekly note in this file: sent, delivered, bounced, replies by type, complaints, new contributors.
 
 ## Changelog
+- 2026-12-07: D1 decided: bridge organisations only, no Italian public administrations. The 20,000 target now depends on more expansion passes and contact enrichment; if the real count is lower, we send fewer, not widen the audience.
 - 2026-12-07: first version.
