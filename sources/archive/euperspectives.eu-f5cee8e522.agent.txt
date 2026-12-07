@@ -1,0 +1,136 @@
+
+Can open source free Europe from Big Tech? Brussels is betting 2 billion on it
+ Monday - December 07 2026
+Competitiveness
+Digital agenda
+Energy
+Environment
+Population health
+Security
+Updates
+Search
+Competitiveness
+Digital agenda
+Energy
+Environment
+Population health
+Security
+Updates
+Contact us
+For advertisers
+Follow us
+Can open source free Europe from Big Tech? Brussels is betting 2 billion on it
+28. 06. 2026
+Digital agenda
+Brussels wants open source to help cut Europe’s reliance on Big Tech. Photo: Unsplash
+Linux powers data centres, Firefox is used by millions of people and WordPress underpins a large share of the internet — open source is no longer a mere alternative. Yet the EU still sends hundreds of billions of euros to foreign providers of such software and services. Brussels now wants to reverse that trend and make open source a cornerstone of Europe’s digital independence.
+As part of its new 
+Tech Sovereignty Package
+, Brussels argues that reducing Europe’s dependence on foreign technology companies requires investing on open source. “It is time we harness what we have in Europe to give us control over our digital future. This is the objective EU Open Source Strategy aims to do. And in doing so, it will strengthen the autonomy of users, companies and public administrations,” the European Commission’s Vice-President Henna Virkkunen 
+said
+ when presenting the package.  
+The Commission will invest €2bn over seven years for the open-source strategy. Europe is already home to more than three million open source contributors and around 500 companies built around open source technologies. Yet every year the EU spends around €264 bn on proprietary digital products and services supplied from outside Europe.
+More than free software
+Open source software makes its source code publicly available so anyone can inspect, modify and improve it. Unlike proprietary software, whose code is controlled by a single company, open source can be reused, adapted and independently audited for security. Firefox, LibreOffice and WordPress are some of the examples of open source projects. Also Commission initiatives such as the European Digital Identity Wallet and the Age Verification App are built on open source foundations.
+You might be interested
+ No dependence on others for tech that keeps our hospitals running: EU’s path towards sovereignty
+For public administrations, this type of models means greater flexibility. Authorities can adapt software to their own needs, collaborate with other governments, share development costs and avoid vendor lock-in. Instead of paying repeatedly for similar proprietary systems, public bodies could reuse software financed with taxpayers’ money.
+Yet despite underpinning much of the world’s digital infrastructure, open source has rarely been at the centre of European industrial policy. “For decades, open source software has had to fight for legitimacy”, 
+writes
+ OpenForum Europe. It was often regarded as “too fragile for enterprise use” or “too exposed for security-conscious institutions”. “As an outcome, open source was seen as an alternative, not a foundation.”
+Open source first Procurement
+The 
+strategy
+ proposes an “open source first” principle for cloud and AI procurement. The goal is encouraging governments to assess open source alternatives. It is accompanied by another principle: “public money, public code.” Software developed with public funding should be published so that other public administrations can reuse it instead of paying to develop similar systems from scratch. The Commission will also publish procurement guidelines to help contracting authorities evaluate open source solutions and lower barriers for European providers competing with established multinational vendors.
+The Free Software Foundation Europe 
+welcomed
+ the proposal but warned that principles alone are not enough. Johannes Näder, the organisation’s Senior Policy Project Manager, said the procurement reform would be “a test. “‘Public Money? Public Code!’ must become a mandatory requirement for public tendering. Redirecting even half of Europe’s €264 billion in IT spending from proprietary lock-in to Free Software would boost European tech sovereignty.”
+Funding the software 
+Around €800m has already been allocated to open source projects under the current Multiannual Financial Framework, but Brussels says the funding has lacked long-term strategy. To address this, the Commission proposes an Open Source Maintenance Instrument. It also wants Europe to develop the capacity to fork critical open source projects if governance or security concerns arise.
+OpenForum Europe describes the strategy as “the most serious institutional commitment to open source that European policy has produced”, arguing that it finally recognises open source as strategic infrastructure rather than simply another innovation programme.
+Welcome, but under test
+Some MEPs believe the Commission still needs to go further. “I also regret the lack of ambitious Open Source proposals. Let us remember that Linux powers our data centers. But relying on Open Source technologies whose governance and contributions are dominated by American or Chinese entities is not sovereignty. I call on the Commission to propose additional measures to support European contributions to Open Source technologies”, 
+said
+ Renew MEP Christophe Grudler.
+EDRi, together with Access Now and Vrijschrift.org, 
+contributed
+ to the Commission’s consultation. For the organisaions free and open source is “not a niche technical choice, but a strategic foundation for Europe’s resilience, competitiveness and democratic autonomy”. The organisations warn that Europe’s continued dependence on platforms controlled by a handful of mostly US-based companies weakens public sector autonomy, creates vendor lock-in and exposes governments to foreign legal regimes. For them, if public money pays for software, the public sector should be able to reuse it.
+More than 1600 contributions from developers, foundations, businesses and public administrations shaped the strategy through the Commission’s consultation process. The Open Source Strategy does not itself create binding obligations. Much of its success will depend on how governments implement it.
+Joana Soares
+Share
+European Commission
+European Parliament
+European Union
+Open Source
+public procurement
+Tech Sovereignty Package
+You might be interested
+ ‘I’m frustrated’: EU’s plan to boost startups hits political wall, lawmakers warn
+ Ukraine peace talks in Washington bring optimism but no details
+ €55bn price tag on Ukraine support: EU interest bill could outgrow the new loan itself
+ EU’s AI crackdown is here: Nudifier apps banned, content labelling kicks in
+ Brussels tobacco regulation stalls amidst controversy
+ After failed summit, can EU leaders agree on €1.78tn budget by Christmas?
+ Game over for Temu’s sales tactics? Brussels pushes a reset
+ Superbug infections up 72%: Can Europe’s new pharma reward turn the tide?
+ Outspend and outproduce Russia, Kubilius exhorts business summit
+ Extreme weather cost EU €270bn in five years. And 2026 is not over
+Contact us
+ info@euperspectives.eu
+For advertisers
+ ads@euperspectives.eu
+ Editorial team
+Follow us
+ Mission Statement
+ Careers
+ Q&A
+ Editorial Principles
+ Contacts
+EU Perspectives, along with the news portals Ekonomický deník, Zdravotnický deník, and Česká justice, is published by Media Network s.r.o., Revoluční 1082/8, 11000 Praha 1, registered under file number 216663 C at the Municipal Court in Prague, The Czech Republic.
+Cookies policy
+ | 
+Privacy policy
+Publishing house
+Online titles
+EU Perspectives, along with the news portals Ekonomický deník, Zdravotnický deník, and Česká justice, is published by Media Network s.r.o., Revoluční 1082/8, 11000 Praha 1, registered under file number 216663 C at the Municipal Court in Prague, The Czech Republic.
+Cookies policy
+ | 
+Privacy policy
+Manage your privacy
+To provide the best experiences, we and our partners use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us and our partners to process personal data such as browsing behavior or unique IDs on this site and show (non-) personalized ads. Not consenting or withdrawing consent, may adversely affect certain features and functions.
+Click below to consent to the above or make granular choices. Your choices will be applied to this site only. You can change your settings at any time, including withdrawing your consent, by using the toggles on the Cookie Policy, or by clicking on the manage consent button at the bottom of the screen.
+Functional
+Functional
+ Always active 
+The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
+Preferences
+Preferences
+The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
+Statistics
+Statistics
+The technical storage or access that is used exclusively for statistical purposes.
+The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
+Marketing
+Marketing
+The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
+Statistics
+Marketing
+Features
+Always active
+Special features
+Special purposes
+Always active
+Manage options
+Manage services
+Manage {vendor_count} vendors
+Read more about these purposes
+Accept
+Deny
+Manage options
+Save preferences
+Manage options
+{title}
+{title}
+{title}
+Manage consent
+

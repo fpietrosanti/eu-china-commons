@@ -1,0 +1,355 @@
+
+Prototypefund - We fund open source projects | Prototype Fund
+Toggle menu
+de
+en
+Search
+ Projects
+ All Projects
+ Classes
+ GitHub
+ Application & Funding
+ Overview
+ Details
+ Jury
+ FAQ
+ Knowledge
+ Trend Research
+ Publications
+ Knowledge Base
+ About us
+ Mission
+ Team
+ Evaluation
+ Press
+ News
+ Blog
+ Newsletter
+ Events
+ All Projects
+ Classes
+ GitHub
+ Overview
+ Details
+ Jury
+ FAQ
+ Trend Research
+ Publications
+ Knowledge Base
+ Mission
+ Team
+ Evaluation
+ Press
+ Blog
+ Newsletter
+ Events
+de
+en
+Search
+ FAQ
+We want to share our experiences and support you in managing your projects and plans in the best possible way. Here you will find all the questions we have been asked frequently.
+Your question is not included in the selection?
+Send us an email!
+Basics
+ 01
+ What does the Prototype Fund offer?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Financial support that replaces or supplements your salary:
+for individuals of up to €47,500 for six months or €79,167 for ten months
+for small teams (max. of four people) of up to €95,000 for six months or €158,000 for ten months
+Support through consulting and coaching, e.g. in the areas of user-centered design, project management, security, founding, licenses
+Exposure for your project through our channels
+A network consisting of other grantees and alumni, other sponsors, potential partners and other contacts
+ 02
+ Which key topics are supported?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+“
+Innovation
+” and “
+Up and Coming
+” Funding Tracks
+Data security
+:
+These are tools that focus on protecting sensitive data from loss, unauthorized access or manipulation. For example, this could be simpler or more secure access to VPN encryption, a tool for software testing or another application that implements security by design.
+Software infrastructure
+:
+Software infrastructure refers to the tools, e.g. code libraries or standardized implementations of protocols, that are necessary for developers to write programs for users and make them usable. Corresponding software projects are therefore generally not aimed at end users but at programmers. The same infrastructure elements are often used for a wide variety of cases. These versatile modules can be exchanged, reused and developed via code repositories. They form the foundation of all the applications we use every day.
+“
+Resilience
+” Funding Track
+The focus of this funding track is on free and open-source alternatives to Big Tech and its centralized ecosystems, which empower communities to use software in a self-determined and customized manner, building on decentralized approaches wherever possible. The goal is to strengthen existing, resilient, sustainable, sovereign, and data-efficient technologies. This could involve expanding the Nextcloud ecosystem or OpenStreetMap with key features, creating a decentralized service that integrates into the Fediverse, or integrating other new building blocks into an existing, open ecosystem. The level of innovation in the project idea is secondary.
+ 03
+ What is the timeline?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The submission period runs from October 1 through November 30. We will let you know whether the jury has recommended your project for funding within two to three months of the submission deadline. 
+We ask that you refrain from making inquiries about the status of applications before the end of February.
+We will invite all selected projects, or one person per team, to a consultation hour on the formal application via video call. There you will receive support in preparing the formal application, which will then be submitted to the Federal Ministry of Research, Technology and Space which will make the final decision on funding. Due to necessary processing times, the final funding decision from the ministry may not arrive until the start of the funding period in exceptional cases. Please bear this in mind if, for example, you want to arrange changes to working hours with employers.
+ 04
+ Why are only Open Source Software projects being funded?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+We are convinced that ideas that are shared offer new starting points for projects and collaborations. We want to ensure that funded projects can continue to be developed in the future.
+ 05
+ Where do I find the funding guideline?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Here
+ you can find the guideline *Software Sprint - Funding for Open Source Developers* from the BMFTR (then BMBF) dated November 15, 2024.
+See announcement
+Application
+ 01
+ How does the application process work?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The application period runs from October 1 to November 30. When the application period begins, you’ll find the link to the application platform here on the website. Answer all the questions on our application platform and then select “submit for review.” You’ll then receive an automated email to set a password for the application platform.
+If you need assistance or something isn’t working properly, you can reach us here: info@prototypefund.de. Please let us know as soon as possible if you encounter any errors or problems with the application platform.
+Our 
+application guide
+ walks you through the application questions step by step.
+The funding period begins on June 1 of the following year. Example: For the funding period starting June 1, 2027, you can apply from October 1 through November 30, 2026.
+We will not accept applications outside of the official application periods.
+ 02
+ Who can apply?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+You are an individual developer or part of a team of no more than four people.
+Your idea is a software project.
+You are of legal age.
+- “Up and Coming” Funding Track: ...and no older than 25 OR are pursuing a bachelor’s or master’s degree OR are enrolled in a (specialized) computer science apprenticeship*
+As individual developers, you must be residents of Germany, self-employed**, or freelancers, and pay your taxes here.
+For teams, your GbR must be based in Germany; individual team members may reside in other countries (up to one-third of the team, i.e., one person in a team of three or four).
+The official language is German. Almost everything can also be done in English, but the formal application and some other documents must be submitted in German. Feel free to seek assistance with this!
+Applications from companies, associations or other organisations are not permitted.
+* If you’re applying as a team, at least three out of four team members must meet this criterion. The person who does not meet this criterion can be involved as a mentor for up to 10% of the project hours.
+** or have been granted (pro-rata) time off from your employer for the duration of the project. This means you can continue to be employed part-time. 
+ 03
+ Can companies, institutions or other organizations apply?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+No. Teams must join together as a GbR to receive funding.
+ 04
+ How cumbersome is the application process?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Not at all. Using the application form, you can briefly and clearly describe to the jury what you would like to implement: in concise texts that explain the core of your idea, describe the effort involved in the project ( is a team needed?) and make clear the connection to our funded focus areas.
+If your project is selected by the jury, you will then have to submit a somewhat more extensive formal application in accordance with the 
+BMFTR’s funding guideline
+. We will help you with the application and organize a joint application workshop for this purpose.
+ 05
+ Can I also apply with an existing project?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Yes, but the project for the Prototype Fund should be clearly distinguishable within the overall project and make an independent or innovative contribution—for example, if you plan to expand or supplement your project with a new module. In any case, it must be clearly evident what will be developed during the funding period. In the Resilience funding track, the focus is less on the need to develop new, innovative modules. New components do not necessarily have to be innovative; rather, they should serve to improve the project as a whole. The funding is also intended to help bring the project into use and raise awareness of it.
+ 06
+ Can I apply with several project ideas at the same time?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Yes.
+ 07
+ Can I resubmit a project that was previously rejected?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Yes.
+ 08
+ Can I apply in English?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Yes, applications will be accepted in German or English. Please note that the official language of the program is German. While most communication may take place in English, some forms must be completed in German.
+ 09
+ Can I use AI to write my application?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The Prototype Fund supports people in bringing their own ideas to life. We have no interest in ideas conceived by machines and ask that you refrain from submitting them.
+However, if you have a good idea, a clear plan for its implementation (strategy, milestones, etc.) and would like to use AI tools to improve your application or, for example, to translate it, you are welcome to do so.
+That does not mean, however, that we expect all applications to the Prototype Fund to be linguistically perfected using AI tools. An application containing a few errors is no less likely to receive funding, provided the text and the idea described therein are fundamentally understandable.
+Selection
+ 01
+ Who evaluates my idea?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The BMFTR’s funding decision is based on a recommendation from our jury. The jury supports us with its knowledge and experience in the areas of IT security, infrastructure, software building blocks and Open Source. The jury evaluates the numerous submissions in terms of their prospects of success, meaningfulness and added value for society.
+The jury proposes up to 50 projects per class for funding.
+ 02
+ Will I receive feedback if my idea is not funded?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+After the jury meeting and the release by the BMFTR, acceptances and rejections will be sent to the applicants. If you have any questions about the reasons for rejection, you can always ask for feedback at 
+info@prototypefund.de
+.
+Please understand that we cannot proactively send feedback to all applicants, provide notes from the jury, or give more specific information than general statements about the reasons for rejection
+ 03
+ If the jury selects my project, how does the formal application process work?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+If your project is selected by the jury, you will then have to submit a formal application in accordance with the 
+BMFTR’s funding guideline
+. We will support you in this process in the formal application workshop and help you complete the formalities. If the jury has imposed conditions on your project idea, these will be incorporated. In addition, further documents must be submitted. The BMBF will use this application to decide whether a project will receive funding.
+Here is a checklist of the documents to be submitted for project approval:
+For all:
+Project description (essentially consists of the initial application),
+de-minimis declaration (you will receive a template from us),
+a bank statement (at least the balance of your own contribution to the scope of the project).
+For teams:
+(Civil-law) partnership (GbR) contract (one person must be authorized to represent the partnership, you will receive a template from us)
+the postal addresses of all GbR members,
+details of the GbR bank account (can also be done after approval),
+GbR tax number/registration with the tax office (can also be done after approval),
+if required, proof of personal securities of the GbR members (SCHUFA information).
+Funding
+ 01
+ How do I calculate the funding sum?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The maximum funding amount of €47,500 for an 
+individual developer
+ in the regular funding phase is calculated based on the total number of working hours of a 
+full-time position for one person
+, i.e. 950 working hours at an hourly rate of €50 for six months.
+The maximum funding amount of €95,000 for 
+teams
+ in the regular funding phase is calculated based on the total number of working hours of 
+two full-time positions
+, i.e. 1,900 working hours at an hourly rate of €50 for six months.
+If the hourly rate is to be higher, the number of hours must be reduced accordingly. You must provide invoices to prove that you have already earned higher hourly wages as a freelance developer. During the Second Stage, the hourly rate is capped at €50.
+During the Second Stage, individual developers can apply for up to €31,667. This equates to approximately 633 hours at an hourly rate of €50. Teams can apply for up to €63,333. This equates to approximately 1,267 hours at an hourly rate of €50.
+Teams of up to four people nominate and price work packages which, when added together, may not exceed the maximum funding amount.
+Important
+: The number of hours specified must be proportionate to the project idea. Think in advance about how much time you will need to invest to implement the proposed prototype. Realistic planning of the scope of the project is also one of the jury's assessment criteria. If you are employed part-time in addition to receiving support from the Prototype Fund, the laws on occupational health and safety also determine the limit on the amount of time you can invest.
+ 02
+ What costs can I claim?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The funding is mainly provided for the working hours on the project as well as a small amount of overhead costs. Personnel costs are calculated based on the hours you work multiplied by your approved hourly rate. Overhead costs are all costs that cannot be directly attributed to individual cost units, such as costs for office supplies. For these costs, you can claim a flat rate of 5% of the personnel costs in the application process.
+The funding amount is always a maximum of 95% of the total project budget, i.e. with a funding amount of €47,500, the total project budget is €50,000. The remaining minimum of 5% is the self-contribution – i.e. the time you invest in the project. You have the option of proving that you can actually contribute this time free of charge by providing evidence of other income (e.g. from an employment relationship or from contracts) or savings.
+ 03
+ What are the payment terms?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Payment is made in installments based on work performed at the beginning of each new quarter.
+Example
+: If funding begins on June 1st, 2025, you can retroactively access the funding amount for the work performed in this quarter at the beginning of the new quarter from July 1st, 2025.
+ 04
+ I am working on my project with a team. What do I need to bear in mind?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Teams must form a 
+Gesellschaft bürgerlichen Rechts (GbR)
+ after being selected by the jury. No other legal form is permitted for teams that receive funding through Prototype Fund.
+The registered office of the GbR (and the place of residence of the managing director) must be located in Germany. No more than one-third of the team members (i.e., one person in a team of three to four people) may be registered as residents outside of Germany. Teams selected for funding by the jury submit the formal application as a civil-law association (GbR). The applicant is always the GbR – all persons who are to receive funding must be united in the GbR: subcontracting to third parties is not permitted. You appoint a project manager or another partner as managing director, who legally represents the GbR externally (and, for example, participates in the application workshop and signs the appilcation).
+We will provide you with a template for setting up a GbR when you submit your application – only then is it necessary to set one up. If you want to be funded as a team, you should also identify the individual components of the project and assign them to the people in the team. Where the total application volume exceeds €90,000, each member of the GbR must submit a current SCHUFA credit report when making the application.
+ 05
+ What else can I expect during the project period?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The Prototype Fund is also a research program: It is important to us to be in active exchange with our projects in order to better understand how developers cooperate, how innovation is created and where we can particularly support you along the way. That’s why there are a couple of obligatory and voluntary exchange formats, and a sustainability evaluation. We ask all projects to take the exchange seriously, because this way we can address problems more quickly and help you if necessary. In addition, the exchange helps us to evaluate the program and make improvements if necessary.
+These are the 
+mandatory dates for the funding recipients
+:
+kick-off workshop (full day in Berlin, all team members, around June 1st)
+scheduled exchanges during the funding period (digital)
+demo day (full day in Berlin, all team members, around December 1st)
+Second Stage final workshop (full day in Berlin, all team members of Second Stage projects, around April 30th).
+ 06
+ What happens at the end of the project period and after?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+At the end of the six-month project period, we invite all grantees to a Demo Day. This day is designed to showcase the prototypes and share the experiences you have had as developers during the funding period. The Demo Day is open to the public, so you can also talk to future users and other interested parties. We will connect you with coaches and other sponsors during the project period. As part of the Prototype Fund network, you will remain closely connected to the program and other participants even after the project period. The project descriptions will also remain available on our website after the end of the funding period.
+After ten months, a semi-public final workshop will be held for the Second Stage participants, with a few invited guests. The focus here is on a detailed presentation of the projects.
+In addition to publishing the code in an Open Source repository at the end of the project, you will create a short and generally understandable project report for the funding agency, which will also be published. Examples from previous years can be found 
+here
+. About a year after the funding, we will also contact you for a sustainability evaluation – a follow-up discussion in which we look forward to learning about further project development.
+ 07
+ Under which license must the software created during the funding period be published?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+The software must be published under an Open Source license. The code must be publicly accessible (e.g. via a public 
+Github
+ or 
+Bitbucket
+ repository). 
+Here
+ is a guide on open source licenses.
+ 08
+ Is Vibe-Coding eligible for funding?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+No. Grant recipients must possess the programming skills necessary to implement the project and are fully responsible for the results. Outsourcing the technological implementation of the project to external parties is and remains prohibited under the Prototype Fund; this also applies to outsourcing the work to machines. Please only apply if you (either individually or as a team officially listed in the application) possess the necessary programming skills for the project idea.
+Within the Prototype Fund, AI may be used as a tool, but it must not replace the work of software developers. If code is generated using AI tools, grantees must carefully review the results.
+Find out more here.
+Second Stage
+ 01
+ Does applying for the Second Stage have any influence on the application for the regular funding phase?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+No. What is important for the regular funding phase is a convincing concept of what you want to implement and are capable of implementing. Qualification for the Second Stage takes place separately from the regular application process. Applying for the Second Stage or not applying for the second stage does neither increase nor decrease your chances of receiving regular funding.
+Only 
+exception
+: In the funding track resilience, work on sustainable usage and on the software prototype takes place in parallel throughout the entire ten months. For this reason, the jury assesses project submissions both from a technical perspective and with regard to ensuring sustainability and a second stage application is mandatory from the outset.
+ 02
+ How does the selection process for the Second Stage work?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+Applicants can (and have to) indicate in their initial application that they wish to develop their project further in the second stage. Three months after the start of the regular funding phase, interested funding projects submit their applications for the second stage. Shortly thereafter, an online presentation takes place in which applicants present their project progress and future plans to a panel consisting of jurors, representatives of the Prototype Fund, and the project management association. Based on the submission, the experience during the first stage of funding and the pitch, the panel decides which maximum of 30 projects will receive Second Stage funding.
+ 03
+ Why does the Second Stage exist?
+Reveal
+Hide
+*]:border-t-0 [&>*]:pt-0">
+There is a problem with technology funding, and FOSS funding in particular: innovations are readily financed, but it often remains unclear what happens next. Few technologies are ready to go into productive operation and become financially self-sustaining after the initial funding.
+We have also seen this with many projects in the Prototype Fund. The idea is good, as is the code, but in six months, the team was unable to build a community, promote the project at conferences, or develop a business model in addition to their technical work. When the funding period ends, many return to paid work, their studies, etc. However, this rarely leaves time to continue developing the (former Prototype Fund) project on the side. The result is that the prototypes often do not gain enough visibility, are not used sufficiently, and no community forms around them to support maintenance or user testing, for example.
+We want to counteract this with the Second Stage funding phase.
+The Prototype Fund is a project of the 
+Open Knowledge Foundation Germany
+, funded by the 
+Federal Ministry of Research, Technology and Space
+.
+ Subscribe to our newsletter
+I agree that the Prototype Fund Infoletter (EN) will be sent to this email address and I know that I can revoke this at any time.
+Sponsored by
+ All Projects
+ Application
+ Funding
+ Jury
+ Mission
+ Press
+ Events
+ GitHub
+ LinkedIn
+ Mastodon
+ YouTube
+Imprint
+Contact
+Privacy Policy
+Code of Conduct
+Except for the Prototype Fund brand and unless otherwise stated, the content of this website is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) with attribution to the Prototype Fund.
+
