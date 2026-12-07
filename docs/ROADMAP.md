@@ -67,7 +67,8 @@ Principle: open source as a *shared, non-rival commons* — collaboration on pub
 - [x] Continuous research: agents revisit every chapter every ~5 days, verified facts published, proposals reviewed (tools/research_loop)
 - [ ] Search visibility and audience measurement (docs/SEARCH-VISIBILITY.md): ✔ sitemaps EN+ZH, real lastmod, IndexNow, visitor stats; Google Search Console and Bing (W1–W2), Baidu/360/Sogou (C2–C3), Chinese summary pages (C4), crawler and AI-bot statistics (decision D1)
 - [ ] Community channels: a Telegram channel/group and a WeChat group, joined by an automatic bridge that keeps each sender's identity, translates EN↔ZH, and announces new members on both sides; join QR codes and Telegram/WeChat banners with a call to contribute on every page; then replicate for BioHackit (docs/COMMUNITY-CHANNELS.md; bridge software options under evaluation)
-- [ ] LLM panel review of all content, sources and translations by DeepSeek, Qwen, GLM, ChatGPT, Gemini and Copilot in the shared Chrome (docs/LLM-PANEL-REVIEW.md) — waiting for logged-in accounts
+- [ ] LLM panel review of all content, sources and translations in the shared Chrome (docs/LLM-PANEL-REVIEW.md): running since 7 Dec 2026 with ChatGPT, Qwen, GLM, Mistral, Gemini and Grok; two interactive rounds done (GPL case law, CRA × SBOM) and a nightly run, one chapter per night (`tools/llm_panel/nightly.sh`); DeepSeek, Kimi and Copilot waiting for logins or credits; prompt improvements tracked in `protocols/llm-panel/IMPROVEMENTS.md` and `data/llm-metrics.tsv`
+- [ ] Report, invitation to contribute and collaborate, and an e-mail programme of at least 20,000 messages at a few hundred a day (docs/OUTREACH-PLAN.md) — planned; waiting for Fabio's decisions D1–D6 (recipients, legal check, sender and provider, signatory, start date)
 - [ ] Hong Kong mirror (EdgeOne Pages, free)
 
 **Phase 2 — First outputs (Jan–Feb 2027)**

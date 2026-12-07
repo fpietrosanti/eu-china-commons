@@ -1,0 +1,7 @@
+# services enabled for the nightly panel (one per line); add deepseek and kimi when Fabio has logged in / credits return
+chatgpt
+zai
+mistral
+qwen
+gemini
+grok

@@ -1,0 +1,79 @@
+# Report, invitation to contribute and e-mail programme: plan
+
+Roadmap item set by Fabio on 7 Dec 2026. Status: **planned; nothing has been sent and no mail account or list has been created.** Sending needs Fabio's explicit go on each of the decisions in §7.
+
+## 1. Goal
+1. A **report** that states what the Observatory has found and what it proposes, in a form that policy people can read in ten minutes.
+2. An **invitation to contribute and collaborate**: to correct and extend the data, to review the chapters, and to study the subject as a direction for guidelines (*linee di indirizzo*) on EU–China cooperation around open source and the digital commons.
+3. **At least 20,000 e-mails** delivering that invitation, a few hundred a day, over about two months.
+
+The aim is contributors and cooperation, not audience numbers. The success measures are in §6.
+
+## 2. The report
+- **Content:** only what the chapters hold at level A or B: the key findings per chapter, a one-page map of who does what on each side, the open questions and the proposals. Model answers (level D) are never in it.
+- **Form:**
+  - a web page `/report` on the site, EN and ZH, with an Italian version if the recipient list is Italian;
+  - a PDF of the same text, with a stable DOI-style URL and a version date;
+  - a one-page summary for the e-mail.
+- **Authorship:** the narrative and the proposals are Fabio's; Claude prepares the evidence base, the figures, the tables and a draft outline, and checks every number against the chapters. The European Guanxi rule applies: no AI-written text where Fabio writes in his own name.
+- **Timing:** after the panel has passed the key chapters (contribution flows, funding, KAIYUANSHE, ASEAN/Russia, GPL, CRA × SBOM), because the report should carry corrected numbers.
+
+## 3. The invitation
+- **Landing page `/join`:** what we ask (corrections with a source; chapter review; data; a short statement from your organisation; a call), how (GitHub issue, contact@eu-china-commons.eu), what we do with what you send, and who we are. No forms, no accounts, no tracking.
+- **The letter:** at most 150 words, one ask, the link to the report and to `/join`, who sends it and why you received it, and a one-click way to stop. Drafts in EN, IT and ZH are written after Fabio chooses the segments (§4), then approved by him word for word.
+- **Honesty rules:** the sender's real name and role; no invented personal connection; no claim of endorsement we do not have; replies go to a person.
+
+## 4. Who gets it: segments and sources
+20,000 is only reachable with public institutional addresses. We use no addresses taken from commit logs, GitHub profiles or social media (their terms and GDPR forbid it) and no bought lists.
+
+| Segment | Source | Order of size | Channel notes |
+|---|---|---|---|
+| **A. Italian public administrations** (the *linee di indirizzo* audience) | IndicePA open data of official institutional addresses; enriched data already held by the visibilita-pa project | about 20,000+ bodies | institutional or PEC addresses only; Italian letter; reuse licence of the IPA data to be checked |
+| B. EU institutions, national and regional OSPOs, ministries, agencies, standards bodies, funders, foundations, universities and research centres, companies in open-source associations | our directory (DIRECTORY-EU: about 400 organisations) plus organisations' own public contact pages | a few thousand after expansion | role addresses (info@, press@, OSPO contact); EN |
+| C. Chinese counterparts (KAIYUANSHE, OpenAtom, universities, local industry bodies) | their public contact pages | hundreds | mainland mail delivery is unreliable and PIPL applies; WeChat or a personal introduction works better; ZH |
+
+Whether the 20,000 means segment A, A + B, or something else is decision D1.
+
+## 5. Legal and technical conditions
+**Legal (to be confirmed by an Italian data-protection lawyer before the first send, decision D2).** These are our working assumptions, not advice.
+- **GDPR.** Institutional and role addresses carry little personal data, but named addresses do. Basis: legitimate interest (Art. 6(1)(f)) with a written balancing note. Information per Art. 14 in every letter (who we are, source of the address, purpose, how to object). Right to object honoured at once.
+- **E-privacy rules on unsolicited e-mail** (Directive 2002/58, Art. 13, and in Italy Art. 130 of the Codice privacy) turn on whether the message is marketing and on whether the recipient is a natural or a legal person. An invitation to a non-commercial study is probably outside "direct marketing", but this is exactly what the lawyer has to confirm for Italy and for any other country we write to.
+- **Public bodies:** writing to a public body's official institutional address on a matter in its field is ordinary; the data-reuse licence of the address list still has to be checked.
+- **China:** PIPL applies to individuals; write only to institutional addresses and keep volumes small.
+- **Records:** a short record of processing, the balancing note and a suppression list (people who objected or bounced), kept hashed.
+
+**Technical.**
+- **Never send from the main domain.** `eu-china-commons.eu` mail runs on Google Workspace (SPF `include:_spf.google.com`), which also holds `contact@` and Fabio's account. A bulk campaign there risks suspension of the whole domain. Use a **separate sending subdomain** (for example `mail.eu-china-commons.eu`) with its own SPF, DKIM, DMARC and reverse DNS.
+- **Sending service (D3):** an EU-hosted provider whose terms allow this kind of message (candidates: Brevo, Mailjet, Scaleway Transactional Email; terms to be read), or our own server (outbound port 25 is blocked at our host by default and a new IP has no reputation). Provider choice is Fabio's.
+- **Rules of the big mailbox providers** (Gmail, Yahoo, Microsoft, in force for bulk senders): SPF + DKIM + DMARC aligned, one-click unsubscribe (RFC 8058 header), complaint rate below 0.3%, no deceptive subject lines.
+- **Warm-up ramp:** week 1: 50 a day; week 2: 100; week 3: 200; week 4: 300; then 400–500 a day. Twenty thousand take about 8–9 weeks. Weekdays only, business hours of the recipient's country, spread over the day.
+- **Stop rules:** pause automatically if the hard-bounce rate exceeds 2% in a day, a complaint arrives, or a provider warns us.
+- **Queue and reporting:** an SQLite queue (recipient, segment, language, state, sent time, result), a daily batch started by a systemd timer, a suppression check before every send, and a daily line in a log. **No tracking pixels and no per-recipient link tracking.** Effects are read from aggregate landing-page counts per segment (GoatCounter, cookieless) and from replies.
+- **Replies:** to a monitored address, triaged by Fabio; a short answer template for each type (question, correction, offer to cooperate, objection, bounce).
+
+## 6. Measures of success
+- Replies with a correction or a source (count and share).
+- Pull requests and issues from outside the team.
+- Organisations that name a contact person or agree to a call.
+- Mentions of the report in guidelines, procurement notes or policy papers.
+- Complaints and objections (target: below 0.1%) and unsubscribes (reported, not hidden).
+- Visits to `/report` and `/join` by segment and country.
+
+## 7. Decisions needed from Fabio
+| # | Decision | Recommendation |
+|---|---|---|
+| D1 | Who are the 20,000: segment A only, A + B, other? Which languages? | Start with B (a few hundred, EN) as a pilot to test deliverability and replies, then A in IT |
+| D2 | Legal check by an Italian lawyer or DPO before any send; who pays and who is named as controller | Yes, before the pilot |
+| D3 | Sender identity (association or person), sending provider, and subdomain name | EU-hosted provider on a separate subdomain |
+| D4 | Who signs the letters and the report | Fabio, in his own name |
+| D5 | Start date and daily cap | After the report is published; cap 500 a day |
+| D6 | Whether to attach the report or only link it | Link only |
+
+## 8. Work plan
+1. **Now (Claude):** the panel keeps checking and correcting the chapters ([LLM-PANEL-REVIEW](LLM-PANEL-REVIEW.md)); this plan is on the roadmap.
+2. **After D1–D3:** the landing page `/join` and the report page, the letter drafts, the segment lists with their licence and source recorded, DNS records for the sending subdomain (SPF, DKIM, DMARC), and the queue tool with a dry-run mode that sends nothing.
+3. **Pilot:** 50 messages to segment B, read every reply, adjust the letter.
+4. **Ramp** as in §5, with a weekly note in this file: sent, delivered, bounced, replies by type, complaints, new contributors.
+
+## Changelog
+- 2026-12-07: first version.
