@@ -24,6 +24,10 @@ The aim is contributors and cooperation, not audience numbers. The success measu
 - **Honesty rules:** the sender's real name and role; no invented personal connection; no claim of endorsement we do not have; replies go to a person.
 
 ## 4. Who gets it: segments and sources
+**What already exists (found 7 Dec 2026).** The outreach groundwork of November: the collaboration map of 969 organisations (`data/stakeholders/collab-map.json`, [COLLAB-MAP](COLLAB-MAP.md)), the directories (442 EU, 259 China), the map of 226 EU–China bridge bodies and 133 prioritised stakeholders ([STAKEHOLDERS](STAKEHOLDERS.md)). They hold official websites and contact pages, almost no e-mail addresses, and are not yet human-validated. Roadmap G3 says: *"tailored, human-sent outreach per segment, never mass email; track responses."* The 20,000-message programme departs from that: it can be reconciled only if every segment gets its own letter, each message is individually addressed and sent at a human pace, and replies are tracked. Fabio to confirm (D1).
+
+**Expansion round (started 7 Dec 2026).** To reach large numbers without buying lists, the map is widened to anyone who cooperates EU–China at any level, from official open data: [EXPANSION-BRIEF](outreach/EXPANSION-BRIEF.md); results in `data/outreach/expansion-2026-12/` (CORDIS joint-project participants, universities and Sino-foreign programmes, chambers and industry, cities and regions and friendship bodies, sovereignty and open-source bodies on both sides).
+
 20,000 is only reachable with public institutional addresses. We use no addresses taken from commit logs, GitHub profiles or social media (their terms and GDPR forbid it) and no bought lists.
 
 | Segment | Source | Order of size | Channel notes |
