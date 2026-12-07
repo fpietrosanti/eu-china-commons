@@ -1,0 +1,455 @@
+           Council of the
+           European Union
+                                                        Brussels, 4 December 2026
+                                                        (OR. en)
+
+
+                                                        16891/26
+        Interinstitutional File:
+           2026/0138 (COD)
+
+                                                        TELECOM 634
+                                                        CYBER 515
+                                                        COMPET 1506
+                                                        MI 1344
+                                                        IA 355
+                                                        CODEC 2398
+
+COVER NOTE
+From:                  European Committee of the Regions
+To:                    General Secretariat of the Council
+Subject:               Proposal for a Regulation of the European Parliament and of the
+                       Council establishing a framework of measures for strengthening
+                       Europe’s cloud and AI ecosystem (Cloud and AI Development Act)
+                       - Opinion of the European Committee of the Regions (CoR)
+
+
+Delegations will find attached the opinion adopted by the European Committee of the Regions on
+the above-mentioned proposal.
+
+Other language versions, if needed, can be found on:
+
+Cloud and AI Development Act | European Committee of the Regions
+
+
+                                       __________________
+
+
+
+
+16891/26
+                                            TREE.2.B                                        EN
+                                                                             ECON-VIII/020
+                       174th plenary session, 2-3 December 2026
+
+
+                                    DRAFT OPINION
+
+                            Cloud and AI Development Act
+
+
+                                         _____________
+
+                               Rapporteur: René JANSEN (NL/EA)
+                             Alderman of the Municipality of Dongen
+                                         _____________
+
+
+
+
+ Deadline for tabling amendments:
+
+ 15:00 (Brussels time) on 17 November 2026. Amendments must be submitted using the online tool for
+ tabling amendments (available through the Members’ Portal at https://memportal.cor.europa.eu/).
+
+ Number of signatures required: 6
+
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 1/12
+                                                                                                     EN
+Reference document:
+
+Proposal for a Regulation of the European Parliament and of the Council establishing a framework of
+measures for strengthening Europe’s cloud and AI ecosystem (Cloud and AI Development Act) –
+COM(2026) 502 final – 2026/0138(COD)
+
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 2/12
+     Draft opinion of the European Committee of the Regions – Cloud and AI Development Act
+
+I.     RECOMMENDATIONS FOR AMENDMENTS
+
+                                            Amendment 1
+                                             Recital 67
+
+   Text proposed by the European Commission                             CoR amendment
+ (67) […] For this purpose, contracting authorities    (67) […] For this purpose, contracting authorities
+ could consider a maximum weighting of 15 out of       could consider a maximum weighting of 40 out of
+ 120 points to be allocated to European added value    120 points to be allocated to European added value
+ within the overall evaluation methodology,            within the overall evaluation methodology,
+ ensuring that it remains proportionate and            ensuring that it remains proportionate and
+ subordinate to the core contract award criteria.      subordinate to the core contract award criteria.
+
+                                                  Reason
+ Recital 67 points to 15 out of 120 points for European added value, a weight at which the criterion rarely
+ changes a tender’s outcome. The EESC proposes 40 out of 120, still subordinate to the technical and
+ financial criteria; the Committee follows that proposal, with the verifiable evidence and common
+ indicators it proposes for Article 32.
+
+                                             Amendment 2
+                         Article 10(1), point (b) and new second subparagraph
+
+    Text proposed by the European Commission                            CoR amendment
+ […]                                                   […]
+ (b) the available and future power grid capacity      (b) the available and future power grid capacity
+ and the possibility and conditions for on-site        and the possibility and conditions for on-site
+ storage and clean energy generation;                  storage and clean energy generation and for
+ […]                                                   demand-side flexibility;
+                                                       […]
+                                                       By way of derogation from the first
+                                                       subparagraph, Member States shall designate an
+                                                       acceleration zone only where the relevant
+                                                       transmission or distribution system operator has
+                                                       confirmed, in accordance with paragraph 2a, a
+                                                       path to grid connection for the capacity envisaged
+                                                       in the zone, specifying the capacity, the expected
+                                                       connection date and the applicable conditions.
+                                                       Member States shall request that confirmation by
+                                                       [P.O. insert the date of entry into force of this
+                                                       Regulation plus one month]. Where the
+                                                       confirmation has not been given by the date
+                                                       referred to in the first subparagraph, the Member
+                                                       State shall designate the acceleration zone within
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 3/12
+                                                       six months of the confirmation. Where a path to
+                                                       grid connection is declined for the zone
+                                                       envisaged, the Member State shall, by [P.O. insert
+                                                       the date of entry into force of this Regulation plus
+                                                       18 months], designate an acceleration zone for
+                                                       which such a path has been confirmed, or notify
+                                                       the Commission of the reasons why no such zone
+                                                       can be designated.
+
+                                                 Reason
+ Grid connection, not the permit, is the binding constraint: the supporting study puts it at five to seven
+ years. A zone without a confirmed connection path asks LRAs to permit projects with no connection
+ date. The change makes a confirmed path a designation condition, with a fallback where a path is
+ declined, without regulating grid access.
+
+                                            Amendment 3
+                                  Article 10(1), new points (i) and (j)
+
+   Text proposed by the European Commission                              CoR amendment
+                                                       (i) the contribution of the zone, alone or with
+                                                       other zones or sites within the Member State, to
+                                                       the continuity of essential public services in the
+                                                       event of the failure or unavailability of a single
+                                                       site, including through the deployment of data
+                                                       centre capacity in a distributed configuration
+                                                       with smaller facilities located close to the users of
+                                                       the services;
+                                                       (j) the availability of water for the cooling needs
+                                                       of the capacity envisaged, and the effects of that
+                                                       capacity on drinking water supply, groundwater
+                                                       and the water needs of other users in the area,
+                                                       assessed at the level of the river basin and taking
+                                                       into account seasonal variation.
+
+                                                   Reason
+ Article 10(1) concerns the site and its infrastructure, not the distribution of capacity, the continuity of
+ services or water. Point (i) lets Member States include a distributed configuration with smaller facilities
+ close to users. Point (j) makes water availability and the effects on other users an aspect of designation.
+
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 4/12
+                                             Amendment 4
+                                              Article 10(4)
+
+   Text proposed by the European Commission                                CoR amendment
+ When designating acceleration zones, Member             When designating acceleration zones, Member
+ States shall ensure the involvement of and              States shall ensure the involvement of and
+ coordination among all relevant national, regional      coordination among all relevant national, regional
+ and local authorities and entities, including           and local authorities and entities from the earliest
+ operators as defined in Article 2, point (29), of       stage of the designation process and before any
+ Directive (EU) 2018/1972 of the European                draft designation is published, including the
+ Parliament and of the Council, transmission             regional and local authorities of neighbouring
+ system operators as defined in Article 2, point (35),   areas likely to be affected, the authorities and
+ of Directive (EU) 2019/944 and distribution             undertakings responsible for water supply and
+ system operators as defined in Article 2, point (29),   water management, the operators of district
+ of Directive (EU) 2019/944.                             heating networks, operators as defined in Article
+                                                         2, point (29), of Directive (EU) 2018/1972 of the
+                                                         European Parliament and of the Council,
+                                                         transmission system operators as defined in Article
+                                                         2, point (35), of Directive (EU) 2019/944 and
+                                                         distribution system operators as defined in Article
+                                                         2, point (29), of Directive (EU) 2019/944. Member
+                                                         States shall make the draft designation available
+                                                         to the authorities and entities referred to in the
+                                                         first subparagraph. The regional and local
+                                                         authorities concerned, including those of
+                                                         neighbouring areas, shall be given the
+                                                         opportunity to submit a reasoned opinion on the
+                                                         draft designation, which the Member State shall
+                                                         take into account and address in its decision.
+
+                                                   Reason
+ Article 10(4) provides for involvement but not for its timing or weight, and does not name adjacent
+ areas, authorities responsible for water nor operators of heating networks. The amendment brings them
+ in from the earliest stage, before any draft designation is published, so that water, grid and neighbouring
+ areas can still shape the designation.
+
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 5/12
+                                            Amendment 5
+                                             Article 15
+
+   Text proposed by the European Commission                             CoR amendment
+ 1. For the purpose of monitoring progress in the      1. For the purpose of monitoring progress in the
+ achievement of the objectives of Decision (EU)        achievement of the objectives of Decision (EU)
+ 2022/2481, the Commission shall identify and          2022/2481, the Commission shall identify and
+ monitor:                                              monitor at NUTS 2 level where data allow:
+ (a) the compute capacity available in the Union,      (a) the operational compute capacity available in
+ including edge computing capacity;                    the Union, including edge computing capacity,
+ (b) the volume of demand for data centre capacity     reported separately from the project pipeline,
+ (c) the size of the capacity gap and underserved      with pipeline projects classified by the most
+ areas that could be identified by the Commission,     advanced stage reached, whether announced,
+ in cooperation with the Member States, and            permitted or under construction, and with
+ subsequently used as acceleration zones for the       contractual commitments identified separately
+ deployment of data centre capacity.                   from the development stage; both operational
+                                                       capacity and the project pipeline shall be
+                                                       distinguished by use for the training of AI
+                                                       models, for inference, and for conventional
+                                                       hosting and storage;
+                                                       (b) the volume of demand for data centre capacity;
+                                                       (c) the size of the capacity gap and underserved
+                                                       areas that could be identified by the Commission,
+                                                       in cooperation with the Member States, and
+                                                       subsequently used as acceleration zones for the
+                                                       deployment of data centre capacity;
+                                                       (d) the territorial effects of data centre
+                                                       deployment, including on the electricity grid,
+                                                       water, land use and the administrative capacity of
+                                                       regional and local authorities.
+                                                       2. The reference year against which progress in
+                                                       expanding data centre capacity is measured shall
+                                                       be the year in which this Regulation enters into
+                                                       force. The Commission shall specify the baseline
+                                                       for that year and shall publish the results of the
+                                                       monitoring referred to in paragraph 1, while
+                                                       respecting commercial confidentiality.
+
+                                                   Reason
+ Article 15 monitors capacity as a single figure and the proposal sets no reference year for the objective
+ of tripling capacity. The change separates operational capacity, pipeline and contractual commitments,
+ distinguishes uses, adds the territorial effects on grid, water, land use and administrative capacity, and
+ fixes the reference year .
+
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 6/12
+                                            Amendment 6
+                                     Article 29, new paragraph 1a
+
+   Text proposed by the European Commission                             CoR amendment
+                                                       1a. Without prejudice to the protection of
+                                                       classified information, where a risk assessment
+                                                       carried out by a Member State concerns public
+                                                       sector activities delivered by local or regional
+                                                       authorities, including the processing of data
+                                                       relating to their residents, or cloud computing
+                                                       services procured by those authorities, the
+                                                       Member State shall ensure the timely
+                                                       involvement of the local and regional authorities
+                                                       concerned,       including     through      their
+                                                       representative associations, in the preparation,
+                                                       review and updating of that risk assessment.
+                                                       Before determining the Union assurance level for
+                                                       the activities concerned, the Member State shall
+                                                       take into account the views of the authorities
+                                                       concerned and shall state its reasons where it
+                                                       departs from them.
+
+                                                   Reason
+ Article 29 places the risk assessment with Member States and Union entities alone, while Article 30
+ binds LRAs to its outcome; a digital failure in their services is felt first at their level. The amendment
+ gives them a role in the assessment that sets their assurance level, with reasons where the Member State
+ departs from their views.
+
+                                            Amendment 7
+                                             Article 29(6)
+
+   Text proposed by the European Commission                            CoR amendment
+ Where the risk assessment requires the migration      Where the risk assessment requires the migration
+ to another cloud computing service, the Member        to another cloud computing service, the Member
+ State or Union entity shall migrate within a          State or Union entity shall migrate within a
+ reasonable transition period that shall not exceed    reasonable transition period that shall not exceed
+ 12 months, taking into account technical              12 months, taking into account technical
+ feasibility, continuity of service and data           feasibility, continuity of service and data
+ portability requirements applicable to such           portability requirements applicable to such
+ migration.                                            migration. That period shall not start to run
+                                                       before the implementing acts referred to in
+                                                       paragraph 3 have been adopted and at least one
+                                                       cloud computing service recognised at the
+                                                       required Union assurance level is registered in
+                                                       the central repository referred to in Article 22.
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 7/12
+                                                       Where a public sector body cannot complete the
+                                                       migration within the period referred to in the first
+                                                       subparagraph, it shall, before that period expires,
+                                                       notify the authority designated by the Member
+                                                       State or, for Union entities, the Commission, and
+                                                       submit a migration plan setting out the steps to be
+                                                       taken, the measures to ensure continuity of
+                                                       service and the date by which the migration will
+                                                       be completed. That authority or the Commission
+                                                       may extend the period by the time needed to carry
+                                                       out that plan, and by no more than twelve
+                                                       months.
+                                                       This paragraph shall apply without prejudice to
+                                                       Article 30(4). Where a contracting authority has
+                                                       decided under Article 30(4) not to procure
+                                                       recognised cloud computing services for the
+                                                       activities concerned, the period referred to in the
+                                                       first subparagraph shall be suspended for as long
+                                                       as that decision applies, and the contracting
+                                                       authority shall submit a migration plan in
+                                                       accordance with the second subparagraph.
+
+                                                Reason
+ Article 29(6) lets the twelve-month migration period run before all the details are defined, although no
+ authority can plan a migration before it knows which level applies and which services are on offer. The
+ amendment starts the period when the necessary tools are in place, allows exceptional extensions and
+ suspensions.
+
+II.   POLICY RECOMMENDATIONS
+
+THE EUROPEAN COMMITTEE OF THE REGIONS (CoR)
+
+1.    supports the ambition of the Cloud and AI Development Act to expand cloud and AI capacity and
+      to reduce dependence on non-EU providers, provided that it remains tied to public value and to
+      what can actually be delivered; recalls that local and regional authorities buy these services and
+      issue the permits, and carry the consequences in their budgets and on their territory, and must
+      therefore have a say in the choices the proposal entails;
+
+2.    considers that a Union assurance level or a European establishment does not by itself protect a
+      public authority against unwanted access to its data, the disruption of a service by a decision taken
+      in a third country, or dependency in the software supply chain; calls for verifiable requirements
+      on control, complemented by a European added value criterion that carries real weight in the
+      award and can be verified by every contracting authority, for a formal role for local and regional
+      authorities in the national risk assessments that bind them, and for shared expertise so that no
+      municipality assesses control structures alone;
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 8/12
+3.   welcomes the EuroCloud Federation and joint procurement by the Commission as instruments
+     that pool demand and expertise, provided that the European added value criterion in procurement
+     carries weight in the award and is testable in practice, that participation is open to authorities of
+     all sizes and to existing public research computing infrastructures, and that arrangements on
+     control, cost and responsibility are settled before an authority commits; insists on open standards,
+     open source where justified, portability and a tested exit option, so that the framework does not
+     replace one dependency with another, including dependency on European providers;
+
+4.   asks that the objective of tripling data centre capacity be measured from the year in which the
+     Regulation enters into force, with a published baseline for that year, and that the Commission
+     publish its evidence base, since the same industry projection to 2031 yields a factor of three from
+     2024 and of 2.3 from 2026; asks that suitable existing capacity be used where feasible, that
+     additional capacity be developed where need is demonstrated, and that the feasibility of a
+     utilisation indicator be examined through the existing rating scheme rather than through new
+     obligations for operators;
+
+5.   warns that shortening the permit-granting procedure does not shorten the time before a data centre
+     operates where the grid connection, which stakeholders in the Commission’s supporting study put
+     at five to seven years, is the binding constraint; stresses that the preparatory work and the political
+     costs then fall on municipalities and regions first; insists that acceleration go together with
+     participation and an integrated spatial assessment, and that benefits for host communities and who
+     bears their costs be made explicit, with any compensation tied to concrete and funded measures;
+     notes that Member States that include small modular reactors or other low-carbon sources in their
+     energy mix can, with the regions concerned, pair them with data centres as anchor clients,
+     provided that municipalities and regions are involved before sites are proposed and the water
+     needs of both are assessed;
+
+6.   proposes, for the continuity of essential services, that acceleration zones and strategic projects
+     also allow a distributed configuration, a hub for the training of models and smaller facilities close
+     to the users of the services, without any new competence;
+
+7.   welcomes the Centres for AI and the Grand Challenge on public sector AI; asks that municipalities
+     and regions be involved in commissioning, that regional competence centres with universities can
+     act as partners of the Centres, that applications be chosen on demonstrable quality, public value,
+     fundamental rights and total cost and remain under human direction, and that the Centres develop
+     a common basis for comparing AI applications on public sector tasks, which the available
+     evidence does not provide; asks that the Cloud and AI Leadership Initiatives also develop
+     photonic technologies that reduce the energy needed to move data, where the Union holds strong
+     positions, in coordination with the Chips for Europe Initiative 2.0;
+
+8.   asks that the timelines of the Regulation be aligned with the capacity of the authorities that must
+     implement them, that methodologies, templates and guidance be available before obligations start
+     to run, and that smaller municipalities and regions receive targeted financial, technical and
+     administrative support, including realistic migration paths whose cost is not left to local budgets
+     alone and shared facilities run by regions for neighbouring regions; asks that single information
+     points add no burden for municipalities; regrets that no territorial impact assessment accompanies
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 9/12
+      the proposal and asks the co-legislators to verify the proportionality of the interventions in spatial
+      planning and permit-granting;
+
+9.    asks to be added to the recipients of the evaluation of this Regulation and to be consulted in it,
+      and offers the cooperation of its Network of Regional Hubs for monitoring the implementation of
+      the Regulation on the ground.
+
+Brussels,
+
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 10/12
+III.     PROCEDURE
+
+ Title                                  Cloud and AI Development Act
+
+ Reference(s)                           Proposal for a Regulation of the European Parliament and
+                                        of the Council establishing a framework of measures for
+                                        strengthening Europe’s cloud and AI ecosystem (Cloud and
+                                        AI Development Act)
+                                        COM(2026) 502 final – 2026/0138(COD)
+ Legal basis                            Optional, Art. 307 TFEU
+ Procedural basis                       Rule 43 of the Rules of Procedure
+ Date of Council/EP referral/Date of    Council: 30 September 2026; European Parliament: 17 June
+ Commission letter                      2026; Commission letter: 3 June 2026
+ Date of President’s decision           19/6/2026
+ Date of Bureau’s decision              12/10/2026
+ Commission responsible                 Commission for Economic Policy (ECON)
+ Rapporteur-general                     René Jansen (NL/EA), Alderman of the Municipality of
+                                        Dongen
+ Discussed in commission                Not applicable (rapporteur-general, Rule 43)
+ Date adopted by commission             Not applicable (rapporteur-general, Rule 43)
+ Result of the vote in commission       Not applicable
+ (majority, unanimity)
+ Date adopted in plenary                Scheduled for 2 and 3 December 2026
+ Previous Committee opinions            Evaluation of the Public Procurement Directives; AI
+                                        Continent Action Plan
+ Subsidiarity reference                 Not applicable
+
+                                       _____________
+
+
+
+
+COR-2026-02441-00-00-PAC-TRA (EN) 11/12
+
