@@ -762,3 +762,13 @@
 2026-12-07T23:31:20Z	https://wb.beijing.gov.cn/home/gjjwzx/xxzl/202603/t20260316_4557729.html	wb.beijing.gov.cn-a90ba76baa.agent.txt	research-agent	200	7ef0898a5b1808a5bab91784718e113e8412b95eda7545cc1108460cd8fd1f23
 2026-12-07T23:31:20Z	https://data.consilium.europa.eu/doc/document/ST-16891-2026-INIT/en/pdf	data.consilium.europa.eu-d5c9546a80.agent.txt	research-agent	200	eaf51ab5f006e6b2c3548a5fb28514af288ab1beef4bff8b23f5ed48850b429b
 2026-12-07T23:31:20Z	https://www.matheson.com/insights/european-parliament-presents-draft-report-on-the-cloud-and-ai-development-act/	www.matheson.com-35dadaa75a.agent.txt	research-agent	200	123410fc18dd7f019a571a1f6225c20ff90cf925522e3cfb99b9fae0f8e5beab
+2026-12-08T02:04:10Z	https://www.cncf.io/projects/dragonfly/	www.cncf.io-5afe93212b.html	direct	200	0dd0fb897060b611e101d5cdfa155b4dc884780bdb919bba5ddd7af9bae79d6f
+2026-12-08T02:04:12Z	https://www.cncf.io/projects/karmada/	www.cncf.io-8125d36098.html	direct	200	5d00d1b86a086f85cb0668a2b067579e0c6c110ecae7c71567886fdd1d170988
+2026-12-08T02:04:14Z	https://fesod.apache.org/blog/2026/11/25/apache-fesod-graduates	fesod.apache.org-4d8737cd82.html	direct	200	9675f3ad4275fdc9e1fbb190c6c665345f60f431a6d832bc9f4fa5d3b10cfa68
+2026-12-08T02:04:16Z	https://incubator.apache.org/projects/fesod.html	incubator.apache.org-c3540e950d.html	direct	200	02bc1cc07daacba8a88b89da3e5a98f9c2d0b82159cbd9f73af0aa1729a7543e
+2026-12-08T02:04:19Z	https://www.gov.cn/zhengce/content/2015-07/04/content_10002.htm	www.gov.cn-6d4abc495b.html	direct	200	602847fe52bffb053351875049c6d1bce0a8e3f1aa6462bd3ee550626786051e
+2026-12-08T02:04:21Z	https://www.gov.cn/zhengce/content/202508/content_7037861.htm	www.gov.cn-2241dbd9fb.html	direct	200	17ee3b0a3332119263c2a23e195e6a688d8e593861175ad23afdfeba709f0c49
+2026-12-08T02:04:23Z	https://www.gov.cn/zhengce/content/202509/content_7042999.htm	www.gov.cn-b50917521f.html	direct	200	da903f52f10a70280753328e6c1a1f4fe8c5a2fed2b110b5d352eb2f9ccd3725
+2026-12-08T02:04:25Z	https://cn.chinadaily.com.cn/a/202112/22/WS61c2c21aa3107be4979fe588.html	cn.chinadaily.com.cn-ff5ccdd17c.html	direct	200	b3cecec249f9077d470e40d5a765328510edabcd54bdf8c503ec9dd30e782842
+2026-12-08T02:04:29Z	https://www.stcn.com/article/detail/756959.html	www.stcn.com-8f16a1fc14.html	direct	200	3ffb0e61738e37a5f17b8f6a327d5e124e62b6b5f51db0e315b0974a12b64b23
+2026-12-08T02:04:31Z	https://www.rfc-editor.org/rfc/rfc8998.txt	www.rfc-editor.org-3a3e01c6cb.html	direct	200	de2b7d694de1981464dacb6c3e5aaf45583a26e702fe523f25be4fd28eb85d78

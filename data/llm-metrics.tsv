@@ -15,3 +15,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-07	contribution-flows	v3	qwen	zh	0	0	0	0	no answer: captured during 'Reading sources' retrieval phase
 2026-12-07	contribution-flows	v3	deepseek	en	0	0	0	0	not run: absent from runner list
 2026-12-07	contribution-flows	v3	deepseek	zh	0	0	0	0	not run: absent from runner list
+2026-12-08	ext-report-cn-oss-landscape	v3	chatgpt	en	6	4	2	0	V4.0 re-examination clause, Doc.34 80% and transitional rule, Fesod 18 Nov, AI+ 26 Aug; outside table calls Dragonfly 14 Jan 2026 the graduation
+2026-12-08	ext-report-cn-oss-landscape	v3	chatgpt	zh	6	5	1	0	Dragonfly Graduated 28 Oct 2025 (reverses our correction 11); Karmada body 8 Sep; T/CESA title unverified
+2026-12-08	ext-report-cn-oss-landscape	v3	deepseek	en	6	3	1	2	first run; invented absences in 2015-40 and AI+ (十一) while marking opened; Beijing 56 title and 财库34 dates correct
+2026-12-08	ext-report-cn-oss-landscape	v3	deepseek	zh	6	1	5	0	cautious; 5 rows not-verified on items we hold at A; correctly quotes 2015-40
+2026-12-08	ext-report-cn-oss-landscape	v3	gemini	en	6	6	0	0	all rows marked not opened but all correct; correct CNITSEC No.3 URL; little new
+2026-12-08	ext-report-cn-oss-landscape	v3	gemini	zh	6	1	4	1	MIIT 6-month platform suspension correct; AI+ 21 Aug wrongly called an error
+2026-12-08	ext-report-cn-oss-landscape	v3	grok	en	0	0	0	0	no answer: Free tier limit reached
+2026-12-08	ext-report-cn-oss-landscape	v3	grok	zh	0	0	0	0	no answer: Free tier limit reached
+2026-12-08	ext-report-cn-oss-landscape	v3	mistral	en	6	2	4	0	opened little; false negatives on Beijing 56 and Doc.34 number
+2026-12-08	ext-report-cn-oss-landscape	v3	mistral	zh	6	6	0	0	15 searches; gov.cn URLs for AI+ and Doc.34, Karmada 3 Sep, 财库34 scope, MIIT 6 months
+2026-12-08	ext-report-cn-oss-landscape	v3	qwen	en	6	2	1	3	called kernel 6e90b675 and OpenBMC a01b4dd unresolvable (both archived); HugeGraph misreading
+2026-12-08	ext-report-cn-oss-landscape	v3	qwen	zh	0	0	0	0	empty: captured during Reading sources phase
+2026-12-08	ext-report-cn-oss-landscape	v3	zai	en	6	3	2	1	Doc.34 date and 财库〔2025〕30号 correct; Dragonfly graduated 2020 wrong
+2026-12-08	ext-report-cn-oss-landscape	v3	zai	zh	6	3	3	0	Dragonfly 28 Oct 2025, Karmada 3 Sep, Fesod 18 Nov all correct; false not-found on Big Fund filings
