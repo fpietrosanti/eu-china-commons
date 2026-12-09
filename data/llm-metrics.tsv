@@ -29,3 +29,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-08	ext-report-cn-oss-landscape	v3	qwen	zh	0	0	0	0	empty: captured during Reading sources phase
 2026-12-08	ext-report-cn-oss-landscape	v3	zai	en	6	3	2	1	Doc.34 date and 财库〔2025〕30号 correct; Dragonfly graduated 2020 wrong
 2026-12-08	ext-report-cn-oss-landscape	v3	zai	zh	6	3	3	0	Dragonfly 28 Oct 2025, Karmada 3 Sep, Fesod 18 Nov all correct; false not-found on Big Fund filings
+2026-12-09	kaiyuanshe-corpus	v3	chatgpt	en	6	5	1	0	top row caught our summary misdating 79.1% (2025 report, not 2024); 2024 sample caveat; 60,089.18 report value; GOSD simulations; doubted 2015 start (unfounded)
+2026-12-09	kaiyuanshe-corpus	v3	chatgpt	zh	6	6	0	0	opened JSON files; activeDevelopers=27621527 revealed 2 Dec republication; CNY 0.44 arithmetic gap; plan item 89
+2026-12-09	kaiyuanshe-corpus	v3	deepseek	en	6	2	4	0	charter Art. 2 KAIYUANSHE quote verbatim; 4 false not-found on A-level items (3 marked opened yes)
+2026-12-09	kaiyuanshe-corpus	v3	deepseek	zh	7	4	3	0	CNY 0.44 arithmetic gap; new source OpenAtom deep report 2024 (China 220余万 V, 227.29万/EU 186.35万 U)
+2026-12-09	kaiyuanshe-corpus	v3	grok	en	6	5	0	1	X: kaisource.org not confirmed (site live); other rows confirmations only
+2026-12-09	kaiyuanshe-corpus	v3	grok	zh	6	3	2	1	X: OpenHarmony 82,122 called wrong (it is the OpenDigger 2025 file value; 60,089 is the report's)
+2026-12-09	kaiyuanshe-corpus	v3	qwen	en	0	0	0	0	no answer: message limit reached (quota)
+2026-12-09	kaiyuanshe-corpus	v3	qwen	zh	0	0	0	0	no answer: message limit reached (quota)
+2026-12-09	kaiyuanshe-corpus	v3	zai	en	0	0	0	0	no answer: runner found no input box (box nobox)
+2026-12-09	kaiyuanshe-corpus	v3	zai	zh	0	0	0	0	no answer: runner found no input box (box nobox)
+2026-12-09	kaiyuanshe-corpus	v3	mistral	en	0	0	0	0	no answer: runner found no input box (box nobox)
+2026-12-09	kaiyuanshe-corpus	v3	mistral	zh	0	0	0	0	no answer: runner found no input box (box nobox)
+2026-12-09	kaiyuanshe-corpus	v3	gemini	en	0	0	0	0	no answer: runner found no input box (box nobox)
+2026-12-09	kaiyuanshe-corpus	v3	gemini	zh	0	0	0	0	no answer: runner found no input box (box nobox)
