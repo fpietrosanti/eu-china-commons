@@ -43,3 +43,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-09	kaiyuanshe-corpus	v3	mistral	zh	0	0	0	0	no answer: runner found no input box (box nobox)
 2026-12-09	kaiyuanshe-corpus	v3	gemini	en	0	0	0	0	no answer: runner found no input box (box nobox)
 2026-12-09	kaiyuanshe-corpus	v3	gemini	zh	0	0	0	0	no answer: runner found no input box (box nobox)
+2026-12-10	cn-asean-russia-mechanisms	v3	chatgpt	en	6	5	1	0	Guangxi CCPIT "June 2026" page (overseas centres VN/LA/MY) not found = U; flagged OS clauses in 30th communiqué and 2026 statement (in chapter, missing from summary)
+2026-12-10	cn-asean-russia-mechanisms	v3	chatgpt	zh	12	9	2	1	two tables, 12 rows (limit 6); UN A/78/945 doc V but its para numbers 141/279-280 invented (unnumbered text); X: "published 21 May not 20 May" and invented para 171; ADGMIN paras 17/23 and ACFTA 9.26(2)(iv) V
+2026-12-10	cn-asean-russia-mechanisms	v3	deepseek	en	6	3	1	2	X: 2024 statement "dated 15 May" (Kremlin page 16 May); X: 31st communiqué "has no open-source wording" (it does); U: false not-found on Art. 9.26
+2026-12-10	cn-asean-russia-mechanisms	v3	deepseek	zh	6	4	2	0	found 31st-communiqué OS clause; v4.5 card "Last update 2026-05-19" V; U: 桂电-智源 alliance agreement 19 May 2025 not found; government.ru false not-found
+2026-12-10	cn-asean-russia-mechanisms	v3	gemini	en	6	1	4	1	all rows "not opened"; V (unique): v4.5 distilled from Qwen3.5-397B-A17B, "not aligned for safety"; X: ADGMIN JMS "does not show" ASEAN-China/EU plans (paras 17, 23 do)
+2026-12-10	cn-asean-russia-mechanisms	v3	gemini	zh	6	2	4	0	all rows "否（凭记忆）"; generic gaps without identifiers
+2026-12-10	cn-asean-russia-mechanisms	v3	grok	en	6	4	0	2	X: invented first Expert Council meeting "19-20 Sep 2026, Irkutsk" (no source; 21 Oct communiqué still to approve its rules); row 2 builds on it; also pre-table false not-found on 2026 software wording
+2026-12-10	cn-asean-russia-mechanisms	v3	grok	zh	6	4	1	1	X: "探索建立软件合作机制" not found (opened yes, high) - it is in the 20 May 2026 statement
+2026-12-10	cn-asean-russia-mechanisms	v3	mistral	en	6	5	1	0	gov.cn URLs for 30th, 2026, 31st texts and MOFCOM Q&A all V; government.ru false not-found
+2026-12-10	cn-asean-russia-mechanisms	v3	mistral	zh	6	4	0	2	X: SCO AI centre "unveiled 2-3 Sep 2025" (Tianjin ceremony was for other SCO platforms); X: ADGMIN cites "ASEAN-EU 2025" plan (it cites both 2025 and 2026); 南A中心 label ambiguity V
+2026-12-10	cn-asean-russia-mechanisms	v3	qwen	en	0	0	0	0	no answer: capture only "Reading sources… Skip" (captured before the model finished)
+2026-12-10	cn-asean-russia-mechanisms	v3	qwen	zh	6	2	3	1	X: centre "launched 16 Sep by MOST, not NDRC 18 Sep" (NDRC page 18 Sep); U: openEuler-Aurora adaptation, no identifier
+2026-12-10	cn-asean-russia-mechanisms	v3	zai	en	6	3	2	1	capture cut mid row 6; X: 10 Oct 2024 joint statement "not confirmed" (exists, archived; model guessed a 404 URL); SCO 29 May = plan unveiled V
+2026-12-10	cn-asean-russia-mechanisms	v3	zai	zh	6	5	1	0	best Chinese-vendor answer: verbatim Russian OS clause of 31st communiqué V; 2024 ICT list incl. 开源 V; Council PDF false not-found
