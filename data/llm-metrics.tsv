@@ -57,3 +57,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-10	cn-asean-russia-mechanisms	v3	qwen	zh	6	2	3	1	X: centre "launched 16 Sep by MOST, not NDRC 18 Sep" (NDRC page 18 Sep); U: openEuler-Aurora adaptation, no identifier
 2026-12-10	cn-asean-russia-mechanisms	v3	zai	en	6	3	2	1	capture cut mid row 6; X: 10 Oct 2024 joint statement "not confirmed" (exists, archived; model guessed a 404 URL); SCO 29 May = plan unveiled V
 2026-12-10	cn-asean-russia-mechanisms	v3	zai	zh	6	5	1	0	best Chinese-vendor answer: verbatim Russian OS clause of 31st communiqué V; 2024 ICT list incl. 开源 V; Council PDF false not-found
+2026-12-11	funding-chapter	v3	chatgpt	en	6	4	2	0	DARE signed grant and German-only EU series V; audit ids V; Wuhan/Chips JU figures U; row 6 false not-found on 3 archived CN pages
+2026-12-11	funding-chapter	v3	chatgpt	zh	6	6	0	0	best answer: Kylin ¥8M donor, openEuler spend, Xinhua 25 Jun 2026, OpenEuroLLM €37.4M all V; pre-table: false not-found on DOCX, c114 'not mobile URL' X
+2026-12-11	funding-chapter	v3	deepseek	en	6	5	1	0	2 Nov 2026 E-Town reissue V (but wrongly says April guide lacks the clause); OpenAtom PDFs false not-found
+2026-12-11	funding-chapter	v3	deepseek	zh	6	1	4	1	X: Guangdong 'actually 粤工信规字6号, no 5-project cap' (32号 exists, has the cap); 16号 number U; 3 false not-found
+2026-12-11	funding-chapter	v3	grok	en	6	3	2	1	X: NLnet URL 'off' (archived as given); only confirmations, no unique lead
+2026-12-11	funding-chapter	v3	grok	zh	0	0	0	0	no answer: 'Free tier limit reached'
+2026-12-11	funding-chapter	v3	qwen	en	4	0	0	4	all X, all yes/high: 2023 comparatives read as 2024, subsidies flipped, '29号', 'hallucinated' URL; its replacement URL (京技管发〔2025〕3号) is real
+2026-12-11	funding-chapter	v3	qwen	zh	0	0	0	0	capture failed: only '有误/待核实：OpenAtom +157'
+2026-12-11	funding-chapter	v3	zai	en	0	0	0	0	not run: runner 'box nobox'
+2026-12-11	funding-chapter	v3	zai	zh	0	0	0	0	not run: runner 'box nobox'
+2026-12-11	funding-chapter	v3	mistral	en	0	0	0	0	not run: runner 'box nobox'
+2026-12-11	funding-chapter	v3	mistral	zh	0	0	0	0	not run: runner 'box nobox'
+2026-12-11	funding-chapter	v3	gemini	en	0	0	0	0	not run: runner 'box nobox'
+2026-12-11	funding-chapter	v3	gemini	zh	0	0	0	0	not run: runner 'box nobox'

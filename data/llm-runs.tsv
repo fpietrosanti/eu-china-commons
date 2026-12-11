@@ -106,3 +106,11 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-10	Gemini (web)	gemini.google.com	default	pilot cn-asean-russia-mechanisms (zh)	protocols/llm-panel/cn-asean-russia-mechanisms-zh.txt	reviews/llm-panel/2026-12-10-cn-asean-russia-mechanisms/gemini-zh.md	3831 chars captured
 2026-12-10	Grok (web)	grok.com	default	pilot cn-asean-russia-mechanisms (zh)	protocols/llm-panel/cn-asean-russia-mechanisms-zh.txt	reviews/llm-panel/2026-12-10-cn-asean-russia-mechanisms/grok-zh.md	3813 chars captured
 2026-12-10	DeepSeek (web)	chat.deepseek.com	default	pilot cn-asean-russia-mechanisms (zh)	protocols/llm-panel/cn-asean-russia-mechanisms-zh.txt	reviews/llm-panel/2026-12-10-cn-asean-russia-mechanisms/deepseek-zh.md	3925 chars captured
+2026-12-11	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot funding-chapter (en)	protocols/llm-panel/funding-chapter-en.txt	reviews/llm-panel/2026-12-11-funding-chapter/chatgpt-en.md	17582 chars captured
+2026-12-11	Qwen (web)	chat.qwen.ai	default	pilot funding-chapter (en)	protocols/llm-panel/funding-chapter-en.txt	reviews/llm-panel/2026-12-11-funding-chapter/qwen-en.md	6290 chars captured
+2026-12-11	Grok (web)	grok.com	default	pilot funding-chapter (en)	protocols/llm-panel/funding-chapter-en.txt	reviews/llm-panel/2026-12-11-funding-chapter/grok-en.md	8214 chars captured
+2026-12-11	DeepSeek (web)	chat.deepseek.com	default	pilot funding-chapter (en)	protocols/llm-panel/funding-chapter-en.txt	reviews/llm-panel/2026-12-11-funding-chapter/deepseek-en.md	11262 chars captured
+2026-12-11	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot funding-chapter (zh)	protocols/llm-panel/funding-chapter-zh.txt	reviews/llm-panel/2026-12-11-funding-chapter/chatgpt-zh.md	9795 chars captured
+2026-12-11	Qwen (web)	chat.qwen.ai	default	pilot funding-chapter (zh)	protocols/llm-panel/funding-chapter-zh.txt	reviews/llm-panel/2026-12-11-funding-chapter/qwen-zh.md	2927 chars captured
+2026-12-11	Grok (web)	grok.com	default	pilot funding-chapter (zh)	protocols/llm-panel/funding-chapter-zh.txt	reviews/llm-panel/2026-12-11-funding-chapter/grok-zh.md	3639 chars captured
+2026-12-11	DeepSeek (web)	chat.deepseek.com	default	pilot funding-chapter (zh)	protocols/llm-panel/funding-chapter-zh.txt	reviews/llm-panel/2026-12-11-funding-chapter/deepseek-zh.md	4726 chars captured
