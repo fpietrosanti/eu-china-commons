@@ -71,3 +71,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-11	funding-chapter	v3	mistral	zh	0	0	0	0	not run: runner 'box nobox'
 2026-12-11	funding-chapter	v3	gemini	en	0	0	0	0	not run: runner 'box nobox'
 2026-12-11	funding-chapter	v3	gemini	zh	0	0	0	0	not run: runner 'box nobox'
+2026-12-12	funding-comparison	v3	chatgpt	en	6	4	1	1	OpenAtom 2025 gov subsidy 4.88M (V, new); private-label challenge (V); X: Cour des comptes 61M 'unsupported'
+2026-12-12	funding-comparison	v3	chatgpt	zh	6	4	0	2	X: Beijing page 'cannot confirm 50%/1M'; Wuhan 30M 'not single-project cap' (but gave missing 10M platform cap)
+2026-12-12	funding-comparison	v3	zai	en	6	2	1	3	V: 武推新工02号 is plan not list; X: Eclipse 14.7M, GD 8M=cap, Wuhan 6M + 404 URL; TDF false not-found
+2026-12-12	funding-comparison	v3	zai	zh	6	4	1	1	V: Beijing voucher tiers 30M/5M/1M; X: ECB 2024 7.7893 (clal.it)
+2026-12-12	funding-comparison	v3	qwen	en	6	2	1	3	X: France 'plus de la moitié', DARE 240M, OpenAtom PDFs suspect; capture OK
+2026-12-12	funding-comparison	v3	qwen	zh	6	1	3	2	V: 粤财工17 is general rule; X: 20.7M subsidy is 2024, ECB 2025 8.1180
+2026-12-12	funding-comparison	v3	gemini	en	6	0	6	0	all rows 'cannot verify from snippets', opened: no
+2026-12-12	funding-comparison	v3	gemini	zh	6	2	4	0	all rows opened: no; V rows duplicate ChatGPT/round 7
+2026-12-12	funding-comparison	v3	grok	en	6	1	3	2	X: NGI0 23.73M (coordinator share), Wuhan 10.4M overstated; no unique lead
+2026-12-12	funding-comparison	v3	grok	zh	6	2	3	1	X: GD URL post_4858030; no unique lead
+2026-12-12	funding-comparison	v3	mistral	en	0	0	0	0	no answer: runner 'box nobox'
+2026-12-12	funding-comparison	v3	mistral	zh	0	0	0	0	no answer: quota banner 'You've used your messages for now' saved as answer
+2026-12-12	funding-comparison	v3	deepseek	en	0	0	0	0	no answer: runner 'toggle Search nolabel / box nobox'
+2026-12-12	funding-comparison	v3	deepseek	zh	0	0	0	0	no answer: runner 'toggle Search nolabel / box nobox'

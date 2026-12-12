@@ -2,6 +2,53 @@
 
 Proposals and unverified facts from the research agents, newest first. A reviewer accepts an item by editing the chapter and ticking it, or rejects it with a one-line reason.
 
+## 2026-12-12 · llm-panel (funding-comparison) ([FUNDING-COMPARISON.md](../FUNDING-COMPARISON.md))
+
+Source: LLM panel round 8 (`reviews/llm-panel/2026-12-12-funding-comparison/`; the synthesis is in the run folder). Model answers are D. Each proposal below was checked by us on 12 Dec 2026 against a fetched or archived page. The DARE, OpenEuroLLM and "EU series = German lines" items are already queued (llm-panel funding-chapter, 11 Dec) and apply here too. They are not repeated.
+
+- [ ] **Proposal:** §1c and §3, Wuhan East Lake ¥30M record.
+  - The cap is for "重大原生应用开发项目": at most 3 a year, 50% of R&D, for native apps and tools on open-source systems, explicitly including "三方引擎、闭源库等". It is not an open-source-project cap.
+  - Change `oss_share` from "exclusive" to "partial" (adoption of an open-source OS), and reword the instrument as "major native-app projects for open-source OS (OpenHarmony)".
+  - Add the missing cap "开源服务平台 (open-source innovation centres, communities, testing, code hosting): 30% of build cost, ≤¥10M per platform". The same text lists MAU awards of up to ¥5M (native apps, not OSS).
+  - Source: Yicai, 17 Mar 2025, quoting 《东湖高新区加快促进软件和信息技术服务业创新发展的若干措施》 (B), archived `sources/archive/www.yicai.com-ca5dfed5c3.html`: "单个项目最高不超过 3000万 元"; "对经过备案的平台，按项目建设费用的30%给予支持，单个平台支持金额不超过 1000万 元".
+- [ ] **Proposal:** §3 China (and the existing follow-up "add cn-openatom-gov-subsidy-2025").
+  - Add the record "OpenAtom government subsidy 2025: ¥4,882,853.23 (≈€601k at 8.1185), of which ¥3,000,000 for the 开放原子开源大赛 automotive-software contest and ¥1,882,853.23 for the ecosystem conference; restricted; granting body not named".
+  - Make it `summable:false` for the same reason as the 2023 record.
+  - Record 2024 as ¥0: the 2025 audit's prior-year column shows 0.00.
+  - Source: OpenAtom 2025 audit CAC京审字[2026]0056号, note 15 (A), archived `file.oafimg.cn-c098e2ca35.agent.pdf`: "生态大会补助 1,882,853.23 / 开放原子开源大赛-汽车软件开源赛补助款 3,000,000.00 / 合计 4,882,853.23".
+- [ ] **Proposal:** §1a heading and note (China column).
+  - Replace "private corporate money" for OpenAtom with "donations from China-registered legal persons and organisations (mostly companies, including state-owned and local-government investment companies)".
+  - The filing classifies all ¥128.84M as "来自境内法人或者其他组织的捐赠". The 2025 donor table includes 中国南方电网有限责任公司 ¥5M, 浦江县城市建设投资集团有限公司 ¥3M, 温州臻龙建设投资集团有限公司 ¥3M, 北京臻益科技基金会 ¥3.5M and two anonymous firms (¥3M each).
+  - Inference [I], from names only: at least ≈8.5% is state-linked. This complements the queued Intel APAC qualification.
+  - Source: 2025 special report CAC京专字[2026]0014号 (A), archived `file.oafimg.cn-2461bb4e6b.pdf`.
+- [ ] **Proposal:** §3, Wuhan 2024 record (`cn-wuhan-excellent-oss-2024`).
+  - Relabel "(award list, 武推新工〔2024〕02号)" as "2024年武汉市优秀开源软件项目和开源社区名单公示 (13–17 Feb 2025), issued under the open-source system plan 武推新工〔2024〕02号".
+  - The number belongs to 《关于促进武汉市开源体系建设的实施方案》, not to the list.
+  - Source: jxj.wuhan.gov.cn, 11 Feb 2025 (A), archived `jxj.wuhan.gov.cn-wuhan2024oss.html`: "根据《市推进新型工业化领导小组办公室印发关于促进武汉市开源体系建设的实施方案的通知》（武推新工〔2024〕02号）… 现将2024年武汉市优秀开源软件项目和开源社区名单予以公示".
+- [ ] **Proposal:** §1c and §3, Beijing 算力券 record. Add three facts:
+  - (a) the guide has no document number ("[发文字号] 〔〕 号") and expired on 1 Jul 2026 ("[失效日期] 2026-07-01");
+  - (b) the ¥1M/50% tier is for "人工智能开源创新项目的企业". In the same direction, AI 新型研发机构 get up to ¥30M (50%) and MIIT 揭榜挂帅 firms up to ¥5M (20%), neither open-source-specific;
+  - (c) applicants must be "在京注册".
+
+  This supports keeping only the ¥1M tier in the open-source caps table. Source: jxj.beijing.gov.cn, 14 Feb 2026 (A), archived `jxj.beijing.gov.cn-3a64630cf6.agent.txt`.
+- [ ] **Proposal:** Method line.
+  - Say explicitly: "2026 records use the 2025 ECB annual average (8.1185) until the ECB publishes a 2026 average; marked *".
+  - Today the line lists rates only up to 2025, and the "*" note is far below. The prompt summary dropped it, and two models flagged it.
+  - Source: ECB SDW EXR/A.CNY.EUR.SP00.A (A), archived `data-api.ecb.europa.eu-718d85d20a.html`: "2024,7.787469921875 … 2025,8.1185043137255". There is no 2026 row on 12 Dec 2026.
+- [ ] **Proposal:** §3 Guangdong records. Write "粤财工〔2024〕17 (《广东省工业和信息化厅经管省级财政专项资金管理办法（2024年修订）》, a general fund-management rule)" instead of "framework", so it is not read as an open-source framework.
+  - Source: GDII notice, 14 Feb 2026 (A), archived `gdii.gd.gov.cn-dda27a5d02.html`: "根据《广东省工业和信息化厅经管省级财政专项资金管理办法（2024年修订）的通知》（粤财工〔2024〕17）等有关规定".
+- [ ] **Proposal:** Context, France (optional precision). Keep "four fifths to Microsoft" (the report's synthesis). Add that the body counts "Microsoft ou assimilés (Bleu)", with €1.3M to Bleu at the economy ministry, and that the €61M covers licences only (plus €26M services and €13M staff).
+  - Source: Cour des comptes, Oct 2026 (A), archived `www.vie-publique.fr-7cab4a281e.agent.pdf`: "80 % des achats de licences ont concerné des produits Microsoft ou assimilés (Bleu)".
+- [ ] **Proposal:** §3 EU, NGI0 Commons Fund. Add context: of the €27,499,305.50 EU contribution, €23,734,406.00 (≈86%) goes to the coordinator NLnet (Amsterdam), the cascade funder, among 12 participants.
+  - Source: CORDIS 101135429 (A), archived `cordis.europa.eu-3f86b7a09d.html`.
+- [ ] **Proposal:** §3 sources, two upgrades.
+  - Eclipse 2025: cite `https://www.eclipse.org/org/foundation/annual-reports/2026/` ("Total revenues 15.4 13.5 11.3", archived `www.eclipse.org-e4bae0e823.agent.html`, A) instead of the generic `annual_report.php`, which a model confused with the 2025 report's projection.
+  - TDF 2025: raise from B to A, citing TDF's own post of 13 Jul 2026 ("Total income for 2025 reached € 2,175,997", archived `blog.documentfoundation.org-fce2a1f5bc.html`).
+- [ ] **Unverified lead (D):** "武政规〔2024〕13号" as Wuhan's municipal open-source policy (¥300k per excellent project, 30% of community operating costs up to ¥3M). Raised by ChatGPT-EN (11 Dec) and Z.ai-EN (12 Dec). WebSearch (zh) found 武政规〔2024〕1–5号 and no 13号. Check on whb.gov.cn / jxj.wuhan.gov.cn via the tunnel.
+- [ ] **Unverified lead (D):** ZenDiS 2024 budget (€19M, B) may not have been disbursed. Grok cites blocked residuals and lower 2025 project-based funding, without a source. Look for a Bundestag answer or ZenDiS annual accounts (Bundesanzeiger).
+- [ ] **Unverified lead (D):** ChatGPT-EN gives an ECB trailing 12-month CNY average of 7.8356 (Dec 2026). If the chapter wants a 2026 estimate before the annual figure is published, compute it from the ECB daily series, not from the model.
+- [ ] **Unverified lead (D):** FSFE 2025 income and expenses: still missing, and raised again by Qwen-EN and Gemini-ZH. Re-check fsfe.org/about/funds/2025.en.html.
+
 ## 2026-12-12 · funding-chapter ([FUNDING-CHAPTER.md](../FUNDING-CHAPTER.md))
 - [ ] **Proposal:** §2.1 pt 2 says no Chinese public open-source amount could be summed and that China publishes caps, not disbursements. Add a qualification: Shenzhen now has a series of published award lists for one open-source-specific line, the 重大开源 line: ¥8.32M (2024 batch 2, already in cn.json) and ¥13.0M (8 projects, 4 Dec 2026, A). Both are proposed awards, not disbursements. The 2025 list was not found, so the series cannot be summed yet. For scale: ≈€1.6M against Germany's STF budget line of €17M (2024). Source: [gxj.sz.gov.cn](https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_13096833.html) (archived `gxj.sz.gov.cn-eb4f970ad2.agent.html`)
 - [ ] **Proposal:** §2.2 pt 5–6 and §2.3 pt 10: use the Shenzhen 2026 list as the clearest evidence that Chinese local money pays for adoption, not for the commons. About 92% of the ¥13M is per-device subsidies to device makers that ship chips running a qualifying OS. The qualifying OS must be donated to OpenAtom by a Shenzhen firm and run on more than 300M devices (in practice OpenHarmony; inference). No code release is required. The guide makes OpenAtom listing a legal funding condition. This replaces the dropped 5 Dec claim ("Shenzhen rules requiring OpenAtom listing", snippets only) with an A source, and supports §4.4 (OpenAtom as the state channel). Source: [gxj.sz.gov.cn](https://gxj.sz.gov.cn/attachment/1/1572/1572845/12137493.zip) (archived `gxj.sz.gov.cn-96146e0eac.agent.txt`)

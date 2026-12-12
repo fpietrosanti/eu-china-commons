@@ -114,3 +114,14 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-11	Qwen (web)	chat.qwen.ai	default	pilot funding-chapter (zh)	protocols/llm-panel/funding-chapter-zh.txt	reviews/llm-panel/2026-12-11-funding-chapter/qwen-zh.md	2927 chars captured
 2026-12-11	Grok (web)	grok.com	default	pilot funding-chapter (zh)	protocols/llm-panel/funding-chapter-zh.txt	reviews/llm-panel/2026-12-11-funding-chapter/grok-zh.md	3639 chars captured
 2026-12-11	DeepSeek (web)	chat.deepseek.com	default	pilot funding-chapter (zh)	protocols/llm-panel/funding-chapter-zh.txt	reviews/llm-panel/2026-12-11-funding-chapter/deepseek-zh.md	4726 chars captured
+2026-12-12	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot funding-comparison (en)	protocols/llm-panel/funding-comparison-en.txt	reviews/llm-panel/2026-12-12-funding-comparison/chatgpt-en.md	18902 chars captured
+2026-12-12	GLM via Z.ai (web, free)	chat.z.ai	default	pilot funding-comparison (en)	protocols/llm-panel/funding-comparison-en.txt	reviews/llm-panel/2026-12-12-funding-comparison/zai-en.md	10609 chars captured
+2026-12-12	Qwen (web)	chat.qwen.ai	default	pilot funding-comparison (en)	protocols/llm-panel/funding-comparison-en.txt	reviews/llm-panel/2026-12-12-funding-comparison/qwen-en.md	7634 chars captured
+2026-12-12	Gemini (web)	gemini.google.com	default	pilot funding-comparison (en)	protocols/llm-panel/funding-comparison-en.txt	reviews/llm-panel/2026-12-12-funding-comparison/gemini-en.md	8991 chars captured
+2026-12-12	Grok (web)	grok.com	default	pilot funding-comparison (en)	protocols/llm-panel/funding-comparison-en.txt	reviews/llm-panel/2026-12-12-funding-comparison/grok-en.md	8855 chars captured
+2026-12-12	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/chatgpt-zh.md	8872 chars captured
+2026-12-12	GLM via Z.ai (web, free)	chat.z.ai	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/zai-zh.md	6695 chars captured
+2026-12-12	Mistral Le Chat (web)	chat.mistral.ai	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/mistral-zh.md	3821 chars captured
+2026-12-12	Qwen (web)	chat.qwen.ai	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/qwen-zh.md	4653 chars captured
+2026-12-12	Gemini (web)	gemini.google.com	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/gemini-zh.md	6046 chars captured
+2026-12-12	Grok (web)	grok.com	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/grok-zh.md	4970 chars captured
