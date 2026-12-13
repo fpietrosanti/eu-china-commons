@@ -125,3 +125,9 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-12	Qwen (web)	chat.qwen.ai	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/qwen-zh.md	4653 chars captured
 2026-12-12	Gemini (web)	gemini.google.com	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/gemini-zh.md	6046 chars captured
 2026-12-12	Grok (web)	grok.com	default	pilot funding-comparison (zh)	protocols/llm-panel/funding-comparison-zh.txt	reviews/llm-panel/2026-12-12-funding-comparison/grok-zh.md	4970 chars captured
+2026-12-13	GLM via Z.ai (web, free)	chat.z.ai	default	pilot funding-modalities (en)	protocols/llm-panel/funding-modalities-en.txt	reviews/llm-panel/2026-12-13-funding-modalities/zai-en.md	13316 chars captured
+2026-12-13	Qwen (web)	chat.qwen.ai	default	pilot funding-modalities (en)	protocols/llm-panel/funding-modalities-en.txt	reviews/llm-panel/2026-12-13-funding-modalities/qwen-en.md	8862 chars captured
+2026-12-13	Grok (web)	grok.com	default	pilot funding-modalities (en)	protocols/llm-panel/funding-modalities-en.txt	reviews/llm-panel/2026-12-13-funding-modalities/grok-en.md	7932 chars captured
+2026-12-13	GLM via Z.ai (web, free)	chat.z.ai	default	pilot funding-modalities (zh)	protocols/llm-panel/funding-modalities-zh.txt	reviews/llm-panel/2026-12-13-funding-modalities/zai-zh.md	7078 chars captured
+2026-12-13	Qwen (web)	chat.qwen.ai	default	pilot funding-modalities (zh)	protocols/llm-panel/funding-modalities-zh.txt	reviews/llm-panel/2026-12-13-funding-modalities/qwen-zh.md	4783 chars captured
+2026-12-13	Grok (web)	grok.com	default	pilot funding-modalities (zh)	protocols/llm-panel/funding-modalities-zh.txt	reviews/llm-panel/2026-12-13-funding-modalities/grok-zh.md	4560 chars captured

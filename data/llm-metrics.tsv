@@ -85,3 +85,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-12	funding-comparison	v3	mistral	zh	0	0	0	0	no answer: quota banner 'You've used your messages for now' saved as answer
 2026-12-12	funding-comparison	v3	deepseek	en	0	0	0	0	no answer: runner 'toggle Search nolabel / box nobox'
 2026-12-12	funding-comparison	v3	deepseek	zh	0	0	0	0	no answer: runner 'toggle Search nolabel / box nobox'
+2026-12-13	funding-modalities	v3	qwen	en	6	3	0	3	all rows marked 'no (recalled from memory)'; denied 17号, Dongguan PDF, Chongqing target (all archived A)
+2026-12-13	funding-modalities	v3	qwen	zh	6	3	0	3	denied 17号 (claims 403号), Dongguan PDF, Xiong quote; confirmed COM 503 KPI, I-CF1487, EP24 title
+2026-12-13	funding-modalities	v3	zai	en	6	4	2	0	best answer; Shanghai 3-theme scope, PLF rejected 4 Nov (T.A. 362); false not found on Dongguan (said 404), Chongqing, ≥3 deployments
+2026-12-13	funding-modalities	v3	zai	zh	6	1	0	5	used draft EP24 (€1.44bn), CF1486, 16 Oct repost; by-product 27 Nov budget law V; COM 503 date V; saw project website in search
+2026-12-13	funding-modalities	v3	grok	en	0	0	0	0	no answer: Free tier limit reached (quota)
+2026-12-13	funding-modalities	v3	grok	zh	0	0	0	0	no answer: Free tier limit reached (quota)
+2026-12-13	funding-modalities	v3	chatgpt	en	0	0	0	0	no answer: runner box nobox
+2026-12-13	funding-modalities	v3	chatgpt	zh	0	0	0	0	no answer: runner box nobox
+2026-12-13	funding-modalities	v3	mistral	en	0	0	0	0	no answer: runner box nobox
+2026-12-13	funding-modalities	v3	mistral	zh	0	0	0	0	no answer: runner box nobox
+2026-12-13	funding-modalities	v3	gemini	en	0	0	0	0	no answer: runner box nobox
+2026-12-13	funding-modalities	v3	gemini	zh	0	0	0	0	no answer: runner box nobox
+2026-12-13	funding-modalities	v3	deepseek	en	0	0	0	0	no answer: toggle Search nolabel / box nobox
+2026-12-13	funding-modalities	v3	deepseek	zh	0	0	0	0	no answer: toggle Search nolabel / box nobox
