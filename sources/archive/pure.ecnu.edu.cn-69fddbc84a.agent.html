@@ -1,0 +1,853 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="zh" class="nexus-font-support">
+
+
+<head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="google" content="nositelinkssearchbox"/>
+    <meta name="tdm-reservation" content="0">
+    <title>
+        OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms
+      -  华东师范大学</title>
+    
+    
+    
+
+<link rel='alternate' hreflang='en-us' href='https://pure.ecnu.edu.cn/en/publications/opendigger-a-practical-framework-for-assessing-community-health-a/' /><link rel='alternate' hreflang='zh-cn' href='https://pure.ecnu.edu.cn/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/' />
+
+<meta property="og:site_name" content="华东师范大学">
+
+
+    <meta property="og:title" content="OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms"/>
+
+
+<meta property="og:url" content="https://pure.ecnu.edu.cn/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/">
+<meta property="og:locale" content="zh_CN">
+
+
+
+
+    
+        <meta property="og:image" content="https://pure.ecnu.edu.cn/skin/headerImage/">
+    
+
+
+
+
+    
+        <meta property="og:type" content="article">
+    
+
+    
+
+    
+
+
+    <link rel="stylesheet" href="/assets/application-d8c4196ba42289b701050fcf209ab3eb.css" />
+    <!-- OneTrust Cookies Consent Notice start -->
+<script async src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="01a13a3e-0029-712a-b805-308f3159f53a" data-document-language="true"></script>
+<script type="text/javascript">
+    document.cookieConsentBannerShowAll = false;
+    function OptanonWrapper() { }
+</script>
+<!-- OneTrust Cookies Consent Notice end -->
+    
+        <link rel="shortcut icon" href="/skin/favIcon/"/>
+    
+    <link href="/skin/css/" rel="stylesheet"/>
+    
+    <script src="/skin/script/" type="text/javascript"></script>
+    <script type="text/javascript" src="/assets/application-82d863b89566b5db447e8611ca1893ab.js" ></script>
+    <!--[if lt IE 9]>
+    <script type="text/javascript" src="/assets/html5shiv.min-ca5300beead9a4a9d2c9c584a9016410.js" ></script>
+    <script type="text/javascript" src="/assets/respond.min-678d372b349e434d9923e1b591f14a1e.js" ></script>
+    <![endif]-->
+    
+        
+        
+        <meta name="citation_title" content="OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms"></meta><meta name="citation_inbook_title" content="WWW 2026 - Proceedings of the ACM Web Conference 2026"></meta><meta name="citation_author" content="Wei Wang"></meta><meta name="citation_author_institution" content="数据科学与工程学院"></meta><meta name="citation_author" content="Fanyu Han"></meta><meta name="citation_author_institution" content="East China Normal University"></meta><meta name="citation_author" content="Shengyu Zhao"></meta><meta name="citation_author_institution" content="Tongji University"></meta><meta name="citation_author" content="Xuan Zhou"></meta><meta name="citation_author_institution" content="数据科学与工程学院"></meta><meta name="citation_author" content="Weining Qian"></meta><meta name="citation_author_institution" content="East China Normal University"></meta><meta name="citation_author" content="Aoying Zhou"></meta><meta name="citation_author_institution" content="East China Normal University"></meta><meta name="citation_author" content="Xiaoya Xia"></meta><meta name="citation_author_institution" content="Ant Group"></meta><meta name="citation_author" content="Liyun Yang"></meta><meta name="citation_author_institution" content="China Electronics Standardization Institute"></meta><meta name="citation_author" content="Rong Wang"></meta><meta name="citation_author_institution" content="Alibaba Group Holding Ltd."></meta><meta name="citation_author" content="Ning Jiang"></meta><meta name="citation_author_institution" content="Apache Software Foundation"></meta><meta name="citation_author" content="Moming Duan"></meta><meta name="citation_author_institution" content="数据科学与工程学院"></meta><meta name="citation_publication_date" content="2026/04/12"></meta><meta name="citation_online_date" content="2026/05/24"></meta><meta name="citation_doi" content="10.1145/3774904.3792807"></meta><meta name="citation_language" content="英语"></meta><meta name="citation_keywords" content="collaboration networks; open source ecosystem; open source software; web data analytics"></meta><meta name="citation_publisher" content="Association for Computing Machinery, Inc"></meta><meta name="citation_firstpage" content="7745"></meta><meta name="citation_lastpage" content="7756"></meta>
+        <script src="/assets/Chart.min-27bff060c3e539ceb22e763c8f2e9e10.js"></script>
+        <script src="/assets/jquery.content-chart-9c09bb79ba3fc3829b6478d0e114f737.js"></script>
+        
+    
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script src="https://www.googletagmanager.com/gtag/js?id=G-5T3QMBQ432" class="optanon-category-2" type="text/plain" async=""></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5T3QMBQ432', {'cookie_domain' : document.location.hostname, 'anonymize_ip': true });
+</script>
+    <script src="//assets.adobedtm.com/4a848ae9611a/ea83f870454d/launch-af020409b299.min.js" class="optanon-category-2" type="text/plain" async=""></script>
+    
+    
+</head>
+
+<body class="" data-page="publications">
+
+<div id="aria-polite" aria-live="polite"></div>
+<div id="aria-assertive" aria-live="assertive"></div>
+
+<a href="#main-navigation" class="sr-only sr-only-focusable">跳到主要导航</a>
+
+    <a href="#main-search" class="sr-only sr-only-focusable">跳到搜索</a>
+
+<a href="#main-content" class="sr-only sr-only-focusable">跳到主要内容</a>
+
+
+
+
+
+
+
+    <header class="header" id="page-header">
+        <div class="primary  ">
+            <div class="container">
+                
+                <a href="/zh/" class="logo">
+                    
+                        <span class="sr-only">华东师范大学 首页</span>
+                        <img src="/skin/headerImage/" alt="华东师范大学 Logo"/>
+                    
+                </a>
+                
+                    <ul class="header-tools ">
+                        
+                        
+                            <li class="language-dropdown dropdown">
+                                <button data-toggle="dropdown" class="language_btn" aria-label="选择语言" aria-expanded="false">
+                                    <i class="icon icon-globe" aria-hidden="true"></i></button>
+
+                                <div class="dropdown-container">
+                                    <ul class='language-selector dropdown-menu'><li><a href="/en/publications/opendigger-a-practical-framework-for-assessing-community-health-a/" lang="en">English</a></li><li class='selected'><a href="/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/" aria-current="true" lang="zh">中文</a></li></ul>
+                                </div>
+                            </li>
+                        
+                    </ul>
+                
+                
+                
+            </div>
+        </div>
+
+        
+            <div class="header-search">
+                
+<form action="/zh/searchAll/index/opendigger-a-practical-framework-for-assessing-community-health-a/" method="get"
+      class="search-form" id="search-everything">
+
+    <div class="global-search-wrapper">
+        <div class="global-search mini">
+            <div class="field-button-wrapper">
+                <div class="search-cell search-field">
+                    <label for="main-search" class="sr-only">Search content at 华东师范大学</label>
+                    <input id="main-search" class="search-field" value="" name="search"
+                           placeholder="搜索……"/>
+                </div>
+
+                <div class="search-submit">
+                    <button type="submit" aria-label="搜索">
+                        <i class="icon icon-magnifying-glass" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+<script>
+    $(function () {
+        var searchForm = $("#search-everything");
+        var searchField = $(".search-field", searchForm);
+        searchForm.on("submit", function () {
+            var field = searchField.find("input");
+            var searchString = field.val();
+
+            // No enter key submit nothing :-)
+            if (!searchString) return false;
+
+            if (searchString.length >= 200) {
+                searchForm.attr("method", "post");
+                searchForm.attr("action", "/zh/concepts/copypaste/");
+                field.attr("name", "text");
+            }
+        });
+    });
+</script>
+            </div>
+        
+
+
+        
+        
+            <div class="subMenu">
+                <div class="secondary">
+                    <div class="container">
+                        <nav id="main-navigation" aria-label="海上导航" class="content-navigation three-third">
+                            <ul data-value="其他" role="menubar" aria-label="海上导航">
+                                <li class="" role="none">
+                                    <a href="/zh/" role="menuitem" tabindex="-1">首页</a>
+                                </li>
+
+                                
+                                    <li class="" role="none">
+                                        <a class="portal_link" tabindex="-1" role="menuitem" href="/zh/persons/"><span>师资队伍</span></a>
+                                    </li>
+                                
+                                    <li class="" role="none">
+                                        <a class="portal_link" tabindex="-1" role="menuitem" href="/zh/organisations/"><span>研究单位</span></a>
+                                    </li>
+                                
+                                    <li class="selected" role="none">
+                                        <a class="portal_link" tabindex="0" role="menuitem" href="/zh/publications/"><span>科研成果</span></a>
+                                    </li>
+                                
+                            </ul>
+                        </nav>
+
+                    </div>
+                </div>
+            </div>
+        
+    </header>
+
+    <main id="page-content">
+        
+    <div class="page-section page-section-publications page-section-publications-view ">
+
+        
+        
+        
+        
+        <section
+                class="page-section-header page-section-header-publications page-section-header-publications-view
+                 no-backdrop-image"
+                data-stickyheader=""
+                style="">
+            
+            
+        
+
+
+<div class="container">
+    <div class="row">
+        <div class="introduction no-metrics">
+            <div class="rendering"><h1><span>OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms</span></h1></div>
+            <div class="rendering rendering_researchoutput  rendering_researchoutput_associatespersonsclassifiedportal rendering_contributiontobookanthology rendering_associatespersonsclassifiedportal rendering_contributiontobookanthology_associatespersonsclassifiedportal"><ul class="relations persons"><li><a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/wei-wang-3/" class="link person"><span>Wei Wang</span></a></li><li>, Fanyu Han</li><li>, Shengyu Zhao</li><li>, <a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/xuan-zhou-2/" class="link person"><span>Xuan Zhou</span></a></li><li>, Weining Qian</li><li>, Aoying Zhou</li><li>, Xiaoya Xia</li><li>, Liyun Yang</li><li>, Rong Wang</li><li>, Ning Jiang</li><li>, <a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/moming-duan/" class="link person"><span>Moming Duan</span></a><sup>*</sup></li><div class="info-block"><div class="info"><sup>*</sup><span>此作品的通讯作者</span></div></div></div>
+            <div class="rendering rendering_researchoutput  rendering_researchoutput_associatesorganisationsportal rendering_contributiontobookanthology rendering_associatesorganisationsportal rendering_contributiontobookanthology_associatesorganisationsportal"><ul class="relations organisations"><li class="college"><a rel="Organisation" href="https://pure.ecnu.edu.cn/zh/organisations/school-of-data-science-and-engineering-3/" class="link"><span>数据科学与工程学院</span></a></li></ul></div>
+            <div class="rendering rendering_researchoutput  rendering_researchoutput_associatesexternalorganisationsportal rendering_contributiontobookanthology rendering_associatesexternalorganisationsportal rendering_contributiontobookanthology_associatesexternalorganisationsportal"><ul class="relations organisations"><li><span>East China Normal University</span></li><li><span>Tongji University</span></li><li><span>Ant Group</span></li><li><span>China Electronics Standardization Institute</span></li><li><span>Alibaba Group Holding Ltd.</span></li><li><span>Apache Software Foundation</span></li></ul></div>
+            <div class="rendering rendering_researchoutput  rendering_researchoutput_publicationcontenttyperendererportalng rendering_contributiontobookanthology rendering_publicationcontenttyperendererportalng rendering_contributiontobookanthology_publicationcontenttyperendererportalng"><p class="type"><span class="type_family">科研成果<span class="type_family_sep">: </span></span><span class="type_classification_parent">书/报告/会议事项章节<span class="type_parent_sep"> › </span></span><span class="type_classification">会议稿件</span><span class="type_classification"><span class="type_parent_sep"> › </span>同行评审</span></p></div>
+        </div>
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="publication-metrics" role="region" aria-label="出版物指标部分">
+        
+            <div class="metrics-container">
+                
+                
+                    <div class="metrics-wrap metrics-bottom ">
+                        
+                            <div class="metric metric-plum-x">
+                                <a href="https://plu.mx/plum/a/?doi=10.1145/3774904.3792807" class="plumx-plum-print-popup" data-on-empty="plumXError" data-on-fail="plumXError" data-on-success="plumXSuccess" data-popup="left" data-hide-when-empty="true" data-site="plum"
+                                   data-badge="false"></a>
+                            </div>
+                        
+
+                        
+                            <div class="metric metric-altmetric">
+                                
+                                    <div data-badge-popover="top" data-badge-type="donut" data-doi="10.1145/3774904.3792807" data-hide-no-mentions="true" data-link-target='_blank'
+                                         class="altmetric-embed"></div>
+                                
+                            </div>
+                        
+                    </div>
+                
+            </div>
+        
+    </div>
+
+
+    </div>
+
+</div>
+<div class="subMenu">
+    <div class="content-profile-navigation">
+    <div class="container">
+        <nav role="navigation">
+            <ul role="menubar">
+                <li class="selected" role="none">
+                    <a class="portal_link" role="menuitem" href="/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/"><span>
+                        <i class="icon icon-publication" aria-hidden="true"></i>
+                        <span class="label">综述</span>
+                    </span></a>
+                </li>
+                
+                    <li class="" role="none">
+                        <a class="portal_link" role="menuitem" href="/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/fingerprints/"><span>
+                            <i class="icon icon-fingerprint" aria-hidden="true"></i>
+                            <span class="label">学术指纹</span>
+                        </span></a>
+                    </li>
+                
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+
+            </ul>
+        </nav>
+    </div>
+    </div>
+</div>
+
+    
+        </section>
+
+        <div id="main-content"
+             class="page-section-content page-section-content-publications page-section-content-publications-view   ">
+            
+        <section class="page-section content-relation-section">
+            <div class="container">
+                <div class="clearfix">
+                    <div class="content-content publication-content">
+                        
+                        
+                            <h2 class="subheader">摘要</h2>
+                        <div class="rendering rendering_researchoutput  rendering_researchoutput_abstractportal rendering_contributiontobookanthology rendering_abstractportal rendering_contributiontobookanthology_abstractportal"><div class="textblock"><p>The rapid development and widespread adoption of open source software, facilitated and accelerated by the web, have fostered a vibrant ecosystem for collaborative development and innovation. GitHub, a leading platform for collaborative software development, currently hosts more than 100 million registered users, creating a substantial ecosystem for examining open source community behaviors. Existing tools for measuring open source communities primarily focus on metrics such as issue response time, pull request response time, or incremental stars to provide insights into community activity. However, these tools are limited in their ability to assess the influence of communities from the perspective of collaboration networks. Moreover, current data collection solutions offer fixed functionalities and lack the flexibility to support multi-source, fine-grained, and customizable data acquisition, which is essential for comprehensive analysis of Open Source Ecosystems (OSEs). In this paper, we present OpenDigger, a framework for multi-dimensional assessment of collaboration activities in OSEs. To enable scalable, modular, and continuous acquisition of OSE data, we developed OpenCrawler, a one-line service providing customizable, fine-grained control over data collection. Using the collected data, OpenDigger computes 20 statistical and 2 network-based metrics, and our empirical analysis further verifies their effectiveness in enabling a comprehensive assessment of trends in OSEs. By continuously collecting logs from GitHub and Gitee, OpenDigger has now accumulated over 9 billion records. Our framework has already been deployed across multiple industrial environments, including Alibaba Group, Ant Group, Apache Foundation, and Mulan Open Source Community.</p></div></div>
+                        <div class="rendering rendering_researchoutput  rendering_researchoutput_detailsportal rendering_contributiontobookanthology rendering_detailsportal rendering_contributiontobookanthology_detailsportal"><div class="conference"><table class="properties"><tbody><tr class="language"><th scope="row">源语言</th><td>英语</td></tr><tr><th scope="row">主期刊名</th><td>WWW 2026 - Proceedings of the ACM Web Conference 2026</td></tr><tr><th scope="row">出版商</th><td><a rel="Publisher" href="#" class="link"><span>Association for Computing Machinery, Inc</span></a></td></tr><tr><th scope="row">页</th><td>7745-7756</td></tr><tr class="numberofpages"><th scope="row">页数</th><td>12</td></tr><tr class="isbn"><th scope="row">ISBN（电子版）</th><td>9798400723070</td></tr><tr class="digital_object_identifiers"><th scope="row">DOI</th><td><ul class="relations digital_object_identifiers"><li><a onclick="window.open(this.href, '_blank','noopener,noreferrer'); return false;" href="https://doi.org/10.1145/3774904.3792807" class="link"><span>https://doi.org/10.1145/3774904.3792807</span></a> </li></ul></td></tr><tr class="status"><th scope="row">出版状态</th><td><span class="prefix">已出版 - </span><span class="date">12 4月 2026</span></td></tr><tr class="event"><th scope="row">活动</th><td><a rel="Event" href="#" class="link"><span><span class="prefix">35th ACM Web Conference, WWW 2026</span></a> - Dubai, 阿拉伯联合酋长国<br />期限: <span class="date">29 6月 2026</span> → <span class="date">3 7月 2026</span></span></td></tr></tbody></table></div><div class="publication-series"><h3 class="subheader">丛书</h3><table class="properties"><tbody><tr><th scope="row">姓名</th><td>WWW 2026 - Proceedings of the ACM Web Conference 2026</td></tr></tbody></table></div><h3 class="subheader">会议</h3><table class="properties"><tbody><tr><th scope="row">会议</th><td>35th ACM Web Conference, WWW 2026</td></tr><tr><th scope="row">国家/地区</th><td>阿拉伯联合酋长国</td></tr><tr><th scope="row">市</th><td>Dubai</td></tr><tr class=""><th scope="row">时期</th><td><span class="date">29/06/26</span> → <span class="date">3/07/26</span></td></tr></tbody></table></div>
+                        
+
+                        
+
+                        
+    <div class="sdgs-content-page">
+        <h2 id="sdg-title" class="subheader">联合国可持续发展目标</h2>
+        <p class="sdg-text">此成果有助于实现下列可持续发展目标：</p>
+        <ol class="sdg_icons" aria-labelledby="sdg-title">
+            
+                <li class="content-page">
+                    
+                    <img alt="可持续发展目标 9 - 产业、创新和基础设施" title="可持续发展目标 9 - 产业、创新和基础设施" class="industry_innovation_and_infrastructure"
+                         src="/assets/sdg_icons/industry_innovation_and_infrastructure-38d336019fd4b8ef110b4e64f4c8d344.svg"
+                         role="presentation"/>
+                    <div class="sdg-name">
+                        <span>可持续发展目标 9</span>
+                        <span>产业、创新和基础设施</span>
+                    </div>
+                </li>
+            
+        </ol>
+    </div>
+
+
+                        <div class="rendering rendering_keywordable rendering_expertkeywordgrouspbytypeportal rendering_keywordable_expertkeywordgrouspbytypeportal"></div>
+
+                    </div>
+
+                    <div class="content-sidebar publication-sidebar">
+                        
+                            <h2 class="subheader">访问文件</h2>
+                        <div class="rendering rendering_researchoutput  rendering_researchoutput_publicationaccessrenderer rendering_contributiontobookanthology rendering_publicationaccessrenderer rendering_contributiontobookanthology_publicationaccessrenderer"><ul class="dois"><li class="open-access"><div class="doi"><a onclick="window.open(this.href, '_blank','noopener,noreferrer'); return false;" href="https://doi.org/10.1145/3774904.3792807" class="link"><span>10.1145/3774904.3792807</span></a></div></li></ul></div>
+
+                        
+
+                        
+
+                        
+                            <h2 class="subheader">其它文件与链接</h2>
+                        <div class="rendering rendering_researchoutput  rendering_researchoutput_publicationotherfilesandlinksrenderer rendering_contributiontobookanthology rendering_publicationotherfilesandlinksrenderer rendering_contributiontobookanthology_publicationotherfilesandlinksrenderer"><ul class="links"><li><div class="link"><a onclick="window.open(this.href, '_blank','noopener,noreferrer'); return false;" href="https://www.scopus.com/pages/publications/105038571585" class="link"><span>链接到 Scopus 的出版物</span></a></div></li></ul></div>
+
+                        
+
+                        
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+            <section class="page-section content-relation-section publication-fingerprint">
+                <div class="container">
+                    <div class="header">
+                        <h2 class="section-title">
+                            <i class="icon icon-fingerprint" aria-hidden="true"></i>
+                            <span class="title">学术指纹</span>
+                        </h2>
+                        <span class="sub-title">
+                            探究 'OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms' 的科研主题。它们共同构成独一无二的学术指纹。
+                        </span>
+                    </div>
+
+                    <ul class="publication-top-concepts" role="menubar"  aria-label="Related fingerprints">
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="9ca068e4-5d3c-468f-a664-d9c31b83d96b"
+            data-concept-uuid="9ca068e4-5d3c-468f-a664-d9c31b83d96b"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="1.0"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="100%">
+            <span class="rank"></span>
+            <span class="concept">Open Source</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">100%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="156d654e-18fb-45fb-8079-257ee7badbc4"
+            data-concept-uuid="156d654e-18fb-45fb-8079-257ee7badbc4"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="0.6"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="60%">
+            <span class="rank"></span>
+            <span class="concept">Open Source Community</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">60%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="ba8f347e-d1b7-44f8-a410-b3c6657994dc"
+            data-concept-uuid="ba8f347e-d1b7-44f8-a410-b3c6657994dc"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="0.4"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="40%">
+            <span class="rank"></span>
+            <span class="concept">Response Time</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">40%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="56ed1bbf-9024-4681-93df-6a2e30b61156"
+            data-concept-uuid="56ed1bbf-9024-4681-93df-6a2e30b61156"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="0.2"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="20%">
+            <span class="rank"></span>
+            <span class="concept">Rapid Development</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">20%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="02727775-37f9-4d5a-b137-3b8c4078855b"
+            data-concept-uuid="02727775-37f9-4d5a-b137-3b8c4078855b"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="0.2"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="20%">
+            <span class="rank"></span>
+            <span class="concept">Widespread Adoption</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">20%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="9ec3d1f5-9695-4867-af14-ffd448883ffe"
+            data-concept-uuid="9ec3d1f5-9695-4867-af14-ffd448883ffe"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="0.2"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="20%">
+            <span class="rank"></span>
+            <span class="concept">Open Source Software</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">20%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="65b9146b-59ad-4674-a8a4-ad1e28b7d759"
+            data-concept-uuid="65b9146b-59ad-4674-a8a4-ad1e28b7d759"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="0.2"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="20%">
+            <span class="rank"></span>
+            <span class="concept">Collected Data</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">20%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                            <li class="concept-badge-large-container dropdown-overflow" role="none">
+
+    <button tabindex="0"
+            class="concept-badge-large dropdown-toggle"
+            type="button"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="58b282d2-798d-4a68-90ca-b0c7f997a862"
+            data-concept-uuid="58b282d2-798d-4a68-90ca-b0c7f997a862"
+            data-rank-size="32"
+            data-rank-thickness="8"
+            data-rank-value="0.2"
+            data-summary="true"
+            data-summary-url="/zh/concepts/summary/">
+        <span class="concept-wrapper" title="20%">
+            <span class="rank"></span>
+            <span class="concept">Registered User</span>
+            <span class="thesauri">Computer Science</span>
+            <span class="value sr-only">20%</span>
+        </span>
+    </button>
+
+    <div class="dropdown-container"></div>
+
+</li>
+                        
+                    </ul>
+                    <div class="footer">
+                        <div class="view-all align-center">
+                            <a class="portal_link btn-primary btn-large btn-content-link" href="/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/fingerprints/"><span>
+                                查看全学术指纹
+                                <i class="icon icon-right-open-mini" aria-hidden="true"></i>
+                            </span></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        
+
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+        <section class="page-section cite">
+            <div class="container">
+                <section class="publication-cite" aria-labelledby="publications-cite-title">
+    <h2 class="subheader" id="publications-cite-title">引用此</h2>
+    <ul class="tabs" role="tablist" aria-label="引用此">
+        
+            <li class="selected" role="tab" id="tab-0" aria-controls="cite-apa" tabindex="-1"  aria-selected="false" >
+                APA
+            </li>
+        
+            <li class="" role="tab" id="tab-1" aria-controls="cite-author" tabindex="-1"  aria-selected="false" >
+                Author
+            </li>
+        
+            <li class="" role="tab" id="tab-2" aria-controls="cite-BIBTEX" tabindex="-1"  aria-selected="false" >
+                BIBTEX
+            </li>
+        
+            <li class="" role="tab" id="tab-3" aria-controls="cite-harvard" tabindex="-1"  aria-selected="false" >
+                Harvard
+            </li>
+        
+            <li class="" role="tab" id="tab-4" aria-controls="cite-standard" tabindex="-1"  aria-selected="false" >
+                Standard
+            </li>
+        
+            <li class="" role="tab" id="tab-5" aria-controls="cite-RIS" tabindex="-1"  aria-selected="false" >
+                RIS
+            </li>
+        
+            <li class="" role="tab" id="tab-6" aria-controls="cite-vancouver" tabindex="-1"  aria-selected="false" >
+                Vancouver
+            </li>
+        
+    </ul>
+    <div class="tab-container">
+        
+            <div id="cite-apa" class="tab selected" role="tabpanel" aria-labelledby="tab-0" tabindex="-1" aria-hidden="true">
+                <div class="rendering rendering_researchoutput  rendering_researchoutput_apa rendering_contributiontobookanthology rendering_apa rendering_contributiontobookanthology_apa"><a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/wei-wang-3/" class="link"><span>Wang, W.</span></a>, Han, F., Zhao, S.<a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/xuan-zhou-2/" class="link"><span>, Zhou, X.</span></a>, Qian, W., Zhou, A., Xia, X., Yang, L., Wang, R., Jiang, N.<a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/moming-duan/" class="link"><span>, &amp; Duan, M.</span></a> (2026). <a rel="ContributionToBookAnthology" href="https://pure.ecnu.edu.cn/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/" class="link"><span>OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms</span></a>. 在 <em>WWW 2026 - Proceedings of the ACM Web Conference 2026 </em>(页码 7745-7756). (WWW 2026 - Proceedings of the ACM Web Conference 2026). Association for Computing Machinery, Inc. <a onclick="window.open(this.href, '_blank','noopener,noreferrer'); return false;" href="https://doi.org/10.1145/3774904.3792807" class="link"><span>https://doi.org/10.1145/3774904.3792807</span></a></div>
+            </div>
+        
+            <div id="cite-author" class="tab " role="tabpanel" aria-labelledby="tab-1" tabindex="-1" aria-hidden="true">
+                <div class="rendering rendering_researchoutput  rendering_researchoutput_author rendering_contributiontobookanthology rendering_author rendering_contributiontobookanthology_author"><a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/wei-wang-3/" class="link"><span>Wang, Wei</span></a> ; Han, Fanyu ; Zhao, Shengyu 等. / <a rel="ContributionToBookAnthology" href="https://pure.ecnu.edu.cn/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/" class="link"><span><strong>OpenDigger : A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms</strong></span></a>. WWW 2026 - Proceedings of the ACM Web Conference 2026. Association for Computing Machinery, Inc, 2026. 页码 7745-7756 (WWW 2026 - Proceedings of the ACM Web Conference 2026).</div>
+            </div>
+        
+            <div id="cite-BIBTEX" class="tab " role="tabpanel" aria-labelledby="tab-2" tabindex="-1" aria-hidden="true">
+                <div class="rendering rendering_researchoutput  rendering_researchoutput_bibtex rendering_contributiontobookanthology rendering_bibtex rendering_contributiontobookanthology_bibtex"><div>@inproceedings{6188ff508d48494db7ff171aaf199df0,</div><div>  title     = "OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms",</div><div>  abstract  = "The rapid development and widespread adoption of open source software, facilitated and accelerated by the web, have fostered a vibrant ecosystem for collaborative development and innovation. GitHub, a leading platform for collaborative software development, currently hosts more than 100 million registered users, creating a substantial ecosystem for examining open source community behaviors. Existing tools for measuring open source communities primarily focus on metrics such as issue response time, pull request response time, or incremental stars to provide insights into community activity. However, these tools are limited in their ability to assess the influence of communities from the perspective of collaboration networks. Moreover, current data collection solutions offer fixed functionalities and lack the flexibility to support multi-source, fine-grained, and customizable data acquisition, which is essential for comprehensive analysis of Open Source Ecosystems (OSEs). In this paper, we present OpenDigger, a framework for multi-dimensional assessment of collaboration activities in OSEs. To enable scalable, modular, and continuous acquisition of OSE data, we developed OpenCrawler, a one-line service providing customizable, fine-grained control over data collection. Using the collected data, OpenDigger computes 20 statistical and 2 network-based metrics, and our empirical analysis further verifies their effectiveness in enabling a comprehensive assessment of trends in OSEs. By continuously collecting logs from GitHub and Gitee, OpenDigger has now accumulated over 9 billion records. Our framework has already been deployed across multiple industrial environments, including Alibaba Group, Ant Group, Apache Foundation, and Mulan Open Source Community.",</div><div>  keywords  = "collaboration networks, open source ecosystem, open source software, web data analytics",</div><div>  author    = "Wei Wang and Fanyu Han and Shengyu Zhao and Xuan Zhou and Weining Qian and Aoying Zhou and Xiaoya Xia and Liyun Yang and Rong Wang and Ning Jiang and Moming Duan",</div><div>  note      = "Publisher Copyright: {\textcopyright} 2026 Owner/Author.; 35th ACM Web Conference, WWW 2026 ; Conference date: 29-06-2026 Through 03-07-2026",</div><div>  year      = "2026",</div><div>  month     = apr,</div><div>  day       = "12",</div><div>  doi       = "10.1145/3774904.3792807",</div><div>  language  = "英语",</div><div>  series    = "WWW 2026 - Proceedings of the ACM Web Conference 2026",</div><div>  publisher = "Association for Computing Machinery, Inc",</div><div>  pages     = "7745--7756",</div><div>  booktitle = "WWW 2026 - Proceedings of the ACM Web Conference 2026",</div><p>}</p></div>
+            </div>
+        
+            <div id="cite-harvard" class="tab " role="tabpanel" aria-labelledby="tab-3" tabindex="-1" aria-hidden="true">
+                <div class="rendering rendering_researchoutput  rendering_researchoutput_harvard rendering_contributiontobookanthology rendering_harvard rendering_contributiontobookanthology_harvard"><a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/wei-wang-3/" class="link"><span>Wang, W</span></a>, Han, F, Zhao, S<a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/xuan-zhou-2/" class="link"><span>, Zhou, X</span></a>, Qian, W, Zhou, A, Xia, X, Yang, L, Wang, R, Jiang, N<a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/moming-duan/" class="link"><span> &amp; Duan, M</span></a> 2026, <a rel="ContributionToBookAnthology" href="https://pure.ecnu.edu.cn/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/" class="link harvard_title"><span>OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms</span></a>. 在 <em>WWW 2026 - Proceedings of the ACM Web Conference 2026.</em> WWW 2026 - Proceedings of the ACM Web Conference 2026, Association for Computing Machinery, Inc, 页码 7745-7756, 35th ACM Web Conference, WWW 2026, Dubai, 阿拉伯联合酋长国, <span class="date">29/06/26</span>. <a onclick="window.open(this.href, '_blank','noopener,noreferrer'); return false;" href="https://doi.org/10.1145/3774904.3792807" class="link"><span>https://doi.org/10.1145/3774904.3792807</span></a></div>
+            </div>
+        
+            <div id="cite-standard" class="tab " role="tabpanel" aria-labelledby="tab-4" tabindex="-1" aria-hidden="true">
+                <div class="rendering rendering_researchoutput  rendering_researchoutput_standard rendering_contributiontobookanthology rendering_standard rendering_contributiontobookanthology_standard"><a rel="ContributionToBookAnthology" href="https://pure.ecnu.edu.cn/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/" class="link"><span><strong>OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms.</strong></span></a> / <a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/wei-wang-3/" class="link"><span>Wang, Wei</span></a>; Han, Fanyu; Zhao, Shengyu 等. <br />WWW 2026 - Proceedings of the ACM Web Conference 2026. Association for Computing Machinery, Inc, 2026. 页码 7745-7756 (WWW 2026 - Proceedings of the ACM Web Conference 2026).<p class="type"><span class="type_family">科研成果<span class="type_family_sep">: </span></span><span class="type_classification_parent">书/报告/会议事项章节<span class="type_parent_sep"> › </span></span><span class="type_classification">会议稿件</span><span class="type_classification"><span class="type_parent_sep"> › </span>同行评审</span></p></div>
+            </div>
+        
+            <div id="cite-RIS" class="tab " role="tabpanel" aria-labelledby="tab-5" tabindex="-1" aria-hidden="true">
+                <div class="rendering rendering_researchoutput  rendering_researchoutput_ris rendering_contributiontobookanthology rendering_ris rendering_contributiontobookanthology_ris"><p>TY  - GEN</p><p>T1  - OpenDigger</p><p>T2  - 35th ACM Web Conference, WWW 2026</p><p>AU  - Wang, Wei</p><p>AU  - Han, Fanyu</p><p>AU  - Zhao, Shengyu</p><p>AU  - Zhou, Xuan</p><p>AU  - Qian, Weining</p><p>AU  - Zhou, Aoying</p><p>AU  - Xia, Xiaoya</p><p>AU  - Yang, Liyun</p><p>AU  - Wang, Rong</p><p>AU  - Jiang, Ning</p><p>AU  - Duan, Moming</p><p>N1  - Publisher Copyright:
+© 2026 Owner/Author.</p><p>PY  - 2026/4/12</p><p>Y1  - 2026/4/12</p><p>N2  - The rapid development and widespread adoption of open source software, facilitated and accelerated by the web, have fostered a vibrant ecosystem for collaborative development and innovation. GitHub, a leading platform for collaborative software development, currently hosts more than 100 million registered users, creating a substantial ecosystem for examining open source community behaviors. Existing tools for measuring open source communities primarily focus on metrics such as issue response time, pull request response time, or incremental stars to provide insights into community activity. However, these tools are limited in their ability to assess the influence of communities from the perspective of collaboration networks. Moreover, current data collection solutions offer fixed functionalities and lack the flexibility to support multi-source, fine-grained, and customizable data acquisition, which is essential for comprehensive analysis of Open Source Ecosystems (OSEs). In this paper, we present OpenDigger, a framework for multi-dimensional assessment of collaboration activities in OSEs. To enable scalable, modular, and continuous acquisition of OSE data, we developed OpenCrawler, a one-line service providing customizable, fine-grained control over data collection. Using the collected data, OpenDigger computes 20 statistical and 2 network-based metrics, and our empirical analysis further verifies their effectiveness in enabling a comprehensive assessment of trends in OSEs. By continuously collecting logs from GitHub and Gitee, OpenDigger has now accumulated over 9 billion records. Our framework has already been deployed across multiple industrial environments, including Alibaba Group, Ant Group, Apache Foundation, and Mulan Open Source Community.</p><p>AB  - The rapid development and widespread adoption of open source software, facilitated and accelerated by the web, have fostered a vibrant ecosystem for collaborative development and innovation. GitHub, a leading platform for collaborative software development, currently hosts more than 100 million registered users, creating a substantial ecosystem for examining open source community behaviors. Existing tools for measuring open source communities primarily focus on metrics such as issue response time, pull request response time, or incremental stars to provide insights into community activity. However, these tools are limited in their ability to assess the influence of communities from the perspective of collaboration networks. Moreover, current data collection solutions offer fixed functionalities and lack the flexibility to support multi-source, fine-grained, and customizable data acquisition, which is essential for comprehensive analysis of Open Source Ecosystems (OSEs). In this paper, we present OpenDigger, a framework for multi-dimensional assessment of collaboration activities in OSEs. To enable scalable, modular, and continuous acquisition of OSE data, we developed OpenCrawler, a one-line service providing customizable, fine-grained control over data collection. Using the collected data, OpenDigger computes 20 statistical and 2 network-based metrics, and our empirical analysis further verifies their effectiveness in enabling a comprehensive assessment of trends in OSEs. By continuously collecting logs from GitHub and Gitee, OpenDigger has now accumulated over 9 billion records. Our framework has already been deployed across multiple industrial environments, including Alibaba Group, Ant Group, Apache Foundation, and Mulan Open Source Community.</p><p>KW  - collaboration networks</p><p>KW  - open source ecosystem</p><p>KW  - open source software</p><p>KW  - web data analytics</p><p>UR  - https://www.scopus.com/pages/publications/105038571585</p><p>U2  - 10.1145/3774904.3792807</p><p>DO  - 10.1145/3774904.3792807</p><p>M3  - 会议稿件</p><p>AN  - SCOPUS:105038571585</p><p>T3  - WWW 2026 - Proceedings of the ACM Web Conference 2026</p><p>SP  - 7745</p><p>EP  - 7756</p><p>BT  - WWW 2026 - Proceedings of the ACM Web Conference 2026</p><p>PB  - Association for Computing Machinery, Inc</p><p>Y2  - 29 June 2026 through 3 July 2026</p><p>ER  - </p></div>
+            </div>
+        
+            <div id="cite-vancouver" class="tab " role="tabpanel" aria-labelledby="tab-6" tabindex="-1" aria-hidden="true">
+                <div class="rendering rendering_researchoutput  rendering_researchoutput_vancouver rendering_contributiontobookanthology rendering_vancouver rendering_contributiontobookanthology_vancouver"><a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/wei-wang-3/" class="link"><span>Wang W</span></a>, Han F, Zhao S<a rel="Person" href="https://pure.ecnu.edu.cn/zh/persons/xuan-zhou-2/" class="link"><span>, Zhou X</span></a>, Qian W, Zhou A 等. <span class="title"><a rel="ContributionToBookAnthology" href="https://pure.ecnu.edu.cn/zh/publications/opendigger-a-practical-framework-for-assessing-community-health-a/" class="link"><span>OpenDigger: <span class="subtitle">A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms</span></span></a></span>. 在 WWW 2026 - Proceedings of the ACM Web Conference 2026. Association for Computing Machinery, Inc. 2026. 页码 7745-7756. (WWW 2026 - Proceedings of the ACM Web Conference 2026). doi: 10.1145/3774904.3792807</div>
+            </div>
+        
+
+        <script>
+            $(function() {
+                $(".tab-container .rendering a:not([href^='http://dx.doi.org'])").contents().unwrap();
+            });
+        </script>
+    </div>
+</section>
+
+            </div>
+        </section>
+        <script>
+    $(function () {
+        if($('.publication-sidebar').length > 0){
+            if($('a.document-link').length === 0){
+                $(".metrics-top").addClass("one");
+                $('div.metrics-downloads').remove();
+            }
+        }
+    });
+
+    function plumXError(e) {
+        $(e).closest('.metric-plum-x').closest('.metrics-bottom').addClass('one');
+        $(e).closest('.metric-plum-x').remove();
+    }
+    $('div.altmetric-embed').on('altmetric:hide', function () {
+        $(this).closest('.metric-altmetric').closest('.metrics-bottom').addClass('one');
+        $(this).closest('.metric-altmetric').remove();
+    });
+</script>
+        
+
+
+
+
+
+    
+        </div>
+    </div>
+
+    <div id="new-modal-overlay"></div>
+    
+    </main>
+
+    <footer id="page-footer" class="main-footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="content-navigation three-third">
+                    <div dir="ltr" class="footer-columns">
+                        
+                        <div class="footer-column">
+                            <p>
+                                技术支持 <a href="http://www.elsevier.com/online-tools/research-intelligence/products-and-services/pure">Pure</a>, <a href="http://www.scopus.com/">Scopus</a> & <a href="https://www.elsevier.com/products/elsevier-fingerprint-engine">Elsevier Fingerprint Engine&trade;</a>
+                            </p>
+
+                            <p>
+                                本网站上的所有内容：版权所有 © 2026 华东师范大学、其许可方和投稿者。保留所有权利，其中包括文本和数据挖掘、AI 训练和类似技术的权利。所有开放获取内容均适用相关许可条款。
+                            </p>
+
+                            <p>我们使用 cookie 来提供和增强我们的服务以及定制内容。如果继续，则表示您同意 <a href="/zh/about/cookies/">cookie 的使用</a></p>
+                            <p><button id="ot-sdk-btn" class="ot-sdk-show-settings"></button></p>
+                            
+                            <p></p>
+                        </div>
+
+                        <div class="footer-column">
+                            
+                            
+                            
+                                <p><a href="/zh/web-accessibility/" rel="nofollow" target="_blank">关于网络可访问性 <span class="sr-only">&nbsp; Link opens in a new tab</span></a></p>
+                            
+
+                            <p>
+                                
+                            </p>
+
+                            <p>
+                                
+                            </p>
+
+                            <p>
+                                <a href="https://elsevier.responsibledisclosure.com/hc/en-us/requests/new" target="_blank" rel="nofollow">反馈漏洞信息 <span class="sr-only">&nbsp; Link opens in a new tab</span></a>
+                            </p>
+                        </div>
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="back-to-top">
+            <a href="#" class="back-to-top" aria-label="转至顶部"><i class="icon icon-up-open"></i></a>
+        </div>
+    </footer>
+
+
+    <script src="//d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+
+
+
+    
+
+    
+
+
+<script>window.appData = window.appData || [];</script><script type="text/javascript">
+try {(function() {
+appData.push({...{"page":{"businessUnit":"ELS:RP:ST","cmsName":"Pure Portal","environment":"prod","language":"zh","loadTime":"279","loadTimestamp":"1797161417925","name":"pure portal:publications:view","noTracking":"false","productName":"PR","type":"CP-CA"},"visitor":{"accountId":"","accountName":"pr:East China Normal University","ipAddress":"","accessType":"pr:ANON_GUEST","loginStatus":"anonymous"},"content":[{"id":"6188ff50-8d48-494d-b7ff-171aaf199df0","title":"OpenDigger: A Practical Framework for Assessing Community Health and Sustainability in Open Source Collaboration Platforms","recordType":"researchoutput"}]}, event: "pageLoad"});})();} catch(e) {if(console) { console.log(e) } }</script>
+<script>function trackPage(){try {(function() {
+window.appData = window.appData || [];
+})();} catch(e) {if(console) { console.log(e) } }}</script>
+
+</body>
+</html>
+
