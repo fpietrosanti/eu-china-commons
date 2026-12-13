@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="pt-PT">
+<head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(){this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this._triggerListener.bind(this),this.touchStartHandler=this._onTouchStart.bind(this),this.touchMoveHandler=this._onTouchMove.bind(this),this.touchEndHandler=this._onTouchEnd.bind(this),this.clickHandler=this._onClick.bind(this),this.interceptedClicks=[],window.addEventListener("pageshow",(e=>{this.persisted=e.persisted})),window.addEventListener("DOMContentLoaded",(()=>{this._preconnect3rdParties()})),this.delayedScripts={normal:[],async:[],defer:[]},this.allJQueries=[]}_addUserInteractionListener(e){document.hidden?e._triggerListener():(this.triggerEvents.forEach((t=>window.addEventListener(t,e.userEventHandler,{passive:!0}))),window.addEventListener("touchstart",e.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",e.touchStartHandler),document.addEventListener("visibilitychange",e.userEventHandler))}_removeUserInteractionListener(){this.triggerEvents.forEach((e=>window.removeEventListener(e,this.userEventHandler,{passive:!0}))),document.removeEventListener("visibilitychange",this.userEventHandler)}_onTouchStart(e){"HTML"!==e.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),e.target.addEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"onclick","rocket-onclick"))}_onTouchMove(e){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),e.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"rocket-onclick","onclick")}_onTouchEnd(e){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}_onClick(e){e.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"rocket-onclick","onclick"),this.interceptedClicks.push(e),e.preventDefault(),e.stopPropagation(),e.stopImmediatePropagation()}_replayClicks(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach((e=>{e.target.dispatchEvent(new MouseEvent("click",{view:e.view,bubbles:!0,cancelable:!0}))}))}_renameDOMAttribute(e,t,n){e.hasAttribute&&e.hasAttribute(t)&&(event.target.setAttribute(n,event.target.getAttribute(t)),event.target.removeAttribute(t))}_triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}_preconnect3rdParties(){let e=[];document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((t=>{if(t.hasAttribute("src")){const n=new URL(t.src).origin;n!==location.origin&&e.push({src:n,crossOrigin:t.crossOrigin||"module"===t.getAttribute("data-rocket-type")})}})),e=[...new Map(e.map((e=>[JSON.stringify(e),e]))).values()],this._batchInjectResourceHints(e,"preconnect")}async _loadEverythingNow(){this.lastBreath=Date.now(),this._delayEventListeners(),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async);try{await this._triggerDOMContentLoaded(),await this._triggerWindowLoad()}catch(e){}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this._replayClicks()}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((e=>{e.hasAttribute("src")?e.hasAttribute("async")&&!1!==e.async?this.delayedScripts.async.push(e):e.hasAttribute("defer")&&!1!==e.defer||"module"===e.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(e):this.delayedScripts.normal.push(e):this.delayedScripts.normal.push(e)}))}async _transformScript(e){return await this._littleBreath(),new Promise((t=>{const n=document.createElement("script");[...e.attributes].forEach((e=>{let t=e.nodeName;"type"!==t&&("data-rocket-type"===t&&(t="type"),n.setAttribute(t,e.nodeValue))})),e.hasAttribute("src")?(n.addEventListener("load",t),n.addEventListener("error",t)):(n.text=e.text,t());try{e.parentNode.replaceChild(n,e)}catch(e){t()}}))}async _loadScriptsFromList(e){const t=e.shift();return t?(await this._transformScript(t),this._loadScriptsFromList(e)):Promise.resolve()}_preloadAllScripts(){this._batchInjectResourceHints([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}_batchInjectResourceHints(e,t){var n=document.createDocumentFragment();e.forEach((e=>{if(e.src){const i=document.createElement("link");i.href=e.src,i.rel=t,"preconnect"!==t&&(i.as="script"),e.getAttribute&&"module"===e.getAttribute("data-rocket-type")&&(i.crossOrigin=!0),e.crossOrigin&&(i.crossOrigin=e.crossOrigin),n.appendChild(i)}})),document.head.appendChild(n)}_delayEventListeners(){let e={};function t(t,n){!function(t){function n(n){return e[t].eventsToRewrite.indexOf(n)>=0?"rocket-"+n:n}e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(n)}function n(e,t){let n=e[t];Object.defineProperty(e,t,{get:()=>n||function(){},set(i){e["rocket"+t]=n=i}})}t(document,"DOMContentLoaded"),t(window,"DOMContentLoaded"),t(window,"load"),t(window,"pageshow"),t(document,"readystatechange"),n(document,"onreadystatechange"),n(window,"onload"),n(window,"onpageshow")}_delayJQueryReady(e){let t=window.jQuery;Object.defineProperty(window,"jQuery",{get:()=>t,set(n){if(n&&n.fn&&!e.allJQueries.includes(n)){n.fn.ready=n.fn.init.prototype.ready=function(t){e.domReadyFired?t.bind(document)(n):document.addEventListener("rocket-DOMContentLoaded",(()=>t.bind(document)(n)))};const t=n.fn.on;n.fn.on=n.fn.init.prototype.on=function(){if(this[0]===window){function e(e){return e.split(" ").map((e=>"load"===e||0===e.indexOf("load.")?"rocket-jquery-load":e)).join(" ")}"string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=e(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{delete Object.assign(arguments[0],{[e(t)]:arguments[0][t]})[t]}))}return t.apply(this,arguments),this},e.allJQueries.push(n)}t=n}})}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._littleBreath(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._littleBreath(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._littleBreath(),window.dispatchEvent(new Event("rocket-load")),await this._littleBreath(),window.rocketonload&&window.rocketonload(),await this._littleBreath(),this.allJQueries.forEach((e=>e(window).trigger("rocket-jquery-load"))),await this._littleBreath();const e=new Event("rocket-pageshow");e.persisted=this.persisted,window.dispatchEvent(e),await this._littleBreath(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}_handleDocumentWrite(){const e=new Map;document.write=document.writeln=function(t){const n=document.currentScript,i=document.createRange(),r=n.parentElement;let o=e.get(n);void 0===o&&(o=n.nextSibling,e.set(n,o));const s=document.createDocumentFragment();i.setStart(s,0),s.appendChild(i.createContextualFragment(t)),r.insertBefore(s,o)}}async _littleBreath(){Date.now()-this.lastBreath>45&&(await this._requestAnimFrame(),this.lastBreath=Date.now())}async _requestAnimFrame(){return document.hidden?new Promise((e=>setTimeout(e))):new Promise((e=>requestAnimationFrame(e)))}static run(){const e=new RocketLazyLoadScripts;e._addUserInteractionListener(e)}}RocketLazyLoadScripts.run();</script>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+
+	<title>Investigacão | Portugal e China com financiamento conjunto &#8211; Hoje Macau</title><style id="rocket-critical-css">:root{--wp-admin-theme-color:#007cba;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-20:#005a87}#wpdcom *{box-sizing:border-box}#wpdcom .wpdiscuz-hidden{display:none}#wpdcom .wpd-clear,#wpdcom .clearfix{clear:both}#wpdcom .wpdlb{clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;width:1px;margin:-1px;overflow:hidden;padding:0;position:absolute}[wpd-tooltip]{position:relative}[wpd-tooltip]::before{content:"";position:absolute;top:-8px;left:50%;transform:translateX(-50%);border-width:7px 7px 0 7px;border-style:solid;border-color:#555555 transparent transparent transparent;z-index:100;opacity:0}[wpd-tooltip]::after{content:attr(wpd-tooltip);position:absolute;left:50%;top:-8px;transform:translateX(-50%) translateY(-100%);background:#555555;text-align:center;color:#fff;padding:8px 10px;font-size:11px;line-height:1.5;min-width:6vw;border-width:0;border-radius:4px;z-index:99;opacity:0;text-transform:none}[wpd-tooltip-position='left']::before{left:0%;top:50%;margin-left:-11px;transform:translatey(-50%) rotate(-90deg)}[wpd-tooltip-position='left']::after{left:0%;top:50%;margin-left:-8px;transform:translateX(-100%) translateY(-50%)}.wpd-social-login [wpd-tooltip]::after{top:-24px}.wpd-social-login [wpd-tooltip]::before{top:-24px}#wpdcom .wpd-social-login i{opacity:0.8;font-size:12px;color:#ffffff;text-align:center;line-height:22px;width:22px;height:22px;border-radius:50%;display:inline-block;margin:0 2px}#wpdcom .wpd-social-login .wpdsn-fb i{background-color:#4267B2}#wpdcom .wpd-auth .wpdiscuz-social-login-spinner{display:none}#wpdcom .wpd-social-login-agreement{width:100%;margin-top:15px;margin-bottom:0;font-size:12px;padding:20px 30px 10px 30px;background-color:#F8F8F8;border:1px dotted #dddddd;clear:both;line-height:normal}#wpdcom .wpd-social-login-agreement .wpd-agreement-title{font-weight:bold;margin-bottom:5px;font-size:15px}#wpdcom .wpd-social-login-agreement .wpd-agreement-button{text-transform:uppercase;padding:3px 20px;margin:5px 0 0 15px;font-size:12px;line-height:20px;color:#00B38F;display:inline-block}#wpdcom .wpd-social-login-agreement .wpd-agreement-button.wpd-agreement-button-agree{border:1px dotted #00B38F;color:#00B38F}#wpdcom .wpd-social-login-agreement .wpd-agreement-button.wpd-agreement-button-disagree{border:1px dotted #ff312f;color:#ff312f}#wpdcom .wpd-social-login-agreement .wpd-agreement-buttons{margin-top:4px}#wpdcom .wpd-social-login-agreement .wpd-agreement-buttons-right{float:right}#wpdcom .wpd-secondary-forms-social-content .wpd-social-login-agreement{padding:20px}#wpdcom .wpd-social-login .wpd-connect-with{line-height:20px;font-size:14px;margin:0px 9px;vertical-align:baseline;color:#666}#wpdcom .wpdiscuz-subscribe-bar{width:100%}#wpdcom .wpdiscuz-subscribe-bar form{display:flex;justify-content:flex-start;flex-direction:row;align-items:center}#wpdcom .wpd-form .wpd-avatar{display:none}#wpdcom .wpd-form .wpdiscuz-textarea-wrap{margin-bottom:10px;margin-top:10px}#wpdcom .wpd-form .wpdiscuz-textarea-wrap [id^=wpd-editor-wraper]{position:relative}#wpdcom .wc-field-submit input[type="submit"]{margin-left:2%}#wpdcom .wpd_label input[type="checkbox"].wpd_label__checkbox{display:none}#wpdcom .wpd_label__checkbox{display:none}#wpdcom .wpd_label__check{display:inline-block;border:0px;border-radius:0;vertical-align:middle;text-align:center;margin:0px 3px 0px 0px}#wpdcom .wpd_label__check i.wpdicon{font-size:15px;line-height:20px;padding:4px 5px;width:32px;margin:0px}#wpdcom .wpd_label__check i.wpdicon-on{display:none;color:#00b38f;border:1px solid #b5e5db}#wpdcom .wpd_label__check i.wpdicon-off{display:inline-block;color:#aaaaaa;border:1px solid #dddddd}#wpdcom .wpd-editor-char-counter{font-size:9px;padding:3px 5px 2px;position:absolute;right:0}#wpdcom .wpd-form-row .wpdiscuz-item{width:100%;vertical-align:baseline;padding:1px 0 7px 0;position:relative}#wpdcom .wpd-form-row .wpd-field{width:100%;line-height:20px;color:#777777;display:inline-block;float:none;clear:both;margin:0;box-sizing:border-box;padding:3px 5px 3px 5px;font-size:14px;border-radius:3px;vertical-align:baseline}#wpdcom .wpd-form-row .wpd-has-icon .wpd-field{padding-left:30px}#wpdcom .wpd-form-row .wpdiscuz-item .wpd-field-icon{display:inline-block;font-size:16px;line-height:16px;opacity:0.3;padding:0;margin:0px;position:absolute;top:9px;left:8px;width:20px;text-align:left}#wpdcom .wpd-form-row .wpdiscuz-item input[type="text"],#wpdcom .wpd-form-row .wpdiscuz-item input[type="email"]{height:32px}#wpdcom .wc-field-submit{text-align:right;padding:10px 2px 0 0;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:flex-start}#wpdcom .wpd-form-col-left div:last-of-type,#wpdcom .wpd-form-col-right div:last-of-type{border-bottom:none}#wpdcom .wpd-thread-head .wpd-thread-filter{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-end}#wpdcom .wpd-thread-filter .wpd-filter{font-size:16px;color:#999999;border-bottom:2px solid #999999;text-align:center;padding:5px 10px;margin:0 1px -2px 1px;line-height:18px}#wpdcom .wpd-thread-filter .wpdf-reacted{color:#ffa600;border-bottom-color:#ffa600;width:34px}#wpdcom .wpd-thread-filter .wpdf-hottest{color:#fc5844;border-bottom-color:#fc5844;width:34px}#wpdiscuz-comment-message{position:fixed;top:20px;right:5px;width:300px;z-index:99999}#wpd-editor-source-code-wrapper-bg{display:none;position:fixed;top:0;left:0;background-color:rgba(0,0,0,.6);width:100%;z-index:9999999;height:100%}#wpd-editor-source-code-wrapper{display:none;width:50%;height:350px;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background-color:#fff;z-index:99999991;justify-content:center;align-items:center;padding:5px;border-radius:5px;text-align:right}#wpd-editor-source-code{height:300px;width:100%;resize:none}#wpd-insert-source-code{padding:3px 40px;margin-top:5px}#wpdiscuz-loading-bar{position:fixed;top:0;right:0;width:70px;border:0;background:transparent;z-index:999999;display:none}#wpdiscuz-loading-bar:before{content:"";display:inline-block;width:5px;height:6px;background:#888;border-radius:50%;animation:wpdLoading 1s ease infinite;box-shadow:0 0 5px 1px #fff}@keyframes wpdLoading{0%{transform:translateX(0)}5%{transform:translateX(0);width:18px;transform-origin:right}50%{transform:translateX(50px);width:10px}55%{transform:translateX(42px);width:18px}100%{transform:translateX(0)}}#wpdcom .wpd-comment-info-bar{display:none;padding:10px;margin:20px auto 0 auto;flex-direction:row;justify-content:space-between;border:1px dashed #39b89a;background:#f7fffc;font-size:14px}#wpdcom .wpd-current-view{padding:3px;color:#555}#wpdcom .wpd-comment-info-bar .wpd-current-view i{color:#07B290;margin-right:6px;font-size:18px}#wpdcom .wpd-filter-view-all{color:#fff;background:#999;padding:5px 20px;font-size:13px;border-radius:3px}@media screen and (max-width:600px){#wpdcom .wpd-form .wpd-avatar{display:none}#wpdcom .wpd-form .wpd-form-foot,#wpdcom .wpd-form-row .wpd-form-col-left,#wpdcom .wpd-form-row .wpd-form-col-right{width:100%;float:none}#wpdiscuz-comment-message{width:97%}#wpdcom .wpd-thread-head .wpd-thread-filter{margin-top:5px}#wpdcom .wpdiscuz-subscribe-form-button{width:99%;margin-top:8px}#wpdcom .wpdiscuz-subscribe-bar #wpdiscuz_subscription_button{width:100%;min-height:20px!important;height:26px!important}}.fab,.far,.fas{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:inline-block;font-style:normal;font-variant:normal;text-rendering:auto;line-height:1}.fa-pulse{-webkit-animation:fa-spin 1s steps(8) infinite;animation:fa-spin 1s steps(8) infinite}@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}to{-webkit-transform:rotate(1turn);transform:rotate(1turn)}}@keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}to{-webkit-transform:rotate(1turn);transform:rotate(1turn)}}.fa-user:before{content:"\f007"}.fa-image:before{content:"\f03e"}.fa-facebook:before{content:"\f09a"}.fa-link:before{content:"\f0c1"}.fa-bolt:before{content:"\f0e7"}.fa-bell:before{content:"\f0f3"}.fa-quote-left:before{content:"\f10d"}.fa-bell-slash:before{content:"\f1f6"}.fa-fire:before{content:"\f06d"}.fa-at:before{content:"\f1fa"}.fa-spinner:before{content:"\f110"}@font-face{font-family:"Font Awesome 5 Brands";font-style:normal;font-weight:400;font-display:block;src:url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-brands-400.eot);src:url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-brands-400.eot?#iefix) format("embedded-opentype"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-brands-400.woff2) format("woff2"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-brands-400.woff) format("woff"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-brands-400.ttf) format("truetype"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-brands-400.svg#fontawesome) format("svg")}.fab{font-family:"Font Awesome 5 Brands"}@font-face{font-family:"Font Awesome 5 Free";font-style:normal;font-weight:400;font-display:block;src:url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-regular-400.eot);src:url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-regular-400.eot?#iefix) format("embedded-opentype"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-regular-400.woff2) format("woff2"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-regular-400.woff) format("woff"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-regular-400.ttf) format("truetype"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-regular-400.svg#fontawesome) format("svg")}.fab,.far{font-weight:400}@font-face{font-family:"Font Awesome 5 Free";font-style:normal;font-weight:900;font-display:block;src:url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-solid-900.eot);src:url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-solid-900.eot?#iefix) format("embedded-opentype"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-solid-900.woff2) format("woff2"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-solid-900.woff) format("woff"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-solid-900.ttf) format("truetype"),url(https://dividebytwo.ovh/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/webfonts/fa-solid-900.svg#fontawesome) format("svg")}.far,.fas{font-family:"Font Awesome 5 Free"}.fas{font-weight:900}#wpdcom .wmu-hide{display:none!important}#wpdcom .wmu-upload-wrap{float:right}#wpdcom .wmu-add{margin:0 2px;color:#aaa;display:inline}#wpdcom .wmu-add i{color:#444}#wpdcom .wmu-add input[type=file]{visibility:hidden;display:none}#wpdcom .wmu-tabs{width:100%;padding:8px 0 17px 0;margin:1px 0 0 0;border-top:1px dotted #ddd;text-align:left}#wpdcom .wmu-action-wrap{width:100%;margin:0;padding:0;text-align:left}.lity-hide{display:none}.wpd-clear{clear:both}html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}main{display:block}h1{font-size:2em;margin:0.67em 0}a{background-color:transparent}img{border-style:none}button,input,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0}button,input{overflow:visible}button,select{text-transform:none}button,[type="submit"]{-webkit-appearance:button}button::-moz-focus-inner,[type="submit"]::-moz-focus-inner{border-style:none;padding:0}button:-moz-focusring,[type="submit"]:-moz-focusring{outline:1px dotted ButtonText}textarea{overflow:auto}[type="checkbox"]{box-sizing:border-box;padding:0}[type="search"]{-webkit-appearance:textfield;outline-offset:-2px}[type="search"]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}*,*::before,*::after{box-sizing:inherit}html{box-sizing:border-box}body,button,input,select,textarea{color:#404040;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;font-size:1rem;line-height:1.5}h1,h2{clear:both}p{margin-bottom:1.5em}i{font-style:italic}body{background:#fff}ul{margin:0 0 1.5em 3em}ul{list-style:disc}img{height:auto;max-width:100%}button,input[type="submit"]{border:1px solid;border-color:#ccc #ccc #bbb;border-radius:3px;background:#e6e6e6;color:rgba(0,0,0,0.8);line-height:1;padding:0.6em 1em 0.4em}input[type="text"],input[type="email"],input[type="search"],textarea{color:#666;border:1px solid #ccc;border-radius:3px;padding:3px}select{border:1px solid #ccc}textarea{width:100%}.main-navigation{display:block;width:100%}.main-navigation ul{display:none;list-style:none;margin:0;padding-left:0}.main-navigation li{position:relative}.main-navigation a{display:block;text-decoration:none}.menu-toggle{display:block}@media screen and (min-width:37.5em){.menu-toggle{display:none}.main-navigation ul{display:flex}}.site-main .post-navigation{margin:0 0 1.5em}.post-navigation .nav-links{display:flex}.post-navigation .nav-previous{flex:1 0 50%}.post{margin:0 0 1.5em}.entry-content{margin:1.5em 0 0}.widget{margin:0 0 1.5em}.custom-logo-link{display:inline-block}.screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important}img.menu_toggle{position:absolute;width:20px!important;right:2.5%;top:48px;z-index:}.off{margin-right:-400px}.close{position:absolute;width:20px!important;right:1.5vw;top:50px}.hamburger_overlay{position:fixed;width:300px;height:100vh;top:0!important;right:0;padding:100px 30px 100px 30px;background-color:white;z-index:99;-webkit-box-shadow:-11px 0px 5px 0px rgba(0,0,0,0.25);-moz-box-shadow:-11px 0px 5px 0px rgba(0,0,0,0.25);box-shadow:-11px 0px 5px 0px rgba(0,0,0,0.25)}.hamburger_overlay li{list-style:none;margin:0!important}.hamburger_overlay .menu-item{width:100%;display:block}.hamburger_overlay .menu{display:block!important}#search-4{width:100%}*{box-sizing:border-box}body{background-color:#EF382B;color:black;overflow-x:hidden;padding-top:110px}#masthead{width:100vw;height:110px;background:white;padding:27px 2%;z-index:100;top:0;border-bottom:1px solid #D1D1D1;position:fixed}#site-navigation{width:auto;float:right;margin-top:-50px;padding-right:5%}#menu-item-58976 a{text-transform:lowercase!important;color:#EF382B!important}#masthead img{width:170px;margin-top:-5px}#site-navigation li{float:left;font-family:'Archivo Narrow',sans-serif;letter-spacing:3px;font-size:14px;font-weight:600;color:black;text-transform:uppercase;margin-left:45px;color:black}#site-navigation li a{color:black}.site-main{background-color:white;width:95%;max-width:1500px;margin:0 auto;margin-top:40px;padding:30px 50px;box-sizing:border-box}#secondary{display:none}.single article{width:70%}.single article h1{font-family:'Source Serif Pro',serif;font-size:42px;line-height:45px;margin:30px 0 10px 0}.single article .post-thumbnail{margin-top:20px;max-height:550px;overflow:hidden}.single article .post-thumbnail img{min-width:100%;object-fit:cover;object-position:50% 50%}.single article{font-family:'Source Serif Pro',serif;font-size:18px;line-height:34px}.single article p:first-child::first-letter{font-family:'Source Serif Pro',serif;height:90px;overflow-y:hidden;font-size:115px;font-weight:700;color:#EF382B;padding:15px 10px 0 0;line-height:normal;float:left}.single article .entry-content p{margin-left:20%}.single article .entry-header a:first-child{display:inline-block;font-size:13px;text-transform:uppercase;letter-spacing:2px;font-weight:700;color:#E20000;text-decoration:none;font-family:'Archivo Narrow',sans-serif}ul.post-categories{list-style:none;margin:0;padding:0}ul.post-categories li{float:left;padding-right:10px}.single article .entry-header .author a{font-size:15px;color:black;text-transform:none;letter-spacing:normal;font-weight:600}.single article .entry-header .posted-on a{font-size:15px;color:grey;text-transform:none;letter-spacing:normal;font-weight:400}.single .entry-footer .cat-links{display:none}.single .entry-footer .tags-links{font-family:'Archivo Narrow',sans-serif;font-size:15px;color:black;text-transform:none;letter-spacing:normal;font-weight:600}.single .entry-footer .tags-links a{color:gray;text-decoration:none}.single .saboxplugin-wrap .clearfix{display:none}.post-navigation{display:none}.single ul.the_champ_sharing_ul{width:auto;height:30px;margin-top:-33px!important;float:right}.single .wpd-avatar{width:50px;height:50px;overflow:hidden;border-radius:50%}.single .site #wpdcom *{line-height:auto!important}.wpd-thread-filter{display:none!important}#wpd-field-submit-0_0{background-color:#EF382B;border:none;color:white;border-radius:0;font-size:13px;letter-spacing:1px;text-transform:uppercase;font-family:'Archivo Narrow',sans-serif;padding:13px 20px}.tags-links{display:none}.single .site-main{position:relative}.single #secondary{display:block;width:22%;position:absolute;top:150px;right:5%}#secondary .widget_recent_entries ul{list-style:none;padding:0;margin:0}#secondary .widget_recent_entries ul a{font-family:'Source Serif Pro',serif;color:black;font-size:16px;line-height:20px;text-decoration:none;font-weight:700;width:100%;display:inline-block;padding-top:20px}#secondary .widget_recent_entries ul li{border-bottom:1px solid #a0a0a0;padding-bottom:15px}#secondary .post-date{color:#a0a0a0;font-size:11px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif}#secondary .widget_recent_entries h2{font-size:21px;font-family:'Oswald',serif;font-weight:400;margin:0}#secondary .search-form .search-submit,.hamburger_overlay .search-form .search-submit{background-color:#EF382B;border:none;color:#EF382B;border-radius:0;font-size:13px;letter-spacing:1px;text-transform:uppercase;font-family:'Archivo Narrow',sans-serif;padding:13px 20px;margin-top:-70px;float:right;display:block;z-index:9;position:relative;width:50px;height:50px}#secondary .search-form,.hamburger_overlay .search-form{position:relative}.hamburger_overlay .search-form{width:100%}#secondary .search-form:after,.hamburger_overlay .search-form:after{content:'';background:url('/wp-content/uploads/2020/10/lupa.png');background-size:contain;width:20px;height:20px;display:block;z-index:999;position:absolute;right:15px;top:15px}#secondary .search-form,.hamburger_overlay .search-form{text-align:center}#secondary .search-form label,.hamburger_overlay .search-form label{width:100%;display:block}#secondary .search-field,.hamburger_overlay .search-field{width:100%;height:50px;border:none;padding-left:30px;margin-bottom:20px;font-family:'Archivo Narrow',sans-serif;color:black;font-size:16px;background-color:#f2f2f2}@media only screen and (max-width:1024px){#primary-menu{display:none}}@media only screen and (max-width:780px){#masthead{height:60px;padding:0}img.menu_toggle{top:17px}img.close{top:17px}.menu-toggle{display:none}.custom-logo{margin-left:10px;margin-top:3px!important}#masthead img{width:100px;padding-top:10px}.menu_toggle{top:15px}.site-main{margin-top:0;margin-top:-30px;padding:10% 5% 0 5%}.single .site-main{padding:15px 5% 0 5%}.single article{width:100%}.single #secondary{width:94%;margin-left:3%;padding:5%;position:relative;top:20px;right:0;background-color:white}.single article .entry-content p{margin-left:0}}ul.the_champ_sharing_ul,ul.heateor_ss_follow_ul{list-style:none!important;padding-left:0!important}ul.the_champ_sharing_ul,ul.heateor_ss_follow_ul{margin:1px 0!important}ul.the_champ_sharing_ul li.theChampSharingRound,ul.heateor_ss_follow_ul li.theChampSharingRound{background:0 0!important}ul.heateor_ss_follow_ul li{width:auto}ul.heateor_ss_follow_ul li,ul.the_champ_sharing_ul li{float:left!important;margin:0!important;padding:0!important;list-style:none!important;border:none!important;clear:none}.theChampSharing{display:block;margin:2px}ul.the_champ_sharing_ul li:before,ul.heateor_ss_follow_ul li:before{content:none!important}div.the_champ_horizontal_sharing li{width:auto}.theChampInstagramBackground{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}.theChampFacebookBackground{background-color:#4267B2}.theChampLinkedinBackground{background-color:#0077B5}.theChampMoreBackground{background-color:#EE8E2D}.theChampPinterestBackground{background-color:#CC2329}.theChampRedditBackground{background-color:#FF5700}.theChampTwitterBackground{background-color:#55acee}.theChampWhatsappBackground{background-color:#55EB4C}.theChampSharingSvg{width:100%;height:100%}.theChampFacebookSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-5%20-5%2042%2042%22%3E%3Cpath%20d%3D%22M17.78%2027.5V17.008h3.522l.527-4.09h-4.05v-2.61c0-1.182.33-1.99%202.023-1.99h2.166V4.66c-.375-.05-1.66-.16-3.155-.16-3.123%200-5.26%201.905-5.26%205.405v3.016h-3.53v4.09h3.53V27.5h4.223z%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E') no-repeat center center}.theChampLinkedinSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-2%20-2%2035%2039%22%3E%3Cpath%20d%3D%22M6.227%2012.61h4.19v13.48h-4.19V12.61zm2.095-6.7a2.43%202.43%200%200%201%200%204.86c-1.344%200-2.428-1.09-2.428-2.43s1.084-2.43%202.428-2.43m4.72%206.7h4.02v1.84h.058c.56-1.058%201.927-2.176%203.965-2.176%204.238%200%205.02%202.792%205.02%206.42v7.395h-4.183v-6.56c0-1.564-.03-3.574-2.178-3.574-2.18%200-2.514%201.7-2.514%203.46v6.668h-4.187V12.61z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.theChampMoreSvg{background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9Ii00IC00IDM4IDM4Ij48Y2lyY2xlIGN4PSIxMCIgY3k9IjE1IiByPSIzIiBmaWxsPSJ3aGl0ZSI+PC9jaXJjbGU+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMCIgcj0iMyIgZmlsbD0id2hpdGUiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjIwIiBjeT0iMjAiIHI9IjMiIGZpbGw9IndoaXRlIj48L2NpcmNsZT48cGF0aCBkPSJNIDEwIDE1IEwgMjAgMTAgbSAwIDEwIEwgMTAgMTUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlPSIjZmZmIj48L3BhdGg+PC9zdmc+) left no-repeat}.theChampPinterestSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-2%20-2%2035%2035%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M16.539%204.5c-6.277%200-9.442%204.5-9.442%208.253%200%202.272.86%204.293%202.705%205.046.303.125.574.005.662-.33.061-.231.205-.816.27-1.06.088-.331.053-.447-.191-.736-.532-.627-.873-1.439-.873-2.591%200-3.338%202.498-6.327%206.505-6.327%203.548%200%205.497%202.168%205.497%205.062%200%203.81-1.686%207.025-4.188%207.025-1.382%200-2.416-1.142-2.085-2.545.397-1.674%201.166-3.48%201.166-4.689%200-1.081-.581-1.983-1.782-1.983-1.413%200-2.548%201.462-2.548%203.419%200%201.247.421%202.091.421%202.091l-1.699%207.199c-.505%202.137-.076%204.755-.039%205.019.021.158.223.196.314.077.13-.17%201.813-2.247%202.384-4.324.162-.587.929-3.631.929-3.631.46.876%201.801%201.646%203.227%201.646%204.247%200%207.128-3.871%207.128-9.053.003-3.918-3.317-7.568-8.361-7.568z%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.theChampRedditSvg{background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9Ii02IC02IDQyIDQyIj48ZWxsaXBzZSBjeD0iMTUiIGN5PSIxOSIgcng9IjkiIHJ5PSI3IiBzdHlsZT0ic3Ryb2tlOndoaXRlO3N0cm9rZS13aWR0aDoyIiBmaWxsPSJub25lIj48L2VsbGlwc2U+PGNpcmNsZSBjeD0iMTEiIGN5PSIxNyIgcj0iMiIgZmlsbD0id2hpdGUiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE5IiBjeT0iMTciIHI9IjIiIGZpbGw9IndoaXRlIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMiIgY3k9IjciIHI9IjIiIGZpbGw9IndoaXRlIj48L2NpcmNsZT48Y2lyY2xlIGN4PSI3IiBjeT0iMTQiIHI9IjIiIGZpbGw9IndoaXRlIj48L2NpcmNsZT48Y2lyY2xlIGN4PSIyMyIgY3k9IjE0IiByPSIyIiBmaWxsPSJ3aGl0ZSI+PC9jaXJjbGU+PHBhdGggZD0iTSAxMCAyMiBxIDUgMyAxMCAwIE0gMTUgMTIgbCAxIC02IGwgNiAxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZT0iI2ZmZiIgZmlsbD0ibm9uZSI+PC9wYXRoPjwvc3ZnPg==) left no-repeat}.theChampTwitterSvg{background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9Ii04IC04IDY0IDY0Ij4NCjxwYXRoIGQ9Ik0gMzggMTkgcSAyIC0xIDQgLTUgcSAtMS41IDIgLTQgMiBxIDEuNSAtMSAzLjUgLTUgcSAtMS41IDIgLTUgMiBjIC01IC01IC0xMyAtMiAtMTIgNiBxIC03IDEgLTE1IC04IHEgLTIgNCAxIDkgcSAtMSAwIC0zIC0xIHEgMCA1IDUgNyBxIC0xIC41IC0zIDAgcSAxIDQgOCA2IHEgLTUgMyAtMTEgMyBjIDE0IDggMzAgMCAzMS41IC0xNCIgc3Ryb2tlLXdpZHRoPSIwLjMiIGZpbGw9IiNmZmYiPjwvcGF0aD4NCjwvc3ZnPg==) left no-repeat}.theChampWhatsappSvg{background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9Ii01IC01IDQwIDQwIj48cGF0aCBpZD0iYXJjMSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIGQ9Ik0gMTEuNTc5Nzk4NTY2NzQzMzE0IDI0LjM5NjkyNjIwNzg1OTA4NSBBIDEwIDEwIDAgMSAwIDYuODA4NDc5NTU3MTEwMDc5IDIwLjczNTc2NDM2MzUxMDQ2Ij48L3BhdGg+PHBhdGggZD0iTSA3IDE5IGwgLTEgNiBsIDYgLTEiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIj48L3BhdGg+PHBhdGggZD0iTSAxMCAxMCBxIC0xIDggOCAxMSBjIDUgLTEgMCAtNiAtMSAtMyBxIC00IC0zIC01IC01IGMgNCAtMiAtMSAtNSAtMSAtNCIgZmlsbD0iI2ZmZiI+PC9wYXRoPjwvc3ZnPg==) left no-repeat}.theChampSharing{float:left;border:none}.theChampInstagramSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20id%3D%22Layer_1%22%20version%3D%221.1%22%20viewBox%3D%22-10%20-10%20148%20148%22%20xml%3Aspace%3D%22preserve%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%3E%3Cg%3E%3Cg%3E%3Cpath%20d%3D%22M86%2C112H42c-14.336%2C0-26-11.663-26-26V42c0-14.337%2C11.664-26%2C26-26h44c14.337%2C0%2C26%2C11.663%2C26%2C26v44%20%20%20%20C112%2C100.337%2C100.337%2C112%2C86%2C112z%20M42%2C24c-9.925%2C0-18%2C8.074-18%2C18v44c0%2C9.925%2C8.075%2C18%2C18%2C18h44c9.926%2C0%2C18-8.075%2C18-18V42%20%20%20%20c0-9.926-8.074-18-18-18H42z%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3Cg%3E%3Cpath%20d%3D%22M64%2C88c-13.234%2C0-24-10.767-24-24c0-13.234%2C10.766-24%2C24-24s24%2C10.766%2C24%2C24C88%2C77.233%2C77.234%2C88%2C64%2C88z%20M64%2C48c-8.822%2C0-16%2C7.178-16%2C16s7.178%2C16%2C16%2C16c8.822%2C0%2C16-7.178%2C16-16S72.822%2C48%2C64%2C48z%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3Cg%3E%3Ccircle%20cx%3D%2289.5%22%20cy%3D%2238.5%22%20fill%3D%22%23fff%22%20r%3D%225.5%22%3E%3C%2Fcircle%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E') no-repeat center center}.the_champ_horizontal_sharing .theChampFacebookSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-5%20-5%2042%2042%22%3E%3Cpath%20d%3D%22M17.78%2027.5V17.008h3.522l.527-4.09h-4.05v-2.61c0-1.182.33-1.99%202.023-1.99h2.166V4.66c-.375-.05-1.66-.16-3.155-.16-3.123%200-5.26%201.905-5.26%205.405v3.016h-3.53v4.09h3.53V27.5h4.223z%22%20fill%3D%22white%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E') no-repeat center center}.the_champ_horizontal_sharing .theChampLinkedinSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-2%20-2%2035%2039%22%3E%3Cpath%20d%3D%22M6.227%2012.61h4.19v13.48h-4.19V12.61zm2.095-6.7a2.43%202.43%200%200%201%200%204.86c-1.344%200-2.428-1.09-2.428-2.43s1.084-2.43%202.428-2.43m4.72%206.7h4.02v1.84h.058c.56-1.058%201.927-2.176%203.965-2.176%204.238%200%205.02%202.792%205.02%206.42v7.395h-4.183v-6.56c0-1.564-.03-3.574-2.178-3.574-2.18%200-2.514%201.7-2.514%203.46v6.668h-4.187V12.61z%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.the_champ_horizontal_sharing .theChampMoreSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-4%20-4%2038%2038%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2215%22%20r%3D%223%22%20fill%3D%22white%22%3E%3C%2Fcircle%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2210%22%20r%3D%223%22%20fill%3D%22white%22%3E%3C%2Fcircle%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%223%22%20fill%3D%22white%22%3E%3C%2Fcircle%3E%3Cpath%20d%3D%22M%2010%2015%20L%2020%2010%20m%200%2010%20L%2010%2015%22%20stroke-width%3D%222%22%20stroke%3D%22white%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E') no-repeat center center}.the_champ_horizontal_sharing .theChampPinterestSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-2%20-2%2035%2035%22%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M16.539%204.5c-6.277%200-9.442%204.5-9.442%208.253%200%202.272.86%204.293%202.705%205.046.303.125.574.005.662-.33.061-.231.205-.816.27-1.06.088-.331.053-.447-.191-.736-.532-.627-.873-1.439-.873-2.591%200-3.338%202.498-6.327%206.505-6.327%203.548%200%205.497%202.168%205.497%205.062%200%203.81-1.686%207.025-4.188%207.025-1.382%200-2.416-1.142-2.085-2.545.397-1.674%201.166-3.48%201.166-4.689%200-1.081-.581-1.983-1.782-1.983-1.413%200-2.548%201.462-2.548%203.419%200%201.247.421%202.091.421%202.091l-1.699%207.199c-.505%202.137-.076%204.755-.039%205.019.021.158.223.196.314.077.13-.17%201.813-2.247%202.384-4.324.162-.587.929-3.631.929-3.631.46.876%201.801%201.646%203.227%201.646%204.247%200%207.128-3.871%207.128-9.053.003-3.918-3.317-7.568-8.361-7.568z%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.the_champ_horizontal_sharing .theChampRedditSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-3.5%20-3.5%2039%2039%22%3E%3Cpath%20d%3D%22M28.543%2015.774a2.953%202.953%200%200%200-2.951-2.949%202.882%202.882%200%200%200-1.9.713%2014.075%2014.075%200%200%200-6.85-2.044l1.38-4.349%203.768.884a2.452%202.452%200%201%200%20.24-1.176l-4.274-1a.6.6%200%200%200-.709.4l-1.659%205.224a14.314%2014.314%200%200%200-7.316%202.029%202.908%202.908%200%200%200-1.872-.681%202.942%202.942%200%200%200-1.618%205.4%205.109%205.109%200%200%200-.062.765c0%204.158%205.037%207.541%2011.229%207.541s11.22-3.383%2011.22-7.541a5.2%205.2%200%200%200-.053-.706%202.963%202.963%200%200%200%201.427-2.51zm-18.008%201.88a1.753%201.753%200%200%201%201.73-1.74%201.73%201.73%200%200%201%201.709%201.74%201.709%201.709%200%200%201-1.709%201.711%201.733%201.733%200%200%201-1.73-1.711zm9.565%204.968a5.573%205.573%200%200%201-4.081%201.272h-.032a5.576%205.576%200%200%201-4.087-1.272.6.6%200%200%201%20.844-.854%204.5%204.5%200%200%200%203.238.927h.032a4.5%204.5%200%200%200%203.237-.927.6.6%200%201%201%20.844.854zm-.331-3.256a1.726%201.726%200%201%201%201.709-1.712%201.717%201.717%200%200%201-1.712%201.712z%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.the_champ_horizontal_sharing .theChampTwitterSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-4%20-4%2039%2039%22%3E%0A%3Cpath%20d%3D%22M28%208.557a9.913%209.913%200%200%201-2.828.775%204.93%204.93%200%200%200%202.166-2.725%209.738%209.738%200%200%201-3.13%201.194%204.92%204.92%200%200%200-3.593-1.55%204.924%204.924%200%200%200-4.794%206.049c-4.09-.21-7.72-2.17-10.15-5.15a4.942%204.942%200%200%200-.665%202.477c0%201.71.87%203.214%202.19%204.1a4.968%204.968%200%200%201-2.23-.616v.06c0%202.39%201.7%204.38%203.952%204.83-.414.115-.85.174-1.297.174-.318%200-.626-.03-.928-.086a4.935%204.935%200%200%200%204.6%203.42%209.893%209.893%200%200%201-6.114%202.107c-.398%200-.79-.023-1.175-.068a13.953%2013.953%200%200%200%207.55%202.213c9.056%200%2014.01-7.507%2014.01-14.013%200-.213-.005-.426-.015-.637.96-.695%201.795-1.56%202.455-2.55z%22%20fill%3D%22white%22%3E%3C%2Fpath%3E%0A%3C%2Fsvg%3E') no-repeat center center}.the_champ_horizontal_sharing .theChampWhatsappSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-5%20-5%2040%2040%22%3E%3Cpath%20id%3D%22arc1%22%20stroke%3D%22white%22%20stroke-width%3D%222%22%20fill%3D%22none%22%20d%3D%22M%2011.579798566743314%2024.396926207859085%20A%2010%2010%200%201%200%206.808479557110079%2020.73576436351046%22%3E%3C%2Fpath%3E%3Cpath%20d%3D%22M%207%2019%20l%20-1%206%20l%206%20-1%22%20stroke%3D%22white%22%20stroke-width%3D%222%22%20fill%3D%22none%22%3E%3C%2Fpath%3E%3Cpath%20d%3D%22M%2010%2010%20q%20-1%208%208%2011%20c%205%20-1%200%20-6%20-1%20-3%20q%20-4%20-3%20-5%20-5%20c%204%20-2%20-1%20-5%20-1%20-4%22%20fill%3D%22white%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E') no-repeat center center}.theChampFacebookSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-5%20-5%2042%2042%22%3E%3Cpath%20d%3D%22M17.78%2027.5V17.008h3.522l.527-4.09h-4.05v-2.61c0-1.182.33-1.99%202.023-1.99h2.166V4.66c-.375-.05-1.66-.16-3.155-.16-3.123%200-5.26%201.905-5.26%205.405v3.016h-3.53v4.09h3.53V27.5h4.223z%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E') no-repeat center center}.theChampLinkedinSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-2%20-2%2035%2039%22%3E%3Cpath%20d%3D%22M6.227%2012.61h4.19v13.48h-4.19V12.61zm2.095-6.7a2.43%202.43%200%200%201%200%204.86c-1.344%200-2.428-1.09-2.428-2.43s1.084-2.43%202.428-2.43m4.72%206.7h4.02v1.84h.058c.56-1.058%201.927-2.176%203.965-2.176%204.238%200%205.02%202.792%205.02%206.42v7.395h-4.183v-6.56c0-1.564-.03-3.574-2.178-3.574-2.18%200-2.514%201.7-2.514%203.46v6.668h-4.187V12.61z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.theChampMoreSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-4%20-4%2038%2038%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2215%22%20r%3D%223%22%20fill%3D%22%23fff%22%3E%3C%2Fcircle%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2210%22%20r%3D%223%22%20fill%3D%22%23fff%22%3E%3C%2Fcircle%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%223%22%20fill%3D%22%23fff%22%3E%3C%2Fcircle%3E%3Cpath%20d%3D%22M%2010%2015%20L%2020%2010%20m%200%2010%20L%2010%2015%22%20stroke-width%3D%222%22%20stroke%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E') no-repeat center center}.theChampPinterestSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-2%20-2%2035%2035%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M16.539%204.5c-6.277%200-9.442%204.5-9.442%208.253%200%202.272.86%204.293%202.705%205.046.303.125.574.005.662-.33.061-.231.205-.816.27-1.06.088-.331.053-.447-.191-.736-.532-.627-.873-1.439-.873-2.591%200-3.338%202.498-6.327%206.505-6.327%203.548%200%205.497%202.168%205.497%205.062%200%203.81-1.686%207.025-4.188%207.025-1.382%200-2.416-1.142-2.085-2.545.397-1.674%201.166-3.48%201.166-4.689%200-1.081-.581-1.983-1.782-1.983-1.413%200-2.548%201.462-2.548%203.419%200%201.247.421%202.091.421%202.091l-1.699%207.199c-.505%202.137-.076%204.755-.039%205.019.021.158.223.196.314.077.13-.17%201.813-2.247%202.384-4.324.162-.587.929-3.631.929-3.631.46.876%201.801%201.646%203.227%201.646%204.247%200%207.128-3.871%207.128-9.053.003-3.918-3.317-7.568-8.361-7.568z%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.theChampRedditSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-3.5%20-3.5%2039%2039%22%3E%3Cpath%20d%3D%22M28.543%2015.774a2.953%202.953%200%200%200-2.951-2.949%202.882%202.882%200%200%200-1.9.713%2014.075%2014.075%200%200%200-6.85-2.044l1.38-4.349%203.768.884a2.452%202.452%200%201%200%20.24-1.176l-4.274-1a.6.6%200%200%200-.709.4l-1.659%205.224a14.314%2014.314%200%200%200-7.316%202.029%202.908%202.908%200%200%200-1.872-.681%202.942%202.942%200%200%200-1.618%205.4%205.109%205.109%200%200%200-.062.765c0%204.158%205.037%207.541%2011.229%207.541s11.22-3.383%2011.22-7.541a5.2%205.2%200%200%200-.053-.706%202.963%202.963%200%200%200%201.427-2.51zm-18.008%201.88a1.753%201.753%200%200%201%201.73-1.74%201.73%201.73%200%200%201%201.709%201.74%201.709%201.709%200%200%201-1.709%201.711%201.733%201.733%200%200%201-1.73-1.711zm9.565%204.968a5.573%205.573%200%200%201-4.081%201.272h-.032a5.576%205.576%200%200%201-4.087-1.272.6.6%200%200%201%20.844-.854%204.5%204.5%200%200%200%203.238.927h.032a4.5%204.5%200%200%200%203.237-.927.6.6%200%201%201%20.844.854zm-.331-3.256a1.726%201.726%200%201%201%201.709-1.712%201.717%201.717%200%200%201-1.712%201.712z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E') no-repeat center center}.theChampTwitterSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-4%20-4%2039%2039%22%3E%0A%3Cpath%20d%3D%22M28%208.557a9.913%209.913%200%200%201-2.828.775%204.93%204.93%200%200%200%202.166-2.725%209.738%209.738%200%200%201-3.13%201.194%204.92%204.92%200%200%200-3.593-1.55%204.924%204.924%200%200%200-4.794%206.049c-4.09-.21-7.72-2.17-10.15-5.15a4.942%204.942%200%200%200-.665%202.477c0%201.71.87%203.214%202.19%204.1a4.968%204.968%200%200%201-2.23-.616v.06c0%202.39%201.7%204.38%203.952%204.83-.414.115-.85.174-1.297.174-.318%200-.626-.03-.928-.086a4.935%204.935%200%200%200%204.6%203.42%209.893%209.893%200%200%201-6.114%202.107c-.398%200-.79-.023-1.175-.068a13.953%2013.953%200%200%200%207.55%202.213c9.056%200%2014.01-7.507%2014.01-14.013%200-.213-.005-.426-.015-.637.96-.695%201.795-1.56%202.455-2.55z%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%0A%3C%2Fsvg%3E') no-repeat center center}.theChampWhatsappSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%22-5%20-5%2040%2040%22%3E%3Cpath%20id%3D%22arc1%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20fill%3D%22none%22%20d%3D%22M%2011.579798566743314%2024.396926207859085%20A%2010%2010%200%201%200%206.808479557110079%2020.73576436351046%22%3E%3C%2Fpath%3E%3Cpath%20d%3D%22M%207%2019%20l%20-1%206%20l%206%20-1%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20fill%3D%22none%22%3E%3C%2Fpath%3E%3Cpath%20d%3D%22M%2010%2010%20q%20-1%208%208%2011%20c%205%20-1%200%20-6%20-1%20-3%20q%20-4%20-3%20-5%20-5%20c%204%20-2%20-1%20-5%20-1%20-4%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E') no-repeat center center}.theChampInstagramSvg{background:url('data:image/svg+xml;charset=utf8,%3Csvg%20id%3D%22Layer_1%22%20version%3D%221.1%22%20viewBox%3D%22-10%20-10%20148%20148%22%20xml%3Aspace%3D%22preserve%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%3E%3Cg%3E%3Cg%3E%3Cpath%20d%3D%22M86%2C112H42c-14.336%2C0-26-11.663-26-26V42c0-14.337%2C11.664-26%2C26-26h44c14.337%2C0%2C26%2C11.663%2C26%2C26v44%20%20%20%20C112%2C100.337%2C100.337%2C112%2C86%2C112z%20M42%2C24c-9.925%2C0-18%2C8.074-18%2C18v44c0%2C9.925%2C8.075%2C18%2C18%2C18h44c9.926%2C0%2C18-8.075%2C18-18V42%20%20%20%20c0-9.926-8.074-18-18-18H42z%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3Cg%3E%3Cpath%20d%3D%22M64%2C88c-13.234%2C0-24-10.767-24-24c0-13.234%2C10.766-24%2C24-24s24%2C10.766%2C24%2C24C88%2C77.233%2C77.234%2C88%2C64%2C88z%20M64%2C48c-8.822%2C0-16%2C7.178-16%2C16s7.178%2C16%2C16%2C16c8.822%2C0%2C16-7.178%2C16-16S72.822%2C48%2C64%2C48z%22%20fill%3D%22%23fff%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3Cg%3E%3Ccircle%20cx%3D%2289.5%22%20cy%3D%2238.5%22%20fill%3D%22%23fff%22%20r%3D%225.5%22%3E%3C%2Fcircle%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E') no-repeat center center}.screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);-webkit-clip-path:inset(50%);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important}.screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);-webkit-clip-path:inset(50%);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important}</style><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;family=Oswald:wght@200;300;400;500;600;700&#038;family=Source+Serif+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&#038;display=swap" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;family=Oswald:wght@200;300;400;500;600;700&#038;family=Source+Serif+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&#038;display=swap" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;family=Oswald:wght@200;300;400;500;600;700&#038;family=Source+Serif+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&#038;display=swap" /></noscript>
+	<script type="rocketlazyloadscript" data-rocket-type="text/javascript">function theChampLoadEvent(e){var t=window.onload;if(typeof window.onload!="function"){window.onload=e}else{window.onload=function(){t();e()}}}</script>
+		<script type="rocketlazyloadscript" data-rocket-type="text/javascript">var theChampDefaultLang = 'pt_PT', theChampCloseIconPath = 'https://hojemacau.com.mo/wp-content/plugins/super-socializer/images/close.png';</script>
+		<script type="rocketlazyloadscript">var theChampSiteUrl = 'https://hojemacau.com.mo', theChampVerified = 0, theChampEmailPopup = 0, heateorSsMoreSharePopupSearchText = 'Search';</script>
+			<script type="rocketlazyloadscript"> var theChampFBKey = '', theChampFBLang = 'pt_PT', theChampFbLikeMycred = 0, theChampSsga = 0, theChampCommentNotification = 0, theChampHeateorFcmRecentComments = 0, theChampFbIosLogin = 0; </script>
+						<script type="rocketlazyloadscript" data-rocket-type="text/javascript">var theChampFBCommentUrl = 'https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/'; var theChampFBCommentColor = 'light'; var theChampFBCommentNumPosts = ''; var theChampFBCommentWidth = '100%'; var theChampFBCommentOrderby = 'social'; var theChampCommentingTabs = "wordpress,facebook,disqus", theChampGpCommentsUrl = 'https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/', theChampDisqusShortname = '', theChampScEnabledTabs = 'wordpress,fb', theChampScLabel = 'Leave a reply', theChampScTabLabels = {"wordpress":"Coment\u00e1rios (0)","fb":"Coment\u00e1rios Facebook","disqus":"Disqus Comments"}, theChampGpCommentsWidth = 0, theChampCommentingId = 'respond'</script>
+						<script type="rocketlazyloadscript"> var theChampSharingAjaxUrl = 'https://hojemacau.com.mo/wp-admin/admin-ajax.php', heateorSsFbMessengerAPI = 'https://www.facebook.com/dialog/send?app_id=595489497242932&display=popup&link=%encoded_post_url%&redirect_uri=%encoded_post_url%',heateorSsWhatsappShareAPI = 'web', heateorSsUrlCountFetched = [], heateorSsSharesText = 'Shares', heateorSsShareText = 'Share', theChampPluginIconPath = 'https://hojemacau.com.mo/wp-content/plugins/super-socializer/images/logo.png', theChampSaveSharesLocally = 0, theChampHorizontalSharingCountEnable = 0, theChampVerticalSharingCountEnable = 0, theChampSharingOffset = -10, theChampCounterOffset = -10, theChampMobileStickySharingEnabled = 1, heateorSsCopyLinkMessage = "Link copied.";
+		var heateorSsHorSharingShortUrl = "https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/";var heateorSsVerticalSharingShortUrl = "https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/";		</script>
+			<style type="text/css">
+						.the_champ_button_instagram span.the_champ_svg,a.the_champ_instagram span.the_champ_svg{background:radial-gradient(circle at 30% 107%,#fdf497 0,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+					.the_champ_horizontal_sharing .the_champ_svg,.heateor_ss_standard_follow_icons_container .the_champ_svg{
+					background-color:#d1d1d1!important;background:#d1d1d1!important;
+					color: white;
+				border-width: 0px;
+		border-style: solid;
+		border-color: transparent;
+	}
+		.the_champ_horizontal_sharing span.the_champ_svg:hover,.heateor_ss_standard_follow_icons_container span.the_champ_svg:hover{
+					background-color:#E20000!important;background:#E20000;
+				border-color: transparent;
+	}
+		.the_champ_vertical_sharing span.the_champ_svg,.heateor_ss_floating_follow_icons_container span.the_champ_svg{
+					color: #fff;
+				border-width: 0px;
+		border-style: solid;
+		border-color: transparent;
+	}
+		.the_champ_vertical_sharing span.the_champ_svg:hover,.heateor_ss_floating_follow_icons_container span.the_champ_svg:hover{
+						border-color: transparent;
+		}
+	@media screen and (max-width:783px){.the_champ_vertical_sharing{display:none!important}}div.heateor_ss_mobile_footer{display:none;}@media screen and (max-width:783px){div.the_champ_bottom_sharing div.the_champ_sharing_ul .theChampTCBackground{width:100%!important;background-color:white}div.the_champ_bottom_sharing{width:100%!important;left:0!important;}div.the_champ_bottom_sharing a{width:11.111111111111% !important;margin:0!important;padding:0!important;}div.the_champ_bottom_sharing .the_champ_svg{width:100%!important;}div.the_champ_bottom_sharing div.theChampTotalShareCount{font-size:.7em!important;line-height:28px!important}div.the_champ_bottom_sharing div.theChampTotalShareText{font-size:.5em!important;line-height:0px!important}div.heateor_ss_mobile_footer{display:block;height:40px;}.the_champ_bottom_sharing{padding:0!important;display:block!important;width: auto!important;bottom:-2px!important;top: auto!important;}.the_champ_bottom_sharing .the_champ_square_count{line-height: inherit;}.the_champ_bottom_sharing .theChampSharingArrow{display:none;}.the_champ_bottom_sharing .theChampTCBackground{margin-right: 1.1em !important}}</style>
+	<meta name='robots' content='max-image-preview:large' />
+            <script type="rocketlazyloadscript" data-rocket-type="text/javascript"> var epic_ajax_url = 'https://hojemacau.com.mo/?epic-ajax-request=epic-ne'; </script>
+            <link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Hoje Macau &raquo; Feed" href="https://hojemacau.com.mo/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Hoje Macau &raquo; Feed de comentários" href="https://hojemacau.com.mo/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários de Hoje Macau &raquo; Investigacão | Portugal e China com financiamento conjunto" href="https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://hojemacau.com.mo/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhojemacau.com.mo%2F2026%2F10%2F20%2Finvestigacao-portugal-e-china-com-financiamento-conjunto%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://hojemacau.com.mo/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhojemacau.com.mo%2F2026%2F10%2F20%2Finvestigacao-portugal-e-china-com-financiamento-conjunto%2F&#038;format=xml" />
+<style type="text/css">
+.archive #nav-above,
+					.archive #nav-below,
+					.search #nav-above,
+					.search #nav-below,
+					.blog #nav-below, 
+					.blog #nav-above, 
+					.navigation.paging-navigation, 
+					.navigation.pagination,
+					.pagination.paging-pagination, 
+					.pagination.pagination, 
+					.pagination.loop-pagination, 
+					.bicubic-nav-link, 
+					#page-nav, 
+					.camp-paging, 
+					#reposter_nav-pages, 
+					.unity-post-pagination, 
+					.wordpost_content .nav_post_link { 
+						display: none !important; 
+					}
+					.single-gallery .pagination.gllrpr_pagination {
+						display: block !important; 
+					}</style>
+		
+	<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/issuu-panel/assets/css/issuu-painel-documents.min.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/search-filter-pro/public/assets/css/search-filter.min.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/themes/hoje-macau/style.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/super-socializer/css/front.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/themes/default/style-minimal.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<style id="wpdiscuz-frontend-minimal-css-inline-css">
+ #wpdcom .ql-snow .ql-tooltip[data-mode="link"]::before{content:"Enter link:"}#wpdcom .ql-snow .ql-tooltip.ql-editing a.ql-action::after{content:"Guardar"}
+/*# sourceURL=wpdiscuz-frontend-minimal-css-inline-css */
+</style>
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/css/fa.min.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/css/wpdiscuz-combo.min.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/epic-news-element/assets/fonts/jegicon/jegicon.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/epic-news-element/assets/fonts/font-awesome/font-awesome.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/epic-news-element/assets/css/style.min.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/wp-paginate/css/wp-paginate.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='screen' />
+<script type="rocketlazyloadscript" id="jquery-core-js" src="https://hojemacau.com.mo/wp-content/plugins/jquery-manager/assets/js/jquery-3.5.1.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="jquery-migrate-js" src="https://hojemacau.com.mo/wp-content/plugins/jquery-manager/assets/js/jquery-migrate-3.3.0.min.js?ver=1797180246"></script>
+<script id="search-filter-plugin-build-js-extra">
+var SF_LDATA = {"ajax_url":"https://hojemacau.com.mo/wp-admin/admin-ajax.php","home_url":"https://hojemacau.com.mo/","extensions":[]};
+//# sourceURL=search-filter-plugin-build-js-extra
+</script>
+<script type="rocketlazyloadscript" id="search-filter-plugin-build-js" src="https://hojemacau.com.mo/wp-content/plugins/search-filter-pro/public/assets/js/search-filter-build.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="search-filter-plugin-chosen-js" src="https://hojemacau.com.mo/wp-content/plugins/search-filter-pro/public/assets/js/chosen.jquery.min.js?ver=1797180246"></script>
+<link rel="https://api.w.org/" href="https://hojemacau.com.mo/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://hojemacau.com.mo/wp-json/wp/v2/posts/129073" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://hojemacau.com.mo/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel="canonical" href="https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/" />
+<link rel='shortlink' href='https://hojemacau.com.mo/?p=129073' />
+<link rel="pingback" href="https://hojemacau.com.mo/xmlrpc.php">		<style type="text/css">
+					.site-title,
+			.site-description {
+				position: absolute;
+				clip: rect(1px, 1px, 1px, 1px);
+				}
+					</style>
+		
+<!-- Jetpack Open Graph Tags -->
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Investigacão | Portugal e China com financiamento conjunto" />
+<meta property="og:url" content="https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/" />
+<meta property="og:description" content="O acordo entre as duas nações foi firmado ontem em Pequim e prevê um investimento conjunto em áreas como o oceano e a economia azul, a energia, o clima, a saúde, o envelhecimento saudável e as tecn…" />
+<meta property="article:published_time" content="2026-10-19T20:02:34+00:00" />
+<meta property="article:modified_time" content="2026-10-19T20:02:34+00:00" />
+<meta property="og:site_name" content="Hoje Macau" />
+<meta property="og:image" content="https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="748" />
+<meta property="og:image:alt" content="" />
+<meta property="og:locale" content="pt_PT" />
+<meta name="twitter:text:title" content="Investigacão | Portugal e China com financiamento conjunto" />
+<meta name="twitter:image" content="https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515.jpg?w=640" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- End Jetpack Open Graph Tags -->
+<link rel="icon" href="https://hojemacau.com.mo/wp-content/uploads/2021/01/cropped-favicon-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://hojemacau.com.mo/wp-content/uploads/2021/01/cropped-favicon-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://hojemacau.com.mo/wp-content/uploads/2021/01/cropped-favicon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://hojemacau.com.mo/wp-content/uploads/2021/01/cropped-favicon-270x270.png" />
+<style id="jeg_dynamic_css" type="text/css" data-type="jeg_custom-css"></style><script type="rocketlazyloadscript">
+/*! loadCSS rel=preload polyfill. [c]2017 Filament Group, Inc. MIT License */
+(function(w){"use strict";if(!w.loadCSS){w.loadCSS=function(){}}
+var rp=loadCSS.relpreload={};rp.support=(function(){var ret;try{ret=w.document.createElement("link").relList.supports("preload")}catch(e){ret=!1}
+return function(){return ret}})();rp.bindMediaToggle=function(link){var finalMedia=link.media||"all";function enableStylesheet(){link.media=finalMedia}
+if(link.addEventListener){link.addEventListener("load",enableStylesheet)}else if(link.attachEvent){link.attachEvent("onload",enableStylesheet)}
+setTimeout(function(){link.rel="stylesheet";link.media="only x"});setTimeout(enableStylesheet,3000)};rp.poly=function(){if(rp.support()){return}
+var links=w.document.getElementsByTagName("link");for(var i=0;i<links.length;i++){var link=links[i];if(link.rel==="preload"&&link.getAttribute("as")==="style"&&!link.getAttribute("data-loadcss")){link.setAttribute("data-loadcss",!0);rp.bindMediaToggle(link)}}};if(!rp.support()){rp.poly();var run=w.setInterval(rp.poly,500);if(w.addEventListener){w.addEventListener("load",function(){rp.poly();w.clearInterval(run)})}else if(w.attachEvent){w.attachEvent("onload",function(){rp.poly();w.clearInterval(run)})}}
+if(typeof exports!=="undefined"){exports.loadCSS=loadCSS}
+else{w.loadCSS=loadCSS}}(typeof global!=="undefined"?global:this))
+</script>		<link rel="preconnect" href="https://fonts.gstatic.com">
+	 	 
+	
+	<!-- Google tag (gtag.js) -->
+<script type="rocketlazyloadscript" async src="https://www.googletagmanager.com/gtag/js?id=G-5ML63TGE0Q"></script>
+<script type="rocketlazyloadscript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5ML63TGE0Q');
+</script>
+
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/yet-another-related-posts-plugin/style/related.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+<link rel='preload'  href='https://hojemacau.com.mo/wp-content/plugins/siteorigin-panels/css/front-flex.min.css?ver=1797180246' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.removeAttribute('data-rocket-async')"  media='all' />
+
+</head>
+
+<body data-rsssl=1 class="wp-singular post-template-default single single-post postid-129073 single-format-standard wp-custom-logo wp-theme-hoje-macau siteorigin-panels-before-js">
+<div id="page" class="site">
+	<a class="skip-link screen-reader-text" href="#primary">Skip to content</a>
+
+	<header id="masthead" class="site-header">
+		<div class="site-branding">
+			<a href="https://hojemacau.com.mo/" class="custom-logo-link" rel="home"><img width="414" height="174" src="https://hojemacau.com.mo/wp-content/uploads/2022/10/HM-LOGO-trans.png" class="custom-logo" alt="Hoje Macau" decoding="async" fetchpriority="high" srcset="https://hojemacau.com.mo/wp-content/uploads/2022/10/HM-LOGO-trans.png 414w, https://hojemacau.com.mo/wp-content/uploads/2022/10/HM-LOGO-trans-400x168.png 400w" sizes="(max-width: 414px) 100vw, 414px" /></a>				<p class="site-title"><a href="https://hojemacau.com.mo/" rel="home">Hoje Macau</a></p>
+								<p class="site-description">Jornal em Língua Portuguesa</p>
+					</div><!-- .site-branding -->
+
+		<nav id="site-navigation" class="main-navigation">
+			<button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">Primary Menu</button>
+			<div class="menu-new-menu-container"><ul id="primary-menu" class="menu"><li id="menu-item-58973" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58973"><a href="https://hojemacau.com.mo/seccao/politica/">Política</a></li>
+<li id="menu-item-58972" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58972"><a href="https://hojemacau.com.mo/seccao/sociedade/">Sociedade</a></li>
+<li id="menu-item-59212" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-59212"><a href="https://hojemacau.com.mo/seccao/grande-plano/">Grande Plano</a></li>
+<li id="menu-item-58974" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-58974"><a href="https://hojemacau.com.mo/seccao/china-asia/">China</a></li>
+<li id="menu-item-58978" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58978"><a href="https://hojemacau.com.mo/seccao/desporto/">Desporto</a></li>
+<li id="menu-item-58975" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58975"><a href="https://hojemacau.com.mo/seccao/eventos/">Eventos</a></li>
+<li id="menu-item-58977" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58977"><a href="https://hojemacau.com.mo/seccao/vozes/">Vozes</a></li>
+<li id="menu-item-76010" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-76010"><a href="https://hojemacau.com.mo/seccao/grandebaia/">Grande Baía</a></li>
+<li id="menu-item-80998" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-80998"><a href="https://hojemacau.com.mo/seccao/via-do-meio/">Via do Meio</a></li>
+</ul></div>			
+			<img class="menu_toggle" src="https://hojemacau.com.mo/wp-content/uploads/2020/11/cardapio2.svg" />
+			
+			<div class="hamburger_overlay off">
+			<img class="close" src="https://hojemacau.com.mo/wp-content/uploads/2020/11/close.svg" />
+			
+			
+						    <li id="search-4" class="widget widget_search"><form role="search" method="get" class="search-form" action="https://hojemacau.com.mo/">
+				<label>
+					<span class="screen-reader-text">Pesquisar por:</span>
+					<input type="search" class="search-field" placeholder="Pesquisar &hellip;" value="" name="s" />
+				</label>
+				<input type="submit" class="search-submit" value="Pesquisar" />
+			</form></li>
+<li id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-new-menu-container"><ul id="menu-new-menu" class="menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58973"><a href="https://hojemacau.com.mo/seccao/politica/">Política</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58972"><a href="https://hojemacau.com.mo/seccao/sociedade/">Sociedade</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-59212"><a href="https://hojemacau.com.mo/seccao/grande-plano/">Grande Plano</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-58974"><a href="https://hojemacau.com.mo/seccao/china-asia/">China</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58978"><a href="https://hojemacau.com.mo/seccao/desporto/">Desporto</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58975"><a href="https://hojemacau.com.mo/seccao/eventos/">Eventos</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-58977"><a href="https://hojemacau.com.mo/seccao/vozes/">Vozes</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-76010"><a href="https://hojemacau.com.mo/seccao/grandebaia/">Grande Baía</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-80998"><a href="https://hojemacau.com.mo/seccao/via-do-meio/">Via do Meio</a></li>
+</ul></div></li>
+<li id="sow-editor-3" class="widget widget_sow-editor"><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<hr />
+
+<a class="links_two" href="https://hojemacau.com.mo/ficha-tecnica/">Ficha Técnica</a>
+<a class="links_two" href="https://hojemacau.com.mo/seccao/editorial/">Editorial</a>
+<a class="links_two" href="https://hojemacau.com.mo/em-papel/">Em Papel</a>
+<a class="links_two" href="https://hojemacau.com.mo/politica-de-privacidade/">Política de Privacidade</a>
+<a class="links_two" href="https://hojemacau.com.mo/termos-de-uso/">Termos de Uso</a>
+<br /></div>
+</div></li>
+<li id="sow-editor-2" class="widget widget_sow-editor"><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<div class="social"><a href="https://www.facebook.com/hojemacau" target="_blank" rel="noopener noreferrer"><img decoding="async" class="social_hamburger" src="https://dividebytwo.ovh/wp-content/uploads/2020/11/fb.svg" alt="" /></a> <a href="https://twitter.com/hojemacau" target="_blank" rel="noopener noreferrer"><img decoding="async" class="social_hamburger" src="https://dividebytwo.ovh/wp-content/uploads/2020/11/twitter.svg" alt="" /></a> <!-- <a href="https://dividebytwo.ovh/wp-content/uploads/2020/11/fb.svg" target="_blank" rel="noopener noreferrer"><img decoding="async" class="social_hamburger" src="https://dividebytwo.ovh/wp-content/uploads/2020/11/fb.svg" alt="" /></a></div> --></div>
+</div></li>
+						
+			</div>
+			
+		</nav><!-- #site-navigation -->
+		<img src="https://hojemacau.com.mo/wp-content/uploads/2022/10/Screenshot-2022-10-04-at-12.03.12-AM.png" class="logo_china"/>
+	</header><!-- #masthead -->
+
+	<main id="primary" class="site-main clearfix">
+
+		
+<article id="post-129073" class="post-129073 post type-post status-publish format-standard has-post-thumbnail hentry category-china-asia tag-ensino-superior">
+	<header class="entry-header">
+		<ul class="post-categories">
+	<li><a href="https://hojemacau.com.mo/seccao/china-asia/" rel="category tag">China / Ásia</a></li></ul><h1 class="entry-title">Investigacão | Portugal e China com financiamento conjunto</h1>			<div class="entry-meta">
+				<a href="https://hojemacau.com.mo/autor/hoje-macau/" title="Ver todos os artigos de Hoje Macau" class="author url fn" rel="author">Hoje Macau</a><span class="posted-on"> - <a href="https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/" rel="bookmark"><time class="entry-date published updated" datetime="2026-10-20T04:02:34+08:00">20 Out 2026</time></a></span>			</div><!-- .entry-meta -->
+			</header><!-- .entry-header -->
+	<div class="the_champ_sharing_container the_champ_horizontal_sharing" data-heateor-ss-offset="0" data-super-socializer-href="https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/"><div class="the_champ_sharing_ul"><a aria-label="Facebook" class="the_champ_facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhojemacau.com.mo%2F2026%2F10%2F20%2Finvestigacao-portugal-e-china-com-financiamento-conjunto%2F" title="Facebook" rel="nofollow noopener" target="_blank" style="font-size:24px!important;box-shadow:none;display:inline-block;vertical-align:middle"><span class="the_champ_svg" style="background-color:#0765FE;width:25px;height:25px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:24px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box"><svg style="display:block;border-radius:999px;" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 32 32"><path fill="white" d="M28 16c0-6.627-5.373-12-12-12S4 9.373 4 16c0 5.628 3.875 10.35 9.101 11.647v-7.98h-2.474V16H13.1v-1.58c0-4.085 1.849-5.978 5.859-5.978.76 0 2.072.15 2.608.298v3.325c-.283-.03-.775-.045-1.386-.045-1.967 0-2.728.745-2.728 2.683V16h3.92l-.673 3.667h-3.247v8.245C23.395 27.195 28 22.135 28 16Z"></path></svg></span></a><a aria-label="Twitter" class="the_champ_button_twitter" href="https://twitter.com/intent/tweet?text=Investigac%C3%A3o%20%7C%20Portugal%20e%20China%20com%20financiamento%20conjunto&url=https%3A%2F%2Fhojemacau.com.mo%2F2026%2F10%2F20%2Finvestigacao-portugal-e-china-com-financiamento-conjunto%2F" title="Twitter" rel="nofollow noopener" target="_blank" style="font-size:24px!important;box-shadow:none;display:inline-block;vertical-align:middle"><span class="the_champ_svg the_champ_s__default the_champ_s_twitter" style="background-color:#55acee;width:25px;height:25px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:24px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box"><svg style="display:block;border-radius:999px;" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="-4 -4 39 39"><path d="M28 8.557a9.913 9.913 0 0 1-2.828.775 4.93 4.93 0 0 0 2.166-2.725 9.738 9.738 0 0 1-3.13 1.194 4.92 4.92 0 0 0-3.593-1.55 4.924 4.924 0 0 0-4.794 6.049c-4.09-.21-7.72-2.17-10.15-5.15a4.942 4.942 0 0 0-.665 2.477c0 1.71.87 3.214 2.19 4.1a4.968 4.968 0 0 1-2.23-.616v.06c0 2.39 1.7 4.38 3.952 4.83-.414.115-.85.174-1.297.174-.318 0-.626-.03-.928-.086a4.935 4.935 0 0 0 4.6 3.42 9.893 9.893 0 0 1-6.114 2.107c-.398 0-.79-.023-1.175-.068a13.953 13.953 0 0 0 7.55 2.213c9.056 0 14.01-7.507 14.01-14.013 0-.213-.005-.426-.015-.637.96-.695 1.795-1.56 2.455-2.55z" fill="white"></path></svg></span></a><a aria-label="Linkedin" class="the_champ_button_linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhojemacau.com.mo%2F2026%2F10%2F20%2Finvestigacao-portugal-e-china-com-financiamento-conjunto%2F" title="Linkedin" rel="nofollow noopener" target="_blank" style="font-size:24px!important;box-shadow:none;display:inline-block;vertical-align:middle"><span class="the_champ_svg the_champ_s__default the_champ_s_linkedin" style="background-color:#0077b5;width:25px;height:25px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:24px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box"><svg style="display:block;border-radius:999px;" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 32 32"><path d="M6.227 12.61h4.19v13.48h-4.19V12.61zm2.095-6.7a2.43 2.43 0 0 1 0 4.86c-1.344 0-2.428-1.09-2.428-2.43s1.084-2.43 2.428-2.43m4.72 6.7h4.02v1.84h.058c.56-1.058 1.927-2.176 3.965-2.176 4.238 0 5.02 2.792 5.02 6.42v7.395h-4.183v-6.56c0-1.564-.03-3.574-2.178-3.574-2.18 0-2.514 1.7-2.514 3.46v6.668h-4.187V12.61z" fill="white"></path></svg></span></a><a aria-label="Whatsapp" class="the_champ_whatsapp" href="https://api.whatsapp.com/send?text=Investigac%C3%A3o%20%7C%20Portugal%20e%20China%20com%20financiamento%20conjunto https%3A%2F%2Fhojemacau.com.mo%2F2026%2F10%2F20%2Finvestigacao-portugal-e-china-com-financiamento-conjunto%2F" title="Whatsapp" rel="nofollow noopener" target="_blank" style="font-size:24px!important;box-shadow:none;display:inline-block;vertical-align:middle"><span class="the_champ_svg" style="background-color:#55eb4c;width:25px;height:25px;border-radius:999px;display:inline-block;opacity:1;float:left;font-size:24px;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box"><svg style="display:block;border-radius:999px;" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="-6 -5 40 40"><path class="the_champ_svg_stroke the_champ_no_fill" stroke="white" stroke-width="2" fill="none" d="M 11.579798566743314 24.396926207859085 A 10 10 0 1 0 6.808479557110079 20.73576436351046"></path><path d="M 7 19 l -1 6 l 6 -1" class="the_champ_no_fill the_champ_svg_stroke" stroke="white" stroke-width="2" fill="none"></path><path d="M 10 10 q -1 8 8 11 c 5 -1 0 -6 -1 -3 q -4 -3 -5 -5 c 4 -2 -1 -5 -1 -4" fill="white"></path></svg></span></a><a class="the_champ_more" title="More" rel="nofollow noopener" style="font-size:24px!important;border:0;box-shadow:none;display:inline-block!important;font-size:16px;padding:0 4px;vertical-align: middle;display:inline;" href="https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/" onclick="event.preventDefault()"><span class="the_champ_svg" style="background-color:#ee8e2d;width:25px;height:25px;border-radius:999px;display:inline-block!important;opacity:1;float:left;font-size:32px!important;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle;display:inline;background-repeat:repeat;overflow:hidden;padding:0;cursor:pointer;box-sizing:content-box;" onclick="theChampMoreSharingPopup(this, 'https://hojemacau.com.mo/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/', 'Investigac%C3%A3o%20%7C%20Portugal%20e%20China%20com%20financiamento%20conjunto', '' )"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-.3 0 32 32" version="1.1" width="100%" height="100%" style="display:block;border-radius:999px;" xml:space="preserve"><g><path fill="white" d="M18 14V8h-4v6H8v4h6v6h4v-6h6v-4h-6z" fill-rule="evenodd"></path></g></svg></span></a></div></div>	
+			<div class="post-thumbnail">
+				<img width="2051" height="1279" src="https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" srcset="https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515.jpg 2051w, https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515-400x249.jpg 400w, https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515-1024x639.jpg 1024w, https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515-768x479.jpg 768w, https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515-1536x958.jpg 1536w, https://hojemacau.com.mo/wp-content/uploads/2026/10/W020260910662237248515-2048x1277.jpg 2048w" sizes="(max-width: 2051px) 100vw, 2051px" />			</div><!-- .post-thumbnail -->
+
+			<div class="legenda"></div>
+
+	<div class="entry-content">
+		<p><strong>O acordo entre as duas nações foi firmado ontem em Pequim e prevê um investimento conjunto em áreas como o oceano e a economia azul, a energia, o clima, a saúde, o envelhecimento saudável e as tecnologias médicas, entre outras</strong></p>
+<p>Portugal e China prevêem financiar conjuntamente projectos de investigação científica a partir de 2027, através de mecanismos que serão definidos pela nova Agência para a Investigação e Inovação (AI²), revelou ontem à Lusa o ministro Fernando Alexandre.</p>
+<p>O ministro da Educação, Ciência e Inovação explicou que os instrumentos de financiamento vão ser desenvolvidos no próximo ano, na sequência da X Comissão Mista de Ciência e Tecnologia Portugal – China, realizada ontem em Pequim, após sete anos de interrupção.</p>
+<p>&#8220;Prevemos que haverá financiamento nacional que se juntará a financiamento da China para determinados projectos&#8221;, afirmou Fernando Alexandre em entrevista à Lusa, sublinhando que a selecção deverá obedecer a critérios de transparência e avaliações internacionais.</p>
+<p>A definição dos mecanismos caberá à AI², criada a partir da fusão da Fundação para a Ciência e a Tecnologia (FCT) com a Agência Nacional de Inovação (ANI), que assumirá plenamente as suas funções em 01 de Janeiro de 2027. As parcerias com instituições chinesas serão integradas nos instrumentos de financiamento da agência, à semelhança das colaborações existentes com universidades norte-americanas.</p>
+<p>Fernando Alexandre esclareceu que ainda não estão identificadas instituições para avançar com novos laboratórios conjuntos ou consórcios de investigação, cuja concretização começará a ser preparada em 2027. &#8220;Agora o compromisso é, de facto, em 2027 termos instrumentos concretos&#8221;, afirmou.</p>
+<p>O ministro insistiu que os futuros projectos serão seleccionados através de procedimentos competitivos, com avaliações internacionais, rejeitando decisões discricionárias. &#8220;Temos de fazer tudo com toda a transparência&#8221;, afirmou.</p>
+<p><strong>Compromissos no papel</strong></p>
+<p>A reunião da Comissão Mista terminou com a assinatura de uma declaração conjunta entre Fernando Alexandre e o homólogo chinês, Yin Hejun, que estabelece cinco áreas prioritárias de cooperação científica e tecnológica até 2030.</p>
+<p>Segundo um comunicado do Ministério da Educação, Ciência e Inovação (MECI) enviado à Lusa, as áreas seleccionadas são o oceano e a economia azul; a energia, o clima, as baterias e o hidrogénio; a agricultura, a bioeconomia e a alimentação; a saúde, o envelhecimento saudável e as tecnologias médicas; e a conservação do património cultural através da ciência.</p>
+<p>Questionado sobre os critérios de selecção e a ausência de sectores como a inteligência artificial, semicondutores ou a robótica entre as prioridades identificadas, Fernando Alexandre explicou que foi necessário fazer escolhas, privilegiando domínios com maior potencial de colaboração.</p>
+<p>&#8220;Temos que fazer escolhas. São áreas onde nós temos maior potencial de colaboração&#8221;, disse o ministro. O governante esclareceu que a inteligência artificial foi considerada durante as negociações, mas acabou por ser enquadrada como uma tecnologia transversal às diferentes áreas de investigação.</p>
+<p>&#8220;A inteligência artificial, obviamente, vai ser importante em muitas delas e foi essa uma das razões para não ser identificada&#8221;, explicou. Fernando Alexandre sublinhou ainda que a definição das prioridades portuguesas procura assegurar o alinhamento com as orientações estratégicas da União Europeia.</p>
+<p>O ministro manifestou confiança de que as áreas seleccionadas permitirão dar &#8220;um impulso muito significativo&#8221; à cooperação entre universidades e centros de investigação portugueses e chineses, com benefícios para ambos os países.</p>
+<p><strong>Braços abertos</strong></p>
+<p>A delegação portuguesa integra representantes de cerca de 15 instituições de ensino superior e investigação, que têm participado em visitas a universidades, laboratórios e empresas tecnológicas chinesas.</p>
+<p>Segundo Fernando Alexandre, as instituições visitadas demonstraram uma &#8220;grande receptividade&#8221; ao aprofundamento da colaboração científica, cabendo também à AI² divulgar futuras oportunidades de parceria junto da comunidade académica portuguesa.</p>
+<p>O ministro atribuiu a interrupção da Comissão Mista, que não se reunia desde 2019, à pandemia de covid-19 e à instabilidade política em Portugal e destacou a importância de dar continuidade aos contactos estabelecidos durante a sua anterior deslocação à China, em Junho, quando foi acordada a reactivação da Comissão Mista.</p>
+<p>A declaração conjunta assinada ontem prevê o desenvolvimento de um Programa Conjunto de Acção Portugal – China para a Ciência e a Inovação entre 2027 e 2030, incluindo a possibilidade de criar redes de laboratórios conjuntos, consórcios de investigação e programas de mobilidade.</p>
+<p>O documento sublinha também a necessidade de garantir uma cooperação científica segura, transparente e recíproca, respeitando a liberdade académica, a integridade científica e a legislação aplicável, incluindo as normas europeias. Estão previstos encontros técnicos em 2027, podendo Portugal acolher, em 2028, a XI Comissão Mista de Ciência e Tecnologia.</p>
+	</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+		<span class="cat-links">Posted in <a href="https://hojemacau.com.mo/seccao/china-asia/" rel="category tag">China / Ásia</a></span><span class="tags-links">Temas <a href="https://hojemacau.com.mo/tema/ensino-superior/" rel="tag">ensino superior</a></span>			</footer><!-- .entry-footer -->
+</article><!-- #post-129073 -->
+
+	<nav class="navigation post-navigation" aria-label="Artigos">
+		<h2 class="screen-reader-text">Navegação de artigos</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://hojemacau.com.mo/2026/10/20/jornalista-e-escritor-joaquim-letria-morre-aos-82-anos/" rel="prev"><span class="nav-subtitle">Previous:</span> <span class="nav-title">Jornalista e escritor Joaquim Letria morre aos 82 anos</span></a></div><div class="nav-next"><a href="https://hojemacau.com.mo/2026/10/20/gp-macau-edicao-com-mais-actividades-e-grelhas-de-qualidade-superior/" rel="next"><span class="nav-subtitle">Next:</span> <span class="nav-title">GP Macau | Edição com mais actividades e grelhas de qualidade superior</span></a></div></div>
+	</nav>    <div class="wpdiscuz_top_clearing"></div>
+    <div id='comments' style='width: 0;height: 0;clear: both;margin: 0;padding: 0;'></div><div id='respond' class='comments-area'>    <div id="wpdcom" class="wpdiscuz_unauth wpd-minimal wpd-layout-3 wpd-comments-open">
+                    <div class="wc_social_plugin_wrapper">
+                            </div>
+            <div class="wpd-form-wrap">
+                <div class="wpd-form-head">
+                                            <div class="wpd-sbs-toggle">
+                            <i class="far fa-envelope"></i> <span
+                                class="wpd-sbs-title">Subscrever</span>
+                            <i class="fas fa-caret-down"></i>
+                        </div>
+                                            <div class="wpd-auth">
+                                                <div class="wpd-login">
+                                                    </div>
+                    </div>
+                </div>
+                                                    <div class="wpdiscuz-subscribe-bar wpdiscuz-hidden">
+                                                    <form action="https://hojemacau.com.mo/wp-admin/admin-ajax.php?action=wpdAddSubscription"
+                                  method="post" id="wpdiscuz-subscribe-form">
+                                <div class="wpdiscuz-subscribe-form-intro">Notifique-me de </div>
+                                <div class="wpdiscuz-subscribe-form-option"
+                                     style="width:40%;">
+                                    <select class="wpdiscuz_select" name="wpdiscuzSubscriptionType">
+                                                                                    <option value="post">new follow-up comments</option>
+                                                                                                                                <option
+                                                value="all_comment" >new replies to my comments</option>
+                                                                                </select>
+                                </div>
+                                                                    <div class="wpdiscuz-item wpdiscuz-subscribe-form-email">
+                                        <input class="email" type="email" name="wpdiscuzSubscriptionEmail"
+                                               required="required" value=""
+                                               placeholder="Email"/>
+                                    </div>
+                                                                    <div class="wpdiscuz-subscribe-form-button">
+                                    <input id="wpdiscuz_subscription_button" class="wpd-prim-button wpd_not_clicked"
+                                           type="submit"
+                                           value="›"
+                                           name="wpdiscuz_subscription_button"/>
+                                </div>
+                                <input type="hidden" id="wpdiscuz_subscribe_form_nonce" name="wpdiscuz_subscribe_form_nonce" value="bdee695efd" /><input type="hidden" name="_wp_http_referer" value="/2026/10/20/investigacao-portugal-e-china-com-financiamento-conjunto/" />                            </form>
+                                                </div>
+                            <div
+            class="wpd-form wpd-form-wrapper wpd-main-form-wrapper" id='wpd-main-form-wrapper-0_0'>
+                                        <form  method="post" enctype="multipart/form-data" data-uploading="false" class="wpd_comm_form wpd_main_comm_form"                >
+                                        <div class="wpd-field-comment">
+                        <div class="wpdiscuz-item wc-field-textarea">
+                            <div class="wpdiscuz-textarea-wrap ">
+                                                                                                        <div class="wpd-avatar">
+                                        <img alt='guest' src='https://secure.gravatar.com/avatar/f2963f2376fc113071dc9a4782d18fda0eadd266262cf14d0831b09a62db24fb?s=56&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/f2963f2376fc113071dc9a4782d18fda0eadd266262cf14d0831b09a62db24fb?s=112&#038;d=mm&#038;r=g 2x' class='avatar avatar-56 photo' height='56' width='56' decoding='async'/>                                    </div>
+                                                <div id="wpd-editor-wraper-0_0" style="display: none;">
+                <div id="wpd-editor-char-counter-0_0"
+                     class="wpd-editor-char-counter"></div>
+                <label style="display: none;" for="wc-textarea-0_0">Label</label>
+                <textarea id="wc-textarea-0_0" name="wc_comment"
+                          class="wc_comment wpd-field"></textarea>
+                <div id="wpd-editor-0_0"></div>
+                        <div id="wpd-editor-toolbar-0_0">
+                            <button title="Bold"
+                        class="ql-bold"  ></button>
+                                <button title="Italic"
+                        class="ql-italic"  ></button>
+                                <button title="Underline"
+                        class="ql-underline"  ></button>
+                                <button title="Strike"
+                        class="ql-strike"  ></button>
+                                <button title="Ordered List"
+                        class="ql-list" value='ordered' ></button>
+                                <button title="Unordered List"
+                        class="ql-list" value='bullet' ></button>
+                                <button title="Blockquote"
+                        class="ql-blockquote"  ></button>
+                                <button title="Code Block"
+                        class="ql-code-block"  ></button>
+                                <button title="Link"
+                        class="ql-link"  ></button>
+                                <button title="Source Code"
+                        class="ql-sourcecode"  data-wpde_button_name='sourcecode'>{}</button>
+                                <button title="Spoiler"
+                        class="ql-spoiler"  data-wpde_button_name='spoiler'>[+]</button>
+                            <div class="wpd-editor-buttons-right">
+                <span class='wmu-upload-wrap' wpd-tooltip='Attach an image to this comment' wpd-tooltip-position='left'><label class='wmu-add'><i class='far fa-image'></i><input style='display:none;' class='wmu-add-files' type='file' name='wmu_files'  accept='image/*'/></label></span>            </div>
+        </div>
+                    </div>
+                                        </div>
+                        </div>
+                    </div>
+                    <div class="wpd-form-foot" style='display:none;'>
+                        <div class="wpdiscuz-textarea-foot">
+                                                        <div class="wpdiscuz-button-actions"><div class='wmu-action-wrap'><div class='wmu-tabs wmu-images-tab wmu-hide'></div><div class='wmu-tabs wmu-videos-tab wmu-hide'></div><div class='wmu-tabs wmu-files-tab wmu-hide'></div></div></div>
+                        </div>
+                                <div class="wpd-form-row">
+                    <div class="wpd-form-col-left">
+                        <div class="wpdiscuz-item wc_name-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i
+                            class="fas fa-user"></i>
+                    </div>
+                                    <input id="wc_name-0_0" value="" required='required' aria-required='true'                       class="wc_name wpd-field" type="text"
+                       name="wc_name"
+                       placeholder="Nome*"
+                       maxlength="50" pattern='.{3,50}'                       title="">
+                <label for="wc_name-0_0"
+                       class="wpdlb">Nome*</label>
+                            </div>
+                        <div class="wpdiscuz-item wc_email-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i
+                            class="fas fa-at"></i>
+                    </div>
+                                    <input id="wc_email-0_0" value="" required='required' aria-required='true'                       class="wc_email wpd-field" type="email"
+                       name="wc_email"
+                       placeholder="Email*"/>
+                <label for="wc_email-0_0"
+                       class="wpdlb">Email*</label>
+                            </div>
+                            <div class="wpdiscuz-item wc_website-wrapper wpd-has-icon">
+                                            <div class="wpd-field-icon"><i
+                                class="fas fa-link"></i>
+                        </div>
+                                        <input id="wc_website-0_0" value=""
+                           class="wc_website wpd-field" type="text"
+                           name="wc_website"
+                           placeholder="Website"/>
+                    <label for="wc_website-0_0"
+                           class="wpdlb">Website</label>
+                                    </div>
+                        </div>
+                <div class="wpd-form-col-right">
+                    <div class="wc-field-submit">
+                                                <label class="wpd_label"
+                           wpd-tooltip="Notificar-me de respostas a este comentário">
+                        <input id="wc_notification_new_comment-0_0"
+                               class="wc_notification_new_comment-0_0 wpd_label__checkbox"
+                               value="comment" type="checkbox"
+                               name="wpdiscuz_notification_type" />
+                        <span class="wpd_label__text">
+                                <span class="wpd_label__check">
+                                    <i class="fas fa-bell wpdicon wpdicon-on"></i>
+                                    <i class="fas fa-bell-slash wpdicon wpdicon-off"></i>
+                                </span>
+                            </span>
+                    </label>
+                            <input id="wpd-field-submit-0_0"
+                   class="wc_comm_submit wpd_not_clicked wpd-prim-button" type="submit"
+                   name="submit" value="Publicar Comentário"
+                   aria-label="Publicar Comentário"/>
+        </div>
+                </div>
+                    <div class="clearfix"></div>
+        </div>
+                            </div>
+                                        <input type="hidden" class="wpdiscuz_unique_id" value="0_0"
+                           name="wpdiscuz_unique_id">
+                                    </form>
+                        </div>
+                <div id="wpdiscuz_hidden_secondary_form" style="display: none;">
+                    <div
+            class="wpd-form wpd-form-wrapper wpd-secondary-form-wrapper" id='wpd-secondary-form-wrapper-wpdiscuzuniqueid' style='display: none;'>
+                            <div class="wpd-secondary-forms-social-content"></div>
+                <div class="clearfix"></div>
+                                        <form  method="post" enctype="multipart/form-data" data-uploading="false" class="wpd_comm_form wpd-secondary-form-wrapper"                >
+                                        <div class="wpd-field-comment">
+                        <div class="wpdiscuz-item wc-field-textarea">
+                            <div class="wpdiscuz-textarea-wrap ">
+                                                                                                        <div class="wpd-avatar">
+                                        <img alt='guest' src='https://secure.gravatar.com/avatar/358c3378d2af79ff44a7e0abd1e27e7a24aa582b57b7cee8740680bd95b0cd68?s=56&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/358c3378d2af79ff44a7e0abd1e27e7a24aa582b57b7cee8740680bd95b0cd68?s=112&#038;d=mm&#038;r=g 2x' class='avatar avatar-56 photo' height='56' width='56' decoding='async'/>                                    </div>
+                                                <div id="wpd-editor-wraper-wpdiscuzuniqueid" style="display: none;">
+                <div id="wpd-editor-char-counter-wpdiscuzuniqueid"
+                     class="wpd-editor-char-counter"></div>
+                <label style="display: none;" for="wc-textarea-wpdiscuzuniqueid">Label</label>
+                <textarea id="wc-textarea-wpdiscuzuniqueid" name="wc_comment"
+                          class="wc_comment wpd-field"></textarea>
+                <div id="wpd-editor-wpdiscuzuniqueid"></div>
+                        <div id="wpd-editor-toolbar-wpdiscuzuniqueid">
+                            <button title="Bold"
+                        class="ql-bold"  ></button>
+                                <button title="Italic"
+                        class="ql-italic"  ></button>
+                                <button title="Underline"
+                        class="ql-underline"  ></button>
+                                <button title="Strike"
+                        class="ql-strike"  ></button>
+                                <button title="Ordered List"
+                        class="ql-list" value='ordered' ></button>
+                                <button title="Unordered List"
+                        class="ql-list" value='bullet' ></button>
+                                <button title="Blockquote"
+                        class="ql-blockquote"  ></button>
+                                <button title="Code Block"
+                        class="ql-code-block"  ></button>
+                                <button title="Link"
+                        class="ql-link"  ></button>
+                                <button title="Source Code"
+                        class="ql-sourcecode"  data-wpde_button_name='sourcecode'>{}</button>
+                                <button title="Spoiler"
+                        class="ql-spoiler"  data-wpde_button_name='spoiler'>[+]</button>
+                            <div class="wpd-editor-buttons-right">
+                <span class='wmu-upload-wrap' wpd-tooltip='Attach an image to this comment' wpd-tooltip-position='left'><label class='wmu-add'><i class='far fa-image'></i><input style='display:none;' class='wmu-add-files' type='file' name='wmu_files'  accept='image/*'/></label></span>            </div>
+        </div>
+                    </div>
+                                        </div>
+                        </div>
+                    </div>
+                    <div class="wpd-form-foot" style='display:none;'>
+                        <div class="wpdiscuz-textarea-foot">
+                                                        <div class="wpdiscuz-button-actions"><div class='wmu-action-wrap'><div class='wmu-tabs wmu-images-tab wmu-hide'></div><div class='wmu-tabs wmu-videos-tab wmu-hide'></div><div class='wmu-tabs wmu-files-tab wmu-hide'></div></div></div>
+                        </div>
+                                <div class="wpd-form-row">
+                    <div class="wpd-form-col-left">
+                        <div class="wpdiscuz-item wc_name-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i
+                            class="fas fa-user"></i>
+                    </div>
+                                    <input id="wc_name-wpdiscuzuniqueid" value="" required='required' aria-required='true'                       class="wc_name wpd-field" type="text"
+                       name="wc_name"
+                       placeholder="Nome*"
+                       maxlength="50" pattern='.{3,50}'                       title="">
+                <label for="wc_name-wpdiscuzuniqueid"
+                       class="wpdlb">Nome*</label>
+                            </div>
+                        <div class="wpdiscuz-item wc_email-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i
+                            class="fas fa-at"></i>
+                    </div>
+                                    <input id="wc_email-wpdiscuzuniqueid" value="" required='required' aria-required='true'                       class="wc_email wpd-field" type="email"
+                       name="wc_email"
+                       placeholder="Email*"/>
+                <label for="wc_email-wpdiscuzuniqueid"
+                       class="wpdlb">Email*</label>
+                            </div>
+                            <div class="wpdiscuz-item wc_website-wrapper wpd-has-icon">
+                                            <div class="wpd-field-icon"><i
+                                class="fas fa-link"></i>
+                        </div>
+                                        <input id="wc_website-wpdiscuzuniqueid" value=""
+                           class="wc_website wpd-field" type="text"
+                           name="wc_website"
+                           placeholder="Website"/>
+                    <label for="wc_website-wpdiscuzuniqueid"
+                           class="wpdlb">Website</label>
+                                    </div>
+                        </div>
+                <div class="wpd-form-col-right">
+                    <div class="wc-field-submit">
+                                                <label class="wpd_label"
+                           wpd-tooltip="Notificar-me de respostas a este comentário">
+                        <input id="wc_notification_new_comment-wpdiscuzuniqueid"
+                               class="wc_notification_new_comment-wpdiscuzuniqueid wpd_label__checkbox"
+                               value="comment" type="checkbox"
+                               name="wpdiscuz_notification_type" />
+                        <span class="wpd_label__text">
+                                <span class="wpd_label__check">
+                                    <i class="fas fa-bell wpdicon wpdicon-on"></i>
+                                    <i class="fas fa-bell-slash wpdicon wpdicon-off"></i>
+                                </span>
+                            </span>
+                    </label>
+                            <input id="wpd-field-submit-wpdiscuzuniqueid"
+                   class="wc_comm_submit wpd_not_clicked wpd-prim-button" type="submit"
+                   name="submit" value="Publicar Comentário"
+                   aria-label="Publicar Comentário"/>
+        </div>
+                </div>
+                    <div class="clearfix"></div>
+        </div>
+                            </div>
+                                        <input type="hidden" class="wpdiscuz_unique_id" value="wpdiscuzuniqueid"
+                           name="wpdiscuz_unique_id">
+                                    </form>
+                        </div>
+                </div>
+                    </div>
+                        <div id="wpd-threads" class="wpd-thread-wrapper">
+                <div class="wpd-thread-head">
+                    <div class="wpd-thread-info "
+                         data-comments-count="0">
+                        <span class='wpdtc' title='0'>0</span> Comentários                    </div>
+                                        <div class="wpd-space"></div>
+                    <div class="wpd-thread-filter">
+                                                    <div class="wpd-filter wpdf-reacted wpd_not_clicked wpdiscuz-hidden" data-filter-type="most_reacted"
+                                 wpd-tooltip="Comentários mais recentes">
+                                <i class="fas fa-bolt"></i></div>
+                                                        <div class="wpd-filter wpdf-hottest wpd_not_clicked wpdiscuz-hidden" data-filter-type="hottest_thread"
+                                 wpd-tooltip="O artigo mais comentado">
+                                <i class="fas fa-fire"></i></div>
+                                                        <div class="wpd-filter wpdf-sorting wpdiscuz-hidden">
+                                                                        <span class="wpdiscuz-sort-button wpdiscuz-date-sort-asc wpdiscuz-sort-button-active"
+                                              data-sorting="oldest">Mais Antigo</span>
+                                                                        <i class="fas fa-sort-down"></i>
+                                <div class="wpdiscuz-sort-buttons">
+                                                                            <span class="wpdiscuz-sort-button wpdiscuz-date-sort-desc"
+                                              data-sorting="newest">Mais Recente</span>
+                                                                                <span class="wpdiscuz-sort-button wpdiscuz-vote-sort-up"
+                                              data-sorting="by_vote">Mais Votado</span>
+                                                                        </div>
+                            </div>
+                                                </div>
+                    <div class="wpd-filter-container wpdiscuz-hidden"></div>
+                </div>
+                                <div class="wpd-thread-list">
+                                        <div class="wpdiscuz-comment-pagination">
+                                            </div>
+                </div>
+            </div>
+                </div>
+        </div>
+    <div id="wpdiscuz-loading-bar"
+         class="wpdiscuz-loading-bar-unauth"></div>
+    <div id="wpdiscuz-comment-message"
+         class="wpdiscuz-comment-message-unauth"></div>
+    		
+<aside id="secondary" class="widget-area">
+	<section id="search-1" class="widget widget_search"><form role="search" method="get" class="search-form" action="https://hojemacau.com.mo/">
+				<label>
+					<span class="screen-reader-text">Pesquisar por:</span>
+					<input type="search" class="search-field" placeholder="Pesquisar &hellip;" value="" name="s" />
+				</label>
+				<input type="submit" class="search-submit" value="Pesquisar" />
+			</form></section>
+		<section id="recent-posts-1" class="widget widget_recent_entries">
+		<h2 class="widget-title">Últimas Notícias</h2>
+		<ul>
+											<li>
+					<a href="https://hojemacau.com.mo/2026/12/11/empresas-chinesas-rejeitam-restricoes-discriminatorias-na-uniao-europeia/">Empresas chinesas rejeitam &#8220;restrições discriminatórias&#8221; na União Europeia</a>
+											<span class="post-date">11 Dez 2026</span>
+									</li>
+											<li>
+					<a href="https://hojemacau.com.mo/2026/12/11/aam-vong-hin-fai-mantem-se-como-presidente/">AAM | Vong Hin Fai mantém-se como presidente</a>
+											<span class="post-date">11 Dez 2026</span>
+									</li>
+											<li>
+					<a href="https://hojemacau.com.mo/2026/12/11/oficio-de-edicao-oficio-de-leitura/">Ofício de edição, ofício de leitura</a>
+											<span class="post-date">11 Dez 2026</span>
+									</li>
+											<li>
+					<a href="https://hojemacau.com.mo/2026/12/11/cabo-verde-xi-jinping-felicita-jose-maria-neves-pela-reeleicao-e-destaca-a-amizade-tradicional-entre-os-dois-paises/">Cabo Verde | Xi Jinping felicita José Maria Neves pela reeleição e destaca a “amizade tradicional” entre os dois países</a>
+											<span class="post-date">11 Dez 2026</span>
+									</li>
+											<li>
+					<a href="https://hojemacau.com.mo/2026/12/11/mar-do-sul-china-assegura-controlo/">Mar do Sul | China assegura controlo</a>
+											<span class="post-date">11 Dez 2026</span>
+									</li>
+					</ul>
+
+		</section><section id="yarpp_widget-2" class="widget widget_yarpp_widget"><h2 class="widget-title">Artigos Relacionados</h2><div class='yarpp yarpp-related yarpp-related-widget yarpp-template-list'>
+<ol><li><a href="https://hojemacau.com.mo/2017/06/19/china-estudantes-estrangeiros-obrigados-a-ter-disciplinas-sobre-a-nacao/" rel="bookmark">China | Estudantes estrangeiros obrigados a ter disciplinas sobre a nação</a></li><li><a href="https://hojemacau.com.mo/2018/02/21/43-por-cento-dos-estudantes-chineses-entram-para-a-universidade/" rel="bookmark">43 por cento dos estudantes chineses entram para a universidade</a></li><li><a href="https://hojemacau.com.mo/2018/08/09/ensino-superior-seis-pessoas-presas-por-cabular-em-exames/" rel="bookmark">Ensino Superior | Seis pessoas presas por cabular em exames</a></li><li><a href="https://hojemacau.com.mo/2019/06/04/china-apela-a-estudantes-para-avaliarem-riscos-antes-de-irem-estudar-para-eua/" rel="bookmark">China apela a estudantes para avaliarem riscos antes de irem estudar para EUA</a></li></ol>
+</div>
+</section></aside><!-- #secondary -->
+	</main><!-- #main -->
+
+	<div class="footer_wrapper">
+	
+		<li id="siteorigin-panels-builder-2" class="widget widget_siteorigin-panels-builder"><div id="pl-w5fdb66ed2f267"  class="panel-layout" ><div id="pg-w5fdb66ed2f267-0"  class="panel-grid panel-has-style" ><div class="panel-row-style panel-row-style-for-w5fdb66ed2f267-0" ><div id="pgc-w5fdb66ed2f267-0-0"  class="panel-grid-cell" ><div id="panel-w5fdb66ed2f267-0-0-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="0" ><div class="Issu_papel panel-widget-style panel-widget-style-for-w5fdb66ed2f267-0-0-0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><em><strong>Issuu Panel:</strong> An error occurred while we try list your publications</em></p>
+</div>
+</div></div></div></div><div id="pgc-w5fdb66ed2f267-0-1"  class="panel-grid-cell" ><div id="panel-w5fdb66ed2f267-0-1-0" class="so-panel widget widget_sow-editor panel-first-child panel-last-child" data-index="1" ><div class="footer_txt panel-widget-style panel-widget-style-for-w5fdb66ed2f267-0-1-0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<h4>Jornal em Língua Portuguesa</h4>
+<h2>Este é o jornal Hoje Macau na internet. Somos as notícias, a análise, a opinião e muito mais, em língua portuguesa, na Região Administrativa Especial de Macau.</h2>
+<p><a style="color:white;" href="https://hojemacau.com.mo/em-papel/">ver todas</a></p>
+</div>
+</div></div></div></div><div id="pgc-w5fdb66ed2f267-0-2"  class="panel-grid-cell" ><div id="panel-w5fdb66ed2f267-0-2-0" class="so-panel widget widget_tag_cloud panel-first-child panel-last-child" data-index="2" ><div class="tag_cloud panel-widget-style panel-widget-style-for-w5fdb66ed2f267-0-2-0" ><h3 class="widget-title">Temas</h3><div class="tagcloud"><a href="https://hojemacau.com.mo/seccao/vozes/a-canhota/" class="tag-cloud-link tag-link-1884 tag-link-position-1" style="font-size: 9.0952380952381pt;" aria-label="A Canhota (28 itens)">A Canhota</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/ai-portugal/" class="tag-cloud-link tag-link-11957 tag-link-position-2" style="font-size: 13.857142857143pt;" aria-label="Ai Portugal (287 itens)">Ai Portugal</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/antropofobias/" class="tag-cloud-link tag-link-1956 tag-link-position-3" style="font-size: 9.047619047619pt;" aria-label="Antropofobias (27 itens)">Antropofobias</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/a-outra-face/" class="tag-cloud-link tag-link-312 tag-link-position-4" style="font-size: 10.095238095238pt;" aria-label="A outra face (46 itens)">A outra face</a>
+<a href="https://hojemacau.com.mo/seccao/artes-letras-e-ideias/" class="tag-cloud-link tag-link-11910 tag-link-position-5" style="font-size: 13.52380952381pt;" aria-label="Artes, Letras e Ideias (246 itens)">Artes, Letras e Ideias</a>
+<a href="https://hojemacau.com.mo/seccao/breves/" class="tag-cloud-link tag-link-1 tag-link-position-6" style="font-size: 17.142857142857pt;" aria-label="Breves (1.427 itens)">Breves</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/cartografias/" class="tag-cloud-link tag-link-10562 tag-link-position-7" style="font-size: 10.52380952381pt;" aria-label="Cartografias (56 itens)">Cartografias</a>
+<a href="https://hojemacau.com.mo/seccao/artes-letras-e-ideias/cartografias-artes-letras-e-ideias/" class="tag-cloud-link tag-link-11954 tag-link-position-8" style="font-size: 8.7142857142857pt;" aria-label="Cartografias (23 itens)">Cartografias</a>
+<a href="https://hojemacau.com.mo/seccao/china-asia/" class="tag-cloud-link tag-link-3 tag-link-position-9" style="font-size: 21.285714285714pt;" aria-label="China / Ásia (10.366 itens)">China / Ásia</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/cronico-oriente/" class="tag-cloud-link tag-link-10631 tag-link-position-10" style="font-size: 8pt;" aria-label="Crónico Oriente (16 itens)">Crónico Oriente</a>
+<a href="https://hojemacau.com.mo/seccao/desporto/" class="tag-cloud-link tag-link-4 tag-link-position-11" style="font-size: 17.380952380952pt;" aria-label="Desporto (1.600 itens)">Desporto</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/de-tudo-e-de-nada/" class="tag-cloud-link tag-link-240 tag-link-position-12" style="font-size: 11pt;" aria-label="de tudo e de nada (71 itens)">de tudo e de nada</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/divina-comedia/" class="tag-cloud-link tag-link-7836 tag-link-position-13" style="font-size: 11.761904761905pt;" aria-label="Divina Comédia (103 itens)">Divina Comédia</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/diarios-de-prospero/" class="tag-cloud-link tag-link-2517 tag-link-position-14" style="font-size: 13.333333333333pt;" aria-label="Diários de Próspero (225 itens)">Diários de Próspero</a>
+<a href="https://hojemacau.com.mo/seccao/artes-letras-e-ideias/diarios-de-prospero-artes-letras-e-ideias/" class="tag-cloud-link tag-link-11930 tag-link-position-15" style="font-size: 9.1904761904762pt;" aria-label="Diários de Próspero (29 itens)">Diários de Próspero</a>
+<a href="https://hojemacau.com.mo/seccao/editorial/" class="tag-cloud-link tag-link-45 tag-link-position-16" style="font-size: 11.095238095238pt;" aria-label="Editorial (74 itens)">Editorial</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/em-modo-de-perguntar/" class="tag-cloud-link tag-link-2527 tag-link-position-17" style="font-size: 9.6190476190476pt;" aria-label="Em modo de perguntar (36 itens)">Em modo de perguntar</a>
+<a href="https://hojemacau.com.mo/seccao/entrevista/" class="tag-cloud-link tag-link-6 tag-link-position-18" style="font-size: 15.571428571429pt;" aria-label="Entrevista (657 itens)">Entrevista</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/estendais/" class="tag-cloud-link tag-link-8281 tag-link-position-19" style="font-size: 10.095238095238pt;" aria-label="Estendais (46 itens)">Estendais</a>
+<a href="https://hojemacau.com.mo/seccao/eventos/" class="tag-cloud-link tag-link-7 tag-link-position-20" style="font-size: 19.857142857143pt;" aria-label="Eventos (5.188 itens)">Eventos</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/expectoracao/" class="tag-cloud-link tag-link-11330 tag-link-position-21" style="font-size: 8.2380952380952pt;" aria-label="Expectoração (18 itens)">Expectoração</a>
+<a href="https://hojemacau.com.mo/seccao/eventos/festival-internacional-de-cinema-especial/" class="tag-cloud-link tag-link-2559 tag-link-position-22" style="font-size: 10.333333333333pt;" aria-label="Festival Internacional de Cinema - Especial (52 itens)">Festival Internacional de Cinema - Especial</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/fichas-de-leitura/" class="tag-cloud-link tag-link-93 tag-link-position-23" style="font-size: 11.047619047619pt;" aria-label="Fichas de Leitura (73 itens)">Fichas de Leitura</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/folhetim/" class="tag-cloud-link tag-link-9183 tag-link-position-24" style="font-size: 8.6190476190476pt;" aria-label="Folhetim (22 itens)">Folhetim</a>
+<a href="https://hojemacau.com.mo/seccao/grandebaia/" class="tag-cloud-link tag-link-14718 tag-link-position-25" style="font-size: 9.4285714285714pt;" aria-label="Grande Baía (33 itens)">Grande Baía</a>
+<a href="https://hojemacau.com.mo/seccao/grande-plano/" class="tag-cloud-link tag-link-12218 tag-link-position-26" style="font-size: 15.857142857143pt;" aria-label="Grande Plano (763 itens)">Grande Plano</a>
+<a href="https://hojemacau.com.mo/seccao/desporto/grande-premio-de-macau/" class="tag-cloud-link tag-link-1154 tag-link-position-27" style="font-size: 13.095238095238pt;" aria-label="Grande Prémio de Macau (200 itens)">Grande Prémio de Macau</a>
+<a href="https://hojemacau.com.mo/seccao/h/" class="tag-cloud-link tag-link-11909 tag-link-position-28" style="font-size: 11.904761904762pt;" aria-label="h (112 itens)">h</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/" class="tag-cloud-link tag-link-10 tag-link-position-29" style="font-size: 18.333333333333pt;" aria-label="h | Artes, Letras e Ideias (2.528 itens)">h | Artes, Letras e Ideias</a>
+<a href="https://hojemacau.com.mo/seccao/h-artes-letras-e-ideias/iluminacao-artificial/" class="tag-cloud-link tag-link-3823 tag-link-position-30" style="font-size: 8.6190476190476pt;" aria-label="Iluminação Artificial (22 itens)">Iluminação Artificial</a>
+<a href="https://hojemacau.com.mo/seccao/internacional/" class="tag-cloud-link tag-link-2524 tag-link-position-31" style="font-size: 14.571428571429pt;" aria-label="Internacional (402 itens)">Internacional</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/macau-visto-de-hong-kong/" class="tag-cloud-link tag-link-40 tag-link-position-32" style="font-size: 15pt;" aria-label="Macau Visto de Hong Kong (500 itens)">Macau Visto de Hong Kong</a>
+<a href="https://hojemacau.com.mo/seccao/manchete/" class="tag-cloud-link tag-link-2 tag-link-position-33" style="font-size: 21.714285714286pt;" aria-label="Manchete (12.739 itens)">Manchete</a>
+<a href="https://hojemacau.com.mo/seccao/pessoas/perfil/" class="tag-cloud-link tag-link-21 tag-link-position-34" style="font-size: 12.142857142857pt;" aria-label="Perfil (126 itens)">Perfil</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/perspectivas/" class="tag-cloud-link tag-link-380 tag-link-position-35" style="font-size: 14.047619047619pt;" aria-label="Perspectivas (314 itens)">Perspectivas</a>
+<a href="https://hojemacau.com.mo/seccao/pessoas/" class="tag-cloud-link tag-link-14 tag-link-position-36" style="font-size: 13.380952380952pt;" aria-label="Pessoas (227 itens)">Pessoas</a>
+<a href="https://hojemacau.com.mo/seccao/politica/" class="tag-cloud-link tag-link-15 tag-link-position-37" style="font-size: 21.571428571429pt;" aria-label="Política (11.932 itens)">Política</a>
+<a href="https://hojemacau.com.mo/seccao/reportagem/" class="tag-cloud-link tag-link-16 tag-link-position-38" style="font-size: 12.666666666667pt;" aria-label="Reportagem (161 itens)">Reportagem</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/sexanalise/" class="tag-cloud-link tag-link-199 tag-link-position-39" style="font-size: 14.095238095238pt;" aria-label="Sexanálise (319 itens)">Sexanálise</a>
+<a href="https://hojemacau.com.mo/seccao/sociedade/" class="tag-cloud-link tag-link-17 tag-link-position-40" style="font-size: 22pt;" aria-label="Sociedade (14.877 itens)">Sociedade</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/sorrindo-sempre/" class="tag-cloud-link tag-link-44 tag-link-position-41" style="font-size: 8.7142857142857pt;" aria-label="Sorrindo Sempre (23 itens)">Sorrindo Sempre</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/um-grito-no-deserto/" class="tag-cloud-link tag-link-41 tag-link-position-42" style="font-size: 13.619047619048pt;" aria-label="Um Grito no Deserto (259 itens)">Um Grito no Deserto</a>
+<a href="https://hojemacau.com.mo/seccao/via-do-meio/" class="tag-cloud-link tag-link-15361 tag-link-position-43" style="font-size: 15.142857142857pt;" aria-label="Via do Meio (533 itens)">Via do Meio</a>
+<a href="https://hojemacau.com.mo/seccao/vozes/" class="tag-cloud-link tag-link-13 tag-link-position-44" style="font-size: 18.714285714286pt;" aria-label="Vozes (3.025 itens)">Vozes</a>
+<a href="https://hojemacau.com.mo/seccao/pessoas/ocios-negocios/" class="tag-cloud-link tag-link-20 tag-link-position-45" style="font-size: 12.238095238095pt;" aria-label="Ócios &amp; Negócios (131 itens)">Ócios &amp; Negócios</a></div>
+</div></div></div></div></div><div id="pg-w5fdb66ed2f267-1"  class="panel-grid panel-has-style" ><div class="footer_bot panel-row-style panel-row-style-for-w5fdb66ed2f267-1" ><div id="pgc-w5fdb66ed2f267-1-0"  class="panel-grid-cell" ><div id="panel-w5fdb66ed2f267-1-0-0" class="so-panel widget widget_phpeverywherewidget phpeverywherewidget panel-first-child panel-last-child" data-index="3" ><h3 class="widget-title"> </h3>©2026 Fábrica de Notícias, Lda. / Website by <a href="https://dividebytwo.pt" target="_blank" style="color:white;">Divide by Two</a></div></div><div id="pgc-w5fdb66ed2f267-1-1"  class="panel-grid-cell" ><div id="panel-w5fdb66ed2f267-1-1-0" class="so-panel widget widget_nav_menu panel-first-child panel-last-child" data-index="4" ><div class="menu-footer-menu-container"><ul id="menu-footer-menu" class="menu"><li id="menu-item-543" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-543"><a href="#">Início</a></li>
+<li id="menu-item-59293" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59293"><a href="https://hojemacau.com.mo/ficha-tecnica/">Ficha Técnica</a></li>
+<li id="menu-item-1074" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1074"><a href="https://hojemacau.com.mo/seccao/editorial/">Editorial</a></li>
+<li id="menu-item-59283" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59283"><a href="https://hojemacau.com.mo/em-papel/">Em Papel</a></li>
+</ul></div></div></div></div></div></div></li>
+		
+	</div>
+</div><!-- #page -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hoje-macau/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<span id='wpdUserContentInfoAnchor' style='display:none;' rel='#wpdUserContentInfo' data-wpd-lity>wpDiscuz</span><div id='wpdUserContentInfo' style='overflow:auto;background:#FDFDF6;padding:20px;width:760px;max-width:100%;border-radius:6px;' class='lity-hide'></div><div id='wpd-editor-source-code-wrapper-bg'></div><div id='wpd-editor-source-code-wrapper'><textarea id='wpd-editor-source-code'></textarea><button id='wpd-insert-source-code'>Insert</button><input type='hidden' id='wpd-editor-uid' /></div>	<div id="fb-root"></div>
+	<style media="all" id="siteorigin-panels-layouts-footer">/* Layout w5fdb66ed2f267 */ #pgc-w5fdb66ed2f267-0-0 { width:15%;width:calc(15% - ( 0.85 * 30px ) ) } #pgc-w5fdb66ed2f267-0-1 { width:35%;width:calc(35% - ( 0.65 * 30px ) ) } #pgc-w5fdb66ed2f267-0-2 , #pgc-w5fdb66ed2f267-1-0 , #pgc-w5fdb66ed2f267-1-1 { width:50%;width:calc(50% - ( 0.5 * 30px ) ) } #pl-w5fdb66ed2f267 .so-panel:last-of-type { margin-bottom:0px } #pg-w5fdb66ed2f267-0> .panel-row-style { padding:30px 0px 0px 0px } #pg-w5fdb66ed2f267-0.panel-has-style > .panel-row-style, #pg-w5fdb66ed2f267-0.panel-no-style , #pg-w5fdb66ed2f267-1.panel-has-style > .panel-row-style, #pg-w5fdb66ed2f267-1.panel-no-style { -webkit-align-items:flex-start;align-items:flex-start } #panel-w5fdb66ed2f267-0-0-0> .panel-widget-style { margin-top:0px } #pgc-w5fdb66ed2f267-0-1 { align-self:auto } #panel-w5fdb66ed2f267-0-2-0> .panel-widget-style { padding:0% 0% 0% 10% } #pg-w5fdb66ed2f267-1> .panel-row-style { padding:40px 0px 0px 0px } @media (max-width:1024px){ #pl-w5fdb66ed2f267 .panel-grid-cell { padding:0 } #pg-w5fdb66ed2f267-0 .panel-grid-cell-empty , #pg-w5fdb66ed2f267-1 .panel-grid-cell-empty { display:none } #pl-w5fdb66ed2f267 .panel-grid .panel-grid-cell-mobile-last { margin-bottom:0px }  } </style><script type="rocketlazyloadscript" id="issuu-panel-simple-reader-js" src="https://hojemacau.com.mo/wp-content/plugins/issuu-panel/includes/reader/js/jquery.issuupanelreader.min.js?ver=1797180246"></script>
+<script id="issuu-panel-reader-js-extra">
+var issuuPanelReaderObject = {"adminAjax":"https://hojemacau.com.mo/wp-admin/admin-ajax.php"};
+//# sourceURL=issuu-panel-reader-js-extra
+</script>
+<script type="rocketlazyloadscript" id="issuu-panel-reader-js" src="https://hojemacau.com.mo/wp-content/plugins/issuu-panel/assets/js/issuu-panel-reader.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script type="rocketlazyloadscript" id="jquery-ui-core-js" src="https://hojemacau.com.mo/wp-includes/js/jquery/ui/core.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="jquery-ui-datepicker-js" src="https://hojemacau.com.mo/wp-includes/js/jquery/ui/datepicker.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="jquery-ui-datepicker-js-after">
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Fechar","currentText":"Hoje","monthNames":["Janeiro","Fevereiro","Mar\u00e7o","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],"monthNamesShort":["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"],"nextText":"Seguinte","prevText":"Anterior","dayNames":["Domingo","Segunda-feira","Ter\u00e7a-feira","Quarta-feira","Quinta-feira","Sexta-feira","S\u00e1bado"],"dayNamesShort":["Dom","Seg","Ter","Qua","Qui","Sex","S\u00e1b"],"dayNamesMin":["D","S","T","Q","Q","S","S"],"dateFormat":"d M yy","firstDay":1,"isRTL":false});});
+//# sourceURL=jquery-ui-datepicker-js-after
+</script>
+<script type="rocketlazyloadscript" data-minify="1" id="hoje-macau-navigation-js" src="https://hojemacau.com.mo/wp-content/cache/min/1/wp-content/themes/hoje-macau/js/navigation.js?ver=1769336138"></script>
+<script type="rocketlazyloadscript" async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="https://hojemacau.com.mo/wp-includes/js/comment-reply.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" data-minify="1" id="the_champ_ss_general_scripts-js" src="https://hojemacau.com.mo/wp-content/cache/min/1/wp-content/plugins/super-socializer/js/front/social_login/general.js?ver=1769336138"></script>
+<script type="rocketlazyloadscript" data-minify="1" id="the_champ_fb_sdk-js" src="https://hojemacau.com.mo/wp-content/cache/min/1/wp-content/plugins/super-socializer/js/front/facebook/sdk.js?ver=1769336138"></script>
+<script type="rocketlazyloadscript" data-minify="1" id="the_champ_fb_commenting-js" src="https://hojemacau.com.mo/wp-content/cache/min/1/wp-content/plugins/super-socializer/js/front/facebook/commenting.js?ver=1769336138"></script>
+<script type="rocketlazyloadscript" data-minify="1" id="the_champ_share_counts-js" src="https://hojemacau.com.mo/wp-content/cache/min/1/wp-content/plugins/super-socializer/js/front/sharing/sharing.js?ver=1769336138"></script>
+<script id="wpdiscuz-combo-js-js-extra">
+var wpdiscuzAjaxObj = {"wc_hide_replies_text":"Ocultar Respostas","wc_show_replies_text":"Ver Respostas","wc_msg_required_fields":"Please fill out required fields","wc_msg_comment_is_trash":"This comment is not acceptable.","wc_msg_comment_is_spam":"This comment is not acceptable.","wc_invalid_field":"A informa\u00e7\u00e3o de algum campo \u00e9 inv\u00e1lida","wc_error_empty_text":"preencha este campo para comentar","wc_error_url_text":"o url \u00e9 inv\u00e1lido","wc_error_email_text":"o endere\u00e7o de email \u00e9 inv\u00e1lido","wc_invalid_captcha":"Captcha Inv\u00e1lida","wc_login_to_vote":"Fa\u00e7a o login para votar","wc_deny_voting_from_same_ip":"N\u00e3o tem permiss\u00e3o para votar neste coment\u00e1rio","wc_self_vote":"N\u00e3o pode votar no seu coment\u00e1rio","wc_vote_only_one_time":"J\u00e1 votou neste coment\u00e1rio","wc_voting_error":"Erro ao votar","wc_banned_user":"You are banned","wc_rate_limit_exceeded":"Too many requests. Please slow down.","wc_comment_edit_not_possible":"Sorry, this comment is no longer possible to edit","wc_comment_not_updated":"Lamentamos, mas o coment\u00e1rio n\u00e3o foi atualizado","wc_comment_not_edited":"Voc\u00ea n\u00e3o fez nenhuma altera\u00e7\u00e3o","wc_msg_input_min_length":"Input is too short","wc_msg_input_max_length":"Input is too long","wc_spoiler_title":"Spoiler Title","wc_cannot_rate_again":"N\u00e3o pode classificar de novo","wc_not_allowed_to_rate":"N\u00e3o \u00e9 permitido classificar aqui","wc_confirm_rate_edit":"Are you sure you want to edit your rate?","wc_follow_user":"Seguir este utilizador","wc_unfollow_user":"Unfollow this user","wc_follow_success":"You started following this comment author","wc_follow_canceled":"You stopped following this comment author.","wc_follow_email_confirm":"Please check your email and confirm the user following request.","wc_follow_email_confirm_fail":"Sorry, we couldn't send confirmation email.","wc_follow_login_to_follow":"Please login to follow users.","wc_follow_impossible":"We are sorry, but you can't follow this user.","wc_follow_not_added":"Following failed. Please try again later.","wc_inline_feedbacks":"Inline Feedbacks","wc_inline_comments_view_all":"Ver todos os coment\u00e1rios","is_user_logged_in":"","commentListLoadType":"0","commentListUpdateType":"0","commentListUpdateTimer":"30","liveUpdateGuests":"0","wordpressThreadCommentsDepth":"5","wordpressIsPaginate":"","commentTextMaxLength":"0","replyTextMaxLength":"0","commentTextMinLength":"1","replyTextMinLength":"1","storeCommenterData":"100000","socialLoginAgreementCheckbox":"1","enableFbLogin":"1","enableFbShare":"0","facebookAppID":"hojemacau","enableGoogleLogin":"0","cookiehash":"4b06a61389e79b49b89264d5dd142b19","isLoadOnlyParentComments":"0","scrollToComment":"1","commentFormView":"collapsed","enableDropAnimation":"1","isNativeAjaxEnabled":"1","userInteractionCheck":"1","enableBubble":"0","bubbleLiveUpdate":"0","bubbleHintTimeout":"45","bubbleHintHideTimeout":"10","cookieHideBubbleHint":"wpdiscuz_hide_bubble_hint","bubbleHintShowOnce":"1","bubbleHintCookieExpires":"7","bubbleShowNewCommentMessage":"1","bubbleLocation":"left_corner","firstLoadWithAjax":"0","wc_copied_to_clipboard":"Copiado!","inlineFeedbackAttractionType":"disable","antispamFieldPrefixes":["ak_","akismet_comment_nonce","la_sentinelle_"],"loadRichEditor":"1","wpDiscuzReCaptchaSK":"","wpDiscuzReCaptchaTheme":"light","wpDiscuzReCaptchaVersion":"2.0","wc_captcha_show_for_guest":"0","wc_captcha_show_for_members":"0","wpDiscuzIsShowOnSubscribeForm":"0","wmuEnabled":"1","wmuInput":"wmu_files","wmuMaxFileCount":"1","wmuMaxFileSize":"2097152","wmuPostMaxSize":"136314880","wmuIsLightbox":"1","wmuMimeTypes":{"jpg":"image/jpeg","jpeg":"image/jpeg","jpe":"image/jpeg","gif":"image/gif","png":"image/png","bmp":"image/bmp","tiff":"image/tiff","tif":"image/tiff","ico":"image/x-icon"},"wmuPhraseConfirmDelete":"Are you sure you want to delete this attachment?","wmuPhraseNotAllowedFile":"Not allowed file type","wmuPhraseMaxFileCount":"Maximum number of uploaded files is 1","wmuPhraseMaxFileSize":"Maximum upload file size is 2MB","wmuPhrasePostMaxSize":"Maximum post size is 130MB","wmuPhraseDoingUpload":"Uploading in progress! Please wait.","msgEmptyFile":"File is empty. Please upload something more substantial. This error could also be caused by uploads being disabled in your php.ini or by post_max_size being defined as smaller than upload_max_filesize in php.ini.","msgPostIdNotExists":"Post ID not exists","msgUploadingNotAllowed":"Sorry, uploading not allowed for this post","msgPermissionDenied":"You do not have sufficient permissions to perform this action","wmuKeyImages":"images","wmuSingleImageWidth":"auto","wmuSingleImageHeight":"200","wmuIconVideo":"https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/img/file-icons/video-audio-type.png","wmuIconFile":"https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/img/file-icons/file-type.png","previewTemplate":"\u003Cdiv class=\"wmu-preview [PREVIEW_TYPE_CLASS]\" title=\"[PREVIEW_TITLE]\" data-wmu-type=\"[PREVIEW_TYPE]\" data-wmu-attachment=\"[PREVIEW_ID]\" data-wmu-index=\"[PREVIEW_INDEX]\"\u003E\r\n    \u003Cdiv class=\"wmu-preview-remove\"\u003E\r\n        \u003Cimg class=\"wmu-preview-img\" src=\"[PREVIEW_ICON]\"\u003E\r\n        \u003Cdiv class=\"wmu-file-name\"\u003E[PREVIEW_FILENAME]\u003C/div\u003E\r\n        \u003Cdiv class=\"wmu-preview-delete\" title=\"Delete\"\u003E\u2715\u003C/div\u003E\r\n        \u003Clabel class=\"wmu-preview-replace\" title=\"Replace\"\u003E\u21bb\u003Cinput type=\"file\" style=\"display:none\" class=\"wmu-replace-input\"\u003E\u003C/label\u003E\r\n    \u003C/div\u003E\r\n\u003C/div\u003E\r\n","isUserRated":"0","version":"7.7.0","wc_post_id":"129073","wc_blog_id":"1","isCookiesEnabled":"1","loadLastCommentId":"0","dataFilterCallbacks":[],"phraseFilters":[],"scrollSize":"32","url":"https://hojemacau.com.mo/wp-admin/admin-ajax.php","customAjaxUrl":"https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/utils/ajax/wpdiscuz-ajax.php","bubbleUpdateUrl":"https://hojemacau.com.mo/wp-json/wpdiscuz/v1/update","restNonce":"39c975a259","is_rate_editable":"0","menu_icon":"https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/img/plugin-icon/wpdiscuz-svg.svg","menu_icon_hover":"https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/img/plugin-icon/wpdiscuz-svg_hover.svg","nonceName":"wpdiscuz_nonce","postAttachmentsAsGallery":"","wmuPhraseNotAllowedFileType":"File type is not allowed","is_email_field_required":"1"};
+var wpdiscuzUCObj = {"msgConfirmDeleteComment":"Are you sure you want to delete this comment?","msgConfirmCancelSubscription":"Are you sure you want to cancel this subscription?","msgConfirmCancelFollow":"Are you sure you want to cancel this follow?","additionalTab":"0"};
+//# sourceURL=wpdiscuz-combo-js-js-extra
+</script>
+<script type="rocketlazyloadscript" id="wpdiscuz-combo-js-js-before">
+var wpdiscuzEditorOptions = {
+        modules: {
+        toolbar: "",
+        counter: {
+        uniqueID: "",
+        commentmaxcount : 0,
+        replymaxcount : 0,
+        commentmincount : 1,
+        replymincount : 1,
+        },
+                },
+        wc_be_the_first_text: "Seja o primeiro a comentar!",
+        wc_comment_join_text: "Entre na discuss\u00e3o",
+        theme: 'snow',
+        debug: 'error'
+        };
+        
+//# sourceURL=wpdiscuz-combo-js-js-before
+</script>
+<script type="rocketlazyloadscript" id="wpdiscuz-combo-js-js" src="https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/js/wpdiscuz-combo.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="mediaelement-core-js-before">
+var mejsL10n = {"language":"pt","strings":{"mejs.download-file":"Descarregar ficheiro","mejs.install-flash":"Est\u00e1 a usar um navegador sem Flash Player activado ou instalado. Por favor, active o plugin Flash Player ou descarregue a vers\u00e3o mais recente em https://get.adobe.com/flashplayer/.","mejs.fullscreen":"Ecr\u00e3 inteiro","mejs.play":"Reproduzir","mejs.pause":"Pausa","mejs.time-slider":"Indicador de tempo","mejs.time-help-text":"Use as setas esquerda/direita para recuar/avan\u00e7ar um segundo, ou use as setas baixo/cima para recuar/avan\u00e7ar dez segundos.","mejs.live-broadcast":"Emiss\u00e3o em directo","mejs.volume-help-text":"Use as setas cima/baixo para aumentar ou diminuir o volume.","mejs.unmute":"Ligar som","mejs.mute":"Mudo","mejs.volume-slider":"Indicador de volume","mejs.video-player":"Reprodutor de v\u00eddeo","mejs.audio-player":"Reprodutor de \u00e1udio","mejs.captions-subtitles":"Legendas/Legendas para surdos","mejs.captions-chapters":"Cap\u00edtulos","mejs.none":"Nenhum","mejs.afrikaans":"Africanse","mejs.albanian":"Alban\u00eas","mejs.arabic":"\u00c1rabe","mejs.belarusian":"Bielorrusso","mejs.bulgarian":"B\u00falgaro","mejs.catalan":"Catal\u00e3o","mejs.chinese":"Chin\u00eas","mejs.chinese-simplified":"Chin\u00eas (Simplificado)","mejs.chinese-traditional":"Chin\u00eas (Tradicional)","mejs.croatian":"Croata","mejs.czech":"Checo","mejs.danish":"Dinamarqu\u00eas","mejs.dutch":"Holand\u00eas","mejs.english":"Ingl\u00eas","mejs.estonian":"Estoniano","mejs.filipino":"Filipino","mejs.finnish":"Finland\u00eas","mejs.french":"Franc\u00eas","mejs.galician":"Galego","mejs.german":"Alem\u00e3o","mejs.greek":"Grego","mejs.haitian-creole":"Crioulo haitiano","mejs.hebrew":"Hebraico","mejs.hindi":"H\u00edndi","mejs.hungarian":"H\u00fangaro","mejs.icelandic":"Island\u00eas","mejs.indonesian":"Indon\u00e9sio","mejs.irish":"Irland\u00eas","mejs.italian":"Italiano","mejs.japanese":"Japon\u00eas","mejs.korean":"Coreano","mejs.latvian":"Let\u00e3o","mejs.lithuanian":"Lituano","mejs.macedonian":"Maced\u00f3nio","mejs.malay":"Malaio","mejs.maltese":"Malt\u00eas","mejs.norwegian":"Noruegu\u00eas","mejs.persian":"Persa","mejs.polish":"Polaco","mejs.portuguese":"Portugu\u00eas","mejs.romanian":"Romeno","mejs.russian":"Russo","mejs.serbian":"S\u00e9rvio","mejs.slovak":"Eslovaco","mejs.slovenian":"Esloveno","mejs.spanish":"Espanhol","mejs.swahili":"Sua\u00edli","mejs.swedish":"Su\u00e9co","mejs.tagalog":"Tagalo","mejs.thai":"Tailand\u00eas","mejs.turkish":"Turco","mejs.ukrainian":"Ucraniano","mejs.vietnamese":"Vietnamita","mejs.welsh":"Gal\u00eas","mejs.yiddish":"\u00cddiche"}};
+//# sourceURL=mediaelement-core-js-before
+</script>
+<script type="rocketlazyloadscript" id="mediaelement-core-js" src="https://hojemacau.com.mo/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="mediaelement-migrate-js" src="https://hojemacau.com.mo/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=1797180246"></script>
+<script id="mediaelement-js-extra">
+var _wpmejsSettings = {"pluginPath":"/wp-includes/js/mediaelement/","classPrefix":"mejs-","stretching":"responsive","audioShortcodeLibrary":"mediaelement","videoShortcodeLibrary":"mediaelement"};
+//# sourceURL=mediaelement-js-extra
+</script>
+<script type="rocketlazyloadscript" id="wp-mediaelement-js" src="https://hojemacau.com.mo/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript" id="imagesloaded-js" src="https://hojemacau.com.mo/wp-includes/js/imagesloaded.min.js?ver=1797180246"></script>
+<script id="epic-script-js-extra">
+var epicoption = {"prefix":"epic_module_ajax_","rtl":"0","admin_bar":"0"};
+//# sourceURL=epic-script-js-extra
+</script>
+<script type="rocketlazyloadscript" id="epic-script-js" src="https://hojemacau.com.mo/wp-content/plugins/epic-news-element/assets/js/script.min.js?ver=1797180246"></script>
+<script type="rocketlazyloadscript">document.body.className = document.body.className.replace("siteorigin-panels-before-js","");</script>
+<script type="rocketlazyloadscript">
+	(function(){
+
+  var doc = document.documentElement;
+  var w = window;
+
+  var prevScroll = w.scrollY || doc.scrollTop;
+  var curScroll;
+  var direction = 0;
+  var prevDirection = 0;
+
+  var header = document.getElementById('masthead');
+
+  var checkScroll = function() {
+
+    /*
+    ** Find the direction of scroll
+    ** 0 - initial, 1 - up, 2 - down
+    */
+
+    curScroll = w.scrollY || doc.scrollTop;
+    if (curScroll > prevScroll) { 
+      //scrolled up
+      direction = 2;
+    }
+    else if (curScroll < prevScroll) { 
+      //scrolled down
+      direction = 1;
+    }
+
+    if (direction !== prevDirection) {
+      toggleHeader(direction, curScroll);
+    }
+    
+    prevScroll = curScroll;
+  };
+
+  var toggleHeader = function(direction, curScroll) {
+    if (direction === 2 && curScroll > 110) { 
+      
+      //replace 52 with the height of your header in px
+
+      header.classList.add('hide');
+      prevDirection = direction;
+    }
+    else if (direction === 1) {
+      header.classList.remove('hide');
+      prevDirection = direction;
+    }
+  };
+  
+  window.addEventListener('scroll', checkScroll);
+
+})();
+
+
+/* MENU */
+
+$(document).on('click', '.menu_toggle', function() {
+	
+	$(".hamburger_overlay").toggleClass('off on');
+	runmenu(true);
+	console.log(true);
+	
+});
+
+$(document).on('click', '.close', function() {
+	
+	$(".hamburger_overlay").toggleClass('off on');
+	runmenu(true);
+	console.log(true);
+	
+});
+
+</script>
+
+<script type="rocketlazyloadscript">"use strict";function wprRemoveCPCSS(){var preload_stylesheets=document.querySelectorAll('link[data-rocket-async="style"][rel="preload"]');if(preload_stylesheets&&0<preload_stylesheets.length)for(var stylesheet_index=0;stylesheet_index<preload_stylesheets.length;stylesheet_index++){var media=preload_stylesheets[stylesheet_index].getAttribute("media")||"all";if(window.matchMedia(media).matches)return void setTimeout(wprRemoveCPCSS,200)}var elem=document.getElementById("rocket-critical-css");elem&&"remove"in elem&&elem.remove()}window.addEventListener?window.addEventListener("load",wprRemoveCPCSS):window.attachEvent&&window.attachEvent("onload",wprRemoveCPCSS);</script><noscript><link rel='stylesheet' id='issuu-painel-documents-css' href='https://hojemacau.com.mo/wp-content/plugins/issuu-panel/assets/css/issuu-painel-documents.min.css?ver=1797180246' media='all' /><link rel='stylesheet' id='search-filter-plugin-styles-css' href='https://hojemacau.com.mo/wp-content/plugins/search-filter-pro/public/assets/css/search-filter.min.css?ver=1797180246' media='all' /><link rel='stylesheet' id='hoje-macau-style-css' href='https://hojemacau.com.mo/wp-content/themes/hoje-macau/style.css?ver=1797180246' media='all' /><link rel='stylesheet' id='the_champ_frontend_css-css' href='https://hojemacau.com.mo/wp-content/plugins/super-socializer/css/front.css?ver=1797180246' media='all' /><link rel='stylesheet' id='wpdiscuz-frontend-minimal-css-css' href='https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/themes/default/style-minimal.css?ver=1797180246' media='all' /><link rel='stylesheet' id='wpdiscuz-fa-css' href='https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/css/fa.min.css?ver=1797180246' media='all' /><link rel='stylesheet' id='wpdiscuz-combo-css-css' href='https://hojemacau.com.mo/wp-content/plugins/wpdiscuz/assets/css/wpdiscuz-combo.min.css?ver=1797180246' media='all' /><link rel='stylesheet' id='epic-icon-css' href='https://hojemacau.com.mo/wp-content/plugins/epic-news-element/assets/fonts/jegicon/jegicon.css?ver=1797180246' media='all' /><link rel='stylesheet' id='font-awesome-css' href='https://hojemacau.com.mo/wp-content/plugins/epic-news-element/assets/fonts/font-awesome/font-awesome.css?ver=1797180246' media='all' /><link rel='stylesheet' id='epic-style-css' href='https://hojemacau.com.mo/wp-content/plugins/epic-news-element/assets/css/style.min.css?ver=1797180246' media='all' /><link rel='stylesheet' id='wp-paginate-css' href='https://hojemacau.com.mo/wp-content/plugins/wp-paginate/css/wp-paginate.css?ver=1797180246' media='screen' /><link rel='stylesheet' id='yarppRelatedCss-css' href='https://hojemacau.com.mo/wp-content/plugins/yet-another-related-posts-plugin/style/related.css?ver=1797180246' media='all' /><link rel='stylesheet' id='siteorigin-panels-front-css' href='https://hojemacau.com.mo/wp-content/plugins/siteorigin-panels/css/front-flex.min.css?ver=1797180246' media='all' /></noscript></body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1797180246 -->
