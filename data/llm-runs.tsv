@@ -131,3 +131,13 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-13	GLM via Z.ai (web, free)	chat.z.ai	default	pilot funding-modalities (zh)	protocols/llm-panel/funding-modalities-zh.txt	reviews/llm-panel/2026-12-13-funding-modalities/zai-zh.md	7078 chars captured
 2026-12-13	Qwen (web)	chat.qwen.ai	default	pilot funding-modalities (zh)	protocols/llm-panel/funding-modalities-zh.txt	reviews/llm-panel/2026-12-13-funding-modalities/qwen-zh.md	4783 chars captured
 2026-12-13	Grok (web)	grok.com	default	pilot funding-modalities (zh)	protocols/llm-panel/funding-modalities-zh.txt	reviews/llm-panel/2026-12-13-funding-modalities/grok-zh.md	4560 chars captured
+2026-12-14	GLM via Z.ai (web, free)	chat.z.ai	default	pilot project-funding (en)	protocols/llm-panel/project-funding-en.txt	reviews/llm-panel/2026-12-14-project-funding/zai-en.md	9950 chars captured
+2026-12-14	Mistral Le Chat (web)	chat.mistral.ai	default	pilot project-funding (en)	protocols/llm-panel/project-funding-en.txt	reviews/llm-panel/2026-12-14-project-funding/mistral-en.md	8384 chars captured
+2026-12-14	Qwen (web)	chat.qwen.ai	default	pilot project-funding (en)	protocols/llm-panel/project-funding-en.txt	reviews/llm-panel/2026-12-14-project-funding/qwen-en.md	6936 chars captured
+2026-12-14	Gemini (web)	gemini.google.com	default	pilot project-funding (en)	protocols/llm-panel/project-funding-en.txt	reviews/llm-panel/2026-12-14-project-funding/gemini-en.md	9509 chars captured
+2026-12-14	Grok (web)	grok.com	default	pilot project-funding (en)	protocols/llm-panel/project-funding-en.txt	reviews/llm-panel/2026-12-14-project-funding/grok-en.md	7838 chars captured
+2026-12-14	GLM via Z.ai (web, free)	chat.z.ai	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/zai-zh.md	5439 chars captured
+2026-12-14	Mistral Le Chat (web)	chat.mistral.ai	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/mistral-zh.md	5225 chars captured
+2026-12-14	Qwen (web)	chat.qwen.ai	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/qwen-zh.md	4432 chars captured
+2026-12-14	Gemini (web)	gemini.google.com	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/gemini-zh.md	3320 chars captured
+2026-12-14	Grok (web)	grok.com	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/grok-zh.md	4155 chars captured

@@ -2,6 +2,56 @@
 
 Proposals and unverified facts from the research agents, newest first. A reviewer accepts an item by editing the chapter and ticking it, or rejects it with a one-line reason.
 
+## 2026-12-14 · llm-panel (project-funding) ([PROJECT-FUNDING.md](../PROJECT-FUNDING.md))
+
+*From the LLM panel round of 14 Dec 2026 (GLM/Z.ai, Mistral, Qwen, Gemini, Grok; EN and ZH; ChatGPT and DeepSeek did not run). Each proposal below was checked by us against a fetched or archived page. The model answers themselves are level D. Synthesis: `reviews/llm-panel/2026-12-14-project-funding/SYNTHESIS.md` (copy in the run folder).*
+
+- [ ] **Proposal:** Sovereign Cloud Stack: close the Gaps item "Verify SCS BMWK grant amount". The grantee's own press release gives the amount: "nach der Projektphase, die das Bundesministerium für Wirtschaft und Klimaschutz mit rund 13,2 Millionen Euro finanziert hat". It also says the 14 founding firms of the Forum SCS-Standards "zusammen ein Jahresbudget von 257.000 Euro gestellt" haben.
+  - Changes: summary-table cell "amount to verify, C" → "≈ €13.2M (BMWK, 2021–2024)"; level A (grantee's statement), pending a Förderkatalog cross-check.
+  - Pattern 5 gains a scale: a ~€13.2M federal grant was replaced by a member budget of ~€0.26M a year.
+  - Keep the project period 01.03.2021–31.12.2024 from the final report. The same OSBA page's "seit Juli 2021" is a boilerplate box.
+  - Source: [osb-alliance.de](https://osb-alliance.de/featured/sovereign-cloud-stack-scs-wird-nachhaltig-abgesichert), 23 Oct 2024 (archived `sources/archive/osb-alliance.de-2c5f5e8672.html`). Level A.
+- [ ] **Proposal:** DeepSeek row, Pattern 2 and the summary's "A direct Big Fund stake is reported only via 36Kr citing Reuters (C)": the direct state stake named in a B source is the **National AI Industry Investment Fund**, not the IC Big Fund.
+  - NBD (20 Nov 2026): "其中国家人工智能产业投资基金已于近期直接入股深度求索约0.39%".
+  - The same article: 杭州程砚 "持有深度求索17.265%的股权"; Tencent's 上海珩岫 and three CATL funds are "各以9.57%出资比例并列第一大出资人" of 杭州程砚.
+  - NBD/eastmoney 23 Nov: 中移投资控股 and 中信证券投资 "出资比例均为7.6522%"; 中国电信 subscribed 9868.4万.
+  - Suggested wording: "the national AI industry fund holds a direct ~0.39% (NBD, B); 36Kr's 'Big Fund' wording (C) is unconfirmed". In the funder cell, list the largest LPs (Tencent- and CATL-linked, 9.57% each of the holding partnership) before the SOEs.
+  - Sources: [nbd.com.cn](https://www.nbd.com.cn/articles/2026-11-20/4653473.html) (archived `sources/archive/www.nbd.com.cn-d1972d5ba7.html`); [finance.eastmoney.com](https://finance.eastmoney.com/a/202611223936964321.html) (archived `finance.eastmoney.com-39a8fb9520.agent.html`). Level B.
+- [ ] **Proposal:** curl, Hard numbers and Pattern 3: label US$505,058 as **gross** (`totalAmountReceived`). The Open Collective page shows the net figure, "Total raised" US$445,025.91 after fees, so readers and models see a different number.
+  - Open Collective GraphQL, 14 Dec 2026: gross US$506,307.20, net US$445,025.91, yearly budget US$93,252.41.
+  - Apply the same gross/net label to Ant Design.
+  - Source: api.opencollective.com GraphQL v2, account `curl`, fetched 14 Dec 2026 (not archivable as a page). Level C (platform self-reported).
+- [ ] **Proposal:** Sequoia PGP citation: the three STA tranches are on three pages, but the chapter cites only `/tech/sequoia-pgp-2023`. Cite all three:
+  - [/tech/sequoia-pgp-2022](https://www.sovereign.tech/tech/sequoia-pgp-2022): "€200,000.00 Investment Year(s) 2022, 2023" (archived `www.sovereign.tech-88f07edb15.agent.html`);
+  - [/tech/sequoia-pgp-2023](https://www.sovereign.tech/tech/sequoia-pgp-2023): €900,000, 2023–2024 (archived `-5985f6e80b`);
+  - [/tech/sequoia-2026](https://www.sovereign.tech/tech/sequoia-2026): titled "Sequoia (2026)", "€225,000.00 … Details coming soon" (archived `-e2caf169d5`).
+
+  Level A.
+- [ ] **Proposal:** Pattern 5 / GnuPG: refine "German OpenPGP maintenance money went to Sequoia PGP instead". The STF pilot evaluation lists nine pilot projects, "OpenMLS, Curl, WireGuard, OpenSSH, Bundler/RubyGems, OpenBGPd, Sequoia-PGP, Fortran Package Manager und OpenPGP.js/GopenPGP", and describes "Investitionen in das PGP-Ökosystem, mit der Unterstützung von OpenPGP.js, GopenPGP und SequoiaPGP".
+  - Suggested wording: "…went to Sequoia PGP and OpenPGP.js/GopenPGP".
+  - The report confirms that GnuPG was not a pilot project; `/tech/gnupg` was still 404 on 14 Dec 2026.
+  - Source: [sovereign.tech](https://www.sovereign.tech/public/files/SovereignTechFund_Evaluationsbericht_Pilotphase.pdf) (archived `sources/archive/www.sovereign.tech-38ddd08e61.pdf`). Level A.
+- [ ] **Proposal:** OpenHarmony/openEuler, Hard numbers and Finding 1: the 2023 figures (¥6.49M to Huawei Cloud; Huawei = 37% of donations) are two years old, and CN-FOUNDATIONS already holds 2025 audited figures. Add them:
+  - In 2025 OpenAtom paid ChinaSoft (北京中软国际) "8,623,637.29 … 华为云 2024 年 12 月-2025 年 11 月费用" (openEuler) and "18,650,587.46" (OpenHarmony), together ≈ ¥27.27M, ~21% of charitable spending.
+  - Huawei Technologies' 2025 donation was ¥10.9M and Huawei Device's ¥1.0M.
+  - Restricted 2025 donations: OpenHarmony ¥34.55M, openEuler ¥17.97M.
+  - Finding 1's "part of the foundation money returns to the donor" then holds for 2025 with a larger amount. The 37% share should be dated "2023". CN-FOUNDATIONS infers that Huawei's share has since fallen; keep that as inference.
+  - Also cite the 2023 report directly instead of "OpenAtom 2023 report (CN-FOUNDATIONS.md)": [file.oafimg.cn](https://file.oafimg.cn/official/f21cc9b297cb34dc2e3120946c2fa32d.pdf), 2023 年度工作报告, 62 pp., image-only (archived `sources/archive/file.oafimg.cn-1cf27e3512.pdf`).
+  - 2025 source: [file.oafimg.cn](https://file.oafimg.cn/official/2026/08/19/c2f925c5-6e0a-4d07-a60b-a90370c7cc7c.pdf), CAC京审字[2026]0056号 (archived `file.oafimg.cn-c098e2ca35.agent.pdf`). Level A.
+- [ ] **Proposal:** Pattern 9 and KubeSphere row: state the actual "additional conditions". The LICENSE reads "explicit permission or a commercial license from the producer is required for … Commercial use (Offering On-Premises or Cloud-based products or services to third parties) … Offering KubeSphere as a SaaS". Contributors agree that "The project maintainers have the authority to modify the open-source license". The conditions "apply exclusively to KubeSphere version 4.x and all future versions", and 3.4.x and earlier keep their previous licences.
+  - This makes v4.x source-available and non-OSI. The older line stays plain Apache-2.0.
+  - Source: [github.com/kubesphere/kubesphere LICENSE](https://raw.githubusercontent.com/kubesphere/kubesphere/master/LICENSE) (archived `sources/archive/raw.githubusercontent.com-3a047b0bb5.html`). Level A.
+- [ ] **Proposal:** OpenEuroLLM row: add "of a €37.4M total budget" next to the €20.6M EU envelope. Source: "OpenEuroLLM has a total budget of €37.4 million of which €20.6 million comes from the Digital Europe Programme" ([digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/news/pioneering-ai-project-awarded-opening-large-language-models-european-languages), archived `digital-strategy.ec.europa.eu-6001d888d2.html`). Level A. The same point is already queued for another chapter (queue line on §2.1 pt 1).
+- [ ] **Proposal:** Prelude 9B date: the cited blog page and the blog index carry no date, so "2 Dec 2026 (A)" is not backed by the page we cite.
+  - Cite the Hugging Face commit log of `openeurollm/prelude-base` instead. It shows the release uploads on 2026-12-02, including "Upload Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_model".
+  - Add that intermediate checkpoints were public before then: the repo was created on 2026-07-20, and our 1 Dec archive of `/prelude` reads "Prelude checkpoints are openly available".
+  - Source: [huggingface.co API](https://huggingface.co/api/models/openeurollm/prelude-base/commits/main) (archived `sources/archive/huggingface.co-074f893f58.html`). Level A.
+- [ ] **Unverified lead (D):** Dify's round was announced on BusinessWire dated "MENLO PARK, Calif. … March 9, 2026", at a $180M valuation (search result only; BusinessWire not fetched). The blog reads "Written on Mar 10, 2026". Check whether to give both dates (press release vs blog) and add the valuation.
+- [ ] **Unverified lead (D):** Reuters (16 Jun 2026) on DeepSeek's first round: per search results it relays The Information and names the National AI Industry Investment Fund as the one investor with a direct, voting stake. Reuters returned HTTP 401. If confirmed, it would agree with NBD (proposal 2) and show that 36Kr's "大基金" is a misnaming.
+- [ ] **Unverified lead (D):** DeepSeek round 2: "China Mobile put in RMB 8bn" and "state capital ~27% of the round vs 2% in round 1" (Mistral-EN, citing Sina Finance and C114, not fetched). This is not consistent on its face with 中移投资's 2.63亿 subscription in 杭州程砚; it needs a primary.
+- [ ] **Unverified lead (D):** DeepSeek round 2 ≈ RMB 105.5bn at RMB 615.5bn post-money: NBD gives these from "第三方平台数据" (C). Keep "over RMB 105bn (investors to NBD)" unless a filing or company statement appears.
+- [ ] **Unverified lead (D):** "DeepSeek had capital operations in 2024", which would mean 2026 was not its first external capital (Qwen-ZH, no identifier). 36Kr describes 2026 as the first outside round. Low priority.
+
 ## 2026-12-14 · macao-lusophone-channel ([MACAO-LUSOPHONE-CHANNEL.md](../MACAO-LUSOPHONE-CHANNEL.md))
 - [ ] **Proposal:** S1 and section (c) name FCT as the Portuguese counterpart and contact. Lusa (20 Oct 2026) and the MECI communiqué (14 Oct 2026) show FCT is being merged into AI² (fully operational 1 Jan 2027) and that Portugal-China co-funding of research from 2027 will run through AI² instruments. Replace FCT by 'AI² (formerly FCT)' in S1 and in the priority-1 notification row, and re-check the contact URL after January 2027.
 - [ ] **Proposal:** Add a scenario S1b (proposal; fit is inference): the national Portugal-China S&T channel restarted on 19 Oct 2026 (joint declaration to 2030, joint action programme 2027-2030, joint funding from 2027) is now a larger and more current route than the FDCT-FCT memorandum. AI is cross-cutting rather than a priority area; the only area close to digital commons is 'conservation of cultural heritage through science' (e.g. open digital-heritage data), which is an inference to test, not a finding. Note that Macao is not mentioned in the MECI communiqué.
