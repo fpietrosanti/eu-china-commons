@@ -1,0 +1,309 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+ <HEAD>
+   <TITLE> [www-doc] [Git][VideoLAN.org/websites][master] add funding.json
+   </TITLE>
+   <LINK REL="Index" HREF="index.html" >
+   <LINK REL="made" HREF="mailto:www-doc%40videolan.org?Subject=Re%3A%20%5Bwww-doc%5D%20%5BGit%5D%5BVideoLAN.org/websites%5D%5Bmaster%5D%20add%20funding.json&In-Reply-To=%3C69c66048c7892_11e7d0178dc248162305e%40gitlab.mail%3E">
+   <META NAME="robots" CONTENT="index,nofollow">
+   <style type="text/css">
+       pre {
+           white-space: pre-wrap;       /* css-2.1, curent FF, Opera, Safari */
+           }
+   </style>
+   <META http-equiv="Content-Type" content="text/html; charset=us-ascii">
+   <LINK REL="Previous"  HREF="008765.html">
+   
+ </HEAD>
+ <BODY BGCOLOR="#ffffff">
+   <H1>[www-doc] [Git][VideoLAN.org/websites][master] add funding.json</H1>
+    <B>Thomas Guillem (@tguillem)</B> 
+    <A HREF="mailto:www-doc%40videolan.org?Subject=Re%3A%20%5Bwww-doc%5D%20%5BGit%5D%5BVideoLAN.org/websites%5D%5Bmaster%5D%20add%20funding.json&In-Reply-To=%3C69c66048c7892_11e7d0178dc248162305e%40gitlab.mail%3E"
+       TITLE="[www-doc] [Git][VideoLAN.org/websites][master] add funding.json">gitlab at videolan.org
+       </A><BR>
+    <I>Fri Mar 27 10:47:36 UTC 2026</I>
+    <P><UL>
+        <LI>Previous message (by thread): <A HREF="008765.html">[www-doc] [Git][VideoLAN.org/websites] Pushed new branch funding
+</A></li>
+        
+         <LI> <B>Messages sorted by:</B> 
+              <a href="date.html#8766">[ date ]</a>
+              <a href="thread.html#8766">[ thread ]</a>
+              <a href="subject.html#8766">[ subject ]</a>
+              <a href="author.html#8766">[ author ]</a>
+         </LI>
+       </UL>
+    <HR>  
+<!--beginarticle-->
+<PRE>
+
+Thomas Guillem pushed to branch master at VideoLAN organization / websites
+
+
+Commits:
+413efc88 by Thomas Guillem at 2026-03-27T10:33:13+01:00
+add funding.json
+
+cf. <A HREF="https://fundingjson.org/">https://fundingjson.org/</A>
+
+In order to apply for <A HREF="https://floss.fund/">https://floss.fund/</A>
+
+- - - - -
+
+
+1 changed file:
+
+- + www.videolan.org/funding.json
+
+
+Changes:
+
+=====================================
+www.videolan.org/funding.json
+=====================================
+@@ -0,0 +1,214 @@
++{
++    &quot;version&quot;: &quot;v1.1.0&quot;,
++    &quot;entity&quot;: {
++        &quot;type&quot;: &quot;organisation&quot;,
++        &quot;role&quot;: &quot;owner&quot;,
++        &quot;name&quot;: &quot;VideoLAN&quot;,
++        &quot;email&quot;: &quot;<A HREF="https://mailman.videolan.org/listinfo/www-doc">sponsor at videolan.org</A>&quot;,
++        &quot;description&quot;: &quot;VideoLAN is a non-profit organization composed of a team of volunteers who believe in the power of open source to rock the multimedia world. Based in France, VideoLAN produces free software for multimedia, including VLC media player.&quot;,
++        &quot;webpageUrl&quot;: {
++            &quot;url&quot;: &quot;<A HREF="https://www.videolan.org/">https://www.videolan.org/</A>&quot;
++        }
++    },
++    &quot;projects&quot;: [
++        {
++            &quot;guid&quot;: &quot;vlc&quot;,
++            &quot;name&quot;: &quot;VLC media player&quot;,
++            &quot;description&quot;: &quot;VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.&quot;,
++            &quot;webpageUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://www.videolan.org/vlc/">https://www.videolan.org/vlc/</A>&quot;
++            },
++            &quot;repositoryUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://code.videolan.org/videolan/vlc">https://code.videolan.org/videolan/vlc</A>&quot;
++            },
++            &quot;licenses&quot;: [
++                &quot;spdx:GPL-2.0-or-later&quot;,
++                &quot;spdx:LGPL-2.1-or-later&quot;
++            ],
++            &quot;tags&quot;: [
++                &quot;multimedia&quot;,
++                &quot;media-player&quot;,
++                &quot;video&quot;,
++                &quot;audio&quot;,
++                &quot;streaming&quot;,
++                &quot;codec&quot;,
++                &quot;cross-platform&quot;
++            ]
++        },
++        {
++            &quot;guid&quot;: &quot;dav1d&quot;,
++            &quot;name&quot;: &quot;dav1d&quot;,
++            &quot;description&quot;: &quot;dav1d is a fast and lightweight AV1 decoder, designed for speed and correctness. It is a cross-platform library written in C with handwritten assembly optimizations.&quot;,
++            &quot;webpageUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://www.videolan.org/projects/dav1d.html">https://www.videolan.org/projects/dav1d.html</A>&quot;
++            },
++            &quot;repositoryUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://code.videolan.org/videolan/dav1d">https://code.videolan.org/videolan/dav1d</A>&quot;
++            },
++            &quot;licenses&quot;: [
++                &quot;spdx:BSD-2-Clause&quot;
++            ],
++            &quot;tags&quot;: [
++                &quot;multimedia&quot;,
++                &quot;video&quot;,
++                &quot;codec&quot;,
++                &quot;av1&quot;,
++                &quot;decoder&quot;,
++                &quot;cross-platform&quot;
++            ]
++        },
++        {
++            &quot;guid&quot;: &quot;x264&quot;,
++            &quot;name&quot;: &quot;x264&quot;,
++            &quot;description&quot;: &quot;x264 is a free and open source H.264/AVC encoder, offering high quality and performance. It is widely used in video production, streaming and transcoding.&quot;,
++            &quot;webpageUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://www.videolan.org/developers/x264.html">https://www.videolan.org/developers/x264.html</A>&quot;
++            },
++            &quot;repositoryUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://code.videolan.org/videolan/x264">https://code.videolan.org/videolan/x264</A>&quot;
++            },
++            &quot;licenses&quot;: [
++                &quot;spdx:GPL-2.0-or-later&quot;
++            ],
++            &quot;tags&quot;: [
++                &quot;multimedia&quot;,
++                &quot;video&quot;,
++                &quot;codec&quot;,
++                &quot;h264&quot;,
++                &quot;encoder&quot;,
++                &quot;cross-platform&quot;
++            ]
++        },
++        {
++            &quot;guid&quot;: &quot;vlc-android&quot;,
++            &quot;name&quot;: &quot;VLC for Android&quot;,
++            &quot;description&quot;: &quot;VLC for Android is a free and open source multimedia player for Android devices, based on VLC and libVLC. It plays most local and network multimedia files and streams.&quot;,
++            &quot;webpageUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://www.videolan.org/vlc/download-android.html">https://www.videolan.org/vlc/download-android.html</A>&quot;
++            },
++            &quot;repositoryUrl&quot;: {
++                &quot;url&quot;: &quot;<A HREF="https://code.videolan.org/videolan/vlc-android">https://code.videolan.org/videolan/vlc-android</A>&quot;
++            },
++            &quot;licenses&quot;: [
++                &quot;spdx:GPL-2.0-or-later&quot;
++            ],
++            &quot;tags&quot;: [
++                &quot;multimedia&quot;,
++                &quot;media-player&quot;,
++                &quot;video&quot;,
++                &quot;audio&quot;,
++                &quot;android&quot;,
++                &quot;mobile&quot;
++            ]
++        }
++    ],
++    &quot;funding&quot;: {
++        &quot;channels&quot;: [
++            {
++                &quot;guid&quot;: &quot;paypal&quot;,
++                &quot;type&quot;: &quot;payment-provider&quot;,
++                &quot;address&quot;: &quot;<A HREF="https://www.videolan.org/contribute.html#money">https://www.videolan.org/contribute.html#money</A>&quot;,
++                &quot;description&quot;: &quot;PayPal donations via <A HREF="https://mailman.videolan.org/listinfo/www-doc">sponsor at videolan.org</A> (EUR and USD)&quot;
++            },
++            {
++                &quot;guid&quot;: &quot;bank-transfer&quot;,
++                &quot;type&quot;: &quot;bank&quot;,
++                &quot;address&quot;: &quot;IBAN: FR76 3000 3034 3000 1506 8853 588, BIC: SOGEFRPP&quot;,
++                &quot;description&quot;: &quot;Bank transfer (SEPA/wire) to VideoLAN, France&quot;
++            }
++        ],
++        &quot;plans&quot;: [
++            {
++                &quot;guid&quot;: &quot;individual&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;VideoLAN individual&quot;,
++                &quot;description&quot;: &quot;Pay as much or as little as you want&quot;,
++                &quot;amount&quot;: 0,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;paypal&quot;, &quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;visionary&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Visionary Sponsor&quot;,
++                &quot;amount&quot;: 150000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;sustainability&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Sustainability Sponsor&quot;,
++                &quot;amount&quot;: 90000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;maintaining&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Maintaining Sponsor&quot;,
++                &quot;amount&quot;: 60000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;contributing&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Contributing Sponsor&quot;,
++                &quot;amount&quot;: 30000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;supporting&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Supporting Sponsor&quot;,
++                &quot;amount&quot;: 16000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;partner&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Partner Sponsor&quot;,
++                &quot;amount&quot;: 10000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;participating&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Participating Sponsor&quot;,
++                &quot;amount&quot;: 4000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;paypal&quot;, &quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;associate&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Associate Sponsor&quot;,
++                &quot;amount&quot;: 1500,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;paypal&quot;, &quot;bank-transfer&quot;]
++            },
++            {
++                &quot;guid&quot;: &quot;maintainer&quot;,
++                &quot;status&quot;: &quot;active&quot;,
++                &quot;name&quot;: &quot;Sponsor a full-time maintainer and patch reviewer&quot;,
++                &quot;amount&quot;: 100000,
++                &quot;currency&quot;: &quot;EUR&quot;,
++                &quot;frequency&quot;: &quot;yearly&quot;,
++                &quot;channels&quot;: [&quot;bank-transfer&quot;]
++            }
++        ]
++    }
++}
+
+
+
+View it on GitLab: <A HREF="https://code.videolan.org/VideoLAN.org/websites/-/commit/413efc88eec33bf438193562b5cc1a7f5b917d3a">https://code.videolan.org/VideoLAN.org/websites/-/commit/413efc88eec33bf438193562b5cc1a7f5b917d3a</A>
+
+-- 
+View it on GitLab: <A HREF="https://code.videolan.org/VideoLAN.org/websites/-/commit/413efc88eec33bf438193562b5cc1a7f5b917d3a">https://code.videolan.org/VideoLAN.org/websites/-/commit/413efc88eec33bf438193562b5cc1a7f5b917d3a</A>
+You're receiving this email because of your account on code.videolan.org.
+
+
+</PRE>
+
+<!--endarticle-->
+    <HR>
+    <P><UL>
+        <!--threads-->
+	<LI>Previous message (by thread): <A HREF="008765.html">[www-doc] [Git][VideoLAN.org/websites] Pushed new branch funding
+</A></li>
+	
+         <LI> <B>Messages sorted by:</B> 
+              <a href="date.html#8766">[ date ]</a>
+              <a href="thread.html#8766">[ thread ]</a>
+              <a href="subject.html#8766">[ subject ]</a>
+              <a href="author.html#8766">[ author ]</a>
+         </LI>
+       </UL>
+
+<hr>
+<a href="https://mailman.videolan.org/listinfo/www-doc">More information about the www-doc
+mailing list</a><br>
+</body></html>
