@@ -83,8 +83,8 @@ Together with the 969 already mapped, the map now holds about **6,800 organisati
 |---|---|---|
 | D1 | **Decided 7 Dec 2026 by Fabio: bridge organisations only (B, C and the expansion segments); the Italian public administrations (A) are out.** Languages still open. | Pilot with B in EN (a few hundred), then widen |
 | D2 | Legal check by an Italian lawyer or DPO before any send; who pays and who is named as controller | Yes, before the pilot |
-| D3 | Sender identity (association or person), sending provider, and subdomain name | EU-hosted provider on a separate subdomain |
-| D4 | Who signs the letters and the report | Fabio, in his own name |
+| D3 | **Partly decided 14 Dec 2026: send from a project address.** To protect Workspace, the From address is a project mailbox on a separate sending subdomain (e.g. fabio.pietrosanti@mail.eu-china-commons.eu), Reply-To contact@eu-china-commons.eu. Provider and subdomain name still open. | EU-hosted provider on a separate subdomain |
+| D4 | **Decided 14 Dec 2026: Fabio Pietrosanti signs, in his own name.** | done |
 | D5 | Start date and daily cap | After the report is published; cap 500 a day |
 | D6 | Whether to attach the report or only link it | Link only |
 
@@ -95,5 +95,6 @@ Together with the 969 already mapped, the map now holds about **6,800 organisati
 4. **Ramp** as in §5, with a weekly note in this file: sent, delivered, bounced, replies by type, complaints, new contributors.
 
 ## Changelog
+- 2026-12-14: D4 decided (Fabio Pietrosanti signs). D3 partly: project address as sender. New priority segment added by Fabio: committees, working groups, institutional, political, party and academic bodies at the EU-China and open-source industrial-software intersection (`data/outreach/expansion-2026-12/committees.*`). Erasmus+ evaluated as a contact source (`erasmus.md`).
 - 2026-12-07: D1 decided: bridge organisations only, no Italian public administrations. The 20,000 target now depends on more expansion passes and contact enrichment; if the real count is lower, we send fewer, not widen the audience.
 - 2026-12-07: first version.
