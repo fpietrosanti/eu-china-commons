@@ -50,6 +50,12 @@ Principle: open source as a *shared, non-rival commons* — collaboration on pub
 - G3 Dissemination: tailored, human-sent outreach per segment (research partners, reviewers, co-funders, event hosts), never mass email; track responses.
 - G4 Research on the map itself: which segments drive cooperation, where the gaps are (e.g. Chinese provinces, smaller member states).
 
+### H. Three-platform presence (decided by Fabio 14 Dec 2026)
+- Repositories on GitHub (canonical), Gitee and AtomGit, with two-way synchronisation so that people contribute in their own environment: Western contributors on GitHub, Chinese contributors on Gitee or AtomGit.
+- A project page (`/repositories`, EN/ZH/IT) that lists the three repositories, explains the sync rules, how to contribute on each platform, and what is not synchronised (issues, comments, stars).
+- Sync design: one job fetches all three remotes; commits on any platform are merged into a canonical `main` (fast-forward when possible; conflicts go to a human); the result is pushed to all three. Pull requests are merged on their own platform and then travel as commits. Authorship is kept. Mirrors stay private until the content check (moderation on Chinese platforms) is done.
+- Status 14 Dec 2026: Gitee account and private repository created, first push running (slow link, about 20 KiB/s); AtomGit account created, repository not yet.
+
 ## 2. Roadmap
 
 **Phase 0 — Foundations (done / closing)**
