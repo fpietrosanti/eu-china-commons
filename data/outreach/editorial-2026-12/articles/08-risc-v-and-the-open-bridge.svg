@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="40" y="52" font-size="27" font-weight="bold" fill="#1a1a1a">RISC-V and OpenHarmony: one documented bridge, no documented hardware link</text>
+<text x="40" y="82" font-size="16" fill="#555555">Who works with whom, verified catalogue entries only. Solid blue = documented. Dashed orange = no link documented.</text>
+<text x="40" y="125" font-size="17" font-weight="bold" fill="#555555">EUROPE</text>
+<text x="460" y="125" font-size="17" font-weight="bold" fill="#555555">SHARED OR BRIDGE</text>
+<text x="880" y="125" font-size="17" font-weight="bold" fill="#555555">CHINA</text>
+<text x="22" y="205" font-size="14" fill="#555555" transform="rotate(-90 22 205)" text-anchor="middle">HARDWARE</text>
+<text x="22" y="470" font-size="14" fill="#555555" transform="rotate(-90 22 470)" text-anchor="middle">OPERATING SYSTEM</text>
+<line x1="320" y1="188" x2="460" y2="188" stroke="#555555" stroke-width="2"/>
+<line x1="740" y1="188" x2="880" y2="188" stroke="#555555" stroke-width="2"/>
+<text x="390" y="178" font-size="12" fill="#555555" text-anchor="middle">same open ISA</text><text x="810" y="178" font-size="12" fill="#555555" text-anchor="middle">same open ISA</text>
+<path d="M180 236 C180 300 1020 300 1020 236" fill="none" stroke="#D55E00" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="600" y="322" font-size="14" font-weight="bold" fill="#D55E00" text-anchor="middle">no joint project or contributor link documented</text>
+<rect x="40" y="140" width="280" height="96" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/><rect x="40" y="140" width="8" height="96" rx="3" fill="#0072B2"/>
+<text x="60" y="166" font-size="16" font-weight="bold" fill="#1a1a1a">DARE (EuroHPC, BSC)</text>
+<text x="60" y="188" font-size="14" fill="#1a1a1a">38 partners, 13 countries</text>
+<text x="60" y="208" font-size="14" fill="#1a1a1a">RISC-V processor, accelerators</text>
+<text x="60" y="226" font-size="14" fill="#1a1a1a">and software stack</text>
+<rect x="460" y="140" width="280" height="96" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/><rect x="460" y="140" width="8" height="96" rx="3" fill="#0072B2"/>
+<text x="480" y="166" font-size="16" font-weight="bold" fill="#1a1a1a">RISC-V International</text>
+<text x="480" y="188" font-size="14" fill="#1a1a1a">Swiss association since Mar 2020;</text>
+<text x="480" y="208" font-size="14" fill="#1a1a1a">members include Chinese and</text>
+<text x="480" y="226" font-size="14" fill="#1a1a1a">non-Chinese firms</text>
+<rect x="880" y="140" width="280" height="96" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/><rect x="880" y="140" width="8" height="96" rx="3" fill="#0072B2"/>
+<text x="900" y="166" font-size="16" font-weight="bold" fill="#1a1a1a">XiangShan (ICT-CAS, BOSC)</text>
+<text x="900" y="188" font-size="14" fill="#1a1a1a">Open RISC-V CPU, Mulan PSL v2;</text>
+<text x="900" y="208" font-size="14" fill="#1a1a1a">foreign contributors not</text>
+<text x="900" y="226" font-size="14" fill="#1a1a1a">documented</text>
+<line x1="320" y1="435" x2="460" y2="435" stroke="#0072B2" stroke-width="3.5"/><line x1="740" y1="435" x2="880" y2="435" stroke="#0072B2" stroke-width="3.5"/>
+<text x="390" y="425" font-size="12" fill="#0072B2" text-anchor="middle" font-weight="bold">hosts</text><text x="810" y="425" font-size="12" fill="#0072B2" text-anchor="middle" font-weight="bold">co-established</text>
+<rect x="40" y="380" width="280" height="110" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/><rect x="40" y="380" width="8" height="110" rx="3" fill="#0072B2"/>
+<text x="60" y="406" font-size="16" font-weight="bold" fill="#1a1a1a">Eclipse Foundation</text>
+<text x="60" y="428" font-size="14" fill="#1a1a1a">Brussels; hosts the Oniro</text>
+<text x="60" y="447" font-size="14" fill="#1a1a1a">working group</text>
+<text x="60" y="466" font-size="14" fill="#1a1a1a">(builds on OpenHarmony)</text>
+<rect x="460" y="380" width="280" height="110" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/><rect x="460" y="380" width="8" height="110" rx="3" fill="#0072B2"/>
+<text x="480" y="406" font-size="16" font-weight="bold" fill="#1a1a1a">Eclipse Oniro</text>
+<text x="480" y="428" font-size="14" fill="#1a1a1a">Established with OpenAtom;</text>
+<text x="480" y="447" font-size="14" fill="#1a1a1a">OpenHarmony Tech Forum, Paris,</text>
+<text x="480" y="466" font-size="14" fill="#1a1a1a">May 2026, alongside GOSIM 2026</text>
+<rect x="880" y="380" width="280" height="110" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/><rect x="880" y="380" width="8" height="110" rx="3" fill="#0072B2"/>
+<text x="900" y="406" font-size="16" font-weight="bold" fill="#1a1a1a">OpenAtom / OpenHarmony</text>
+<text x="900" y="428" font-size="14" fill="#1a1a1a">OpenAtom hosts OpenHarmony;</text>
+<text x="900" y="447" font-size="14" fill="#1a1a1a">OpenRank 60,089, no. 1 project</text>
+<text x="900" y="466" font-size="14" fill="#1a1a1a">worldwide in 2025 (COSR25)</text>
+<text x="40" y="545" font-size="15" fill="#1a1a1a">Not shown, because not verified: any Chinese partner in DARE; any foreign contributor to XiangShan;</text>
+<text x="40" y="567" font-size="15" fill="#1a1a1a">a European link for the RISE project (evidence level B). Domestic share of contributions to China-led projects: 79.14% (2024).</text>
+<text x="40" y="652" font-size="12" fill="#555555">Sources: data/catalogue-verified.json (eu-dare-riscv, cn-xiangshan, xx-riscv-international-swiss, eu-eclipse-oniro, cn-openharmony, cn-openatom); CN-OSS-LANDSCAPE.md; blogs.eclipse.org.</text>
+<text x="40" y="668" font-size="12" fill="#555555">CC BY 4.0, Europe-China Digital Commons Observatory</text>
+</svg>

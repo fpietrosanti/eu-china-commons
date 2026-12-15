@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#fff"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#111">China issued SBOM standards in 2026; the EU duty becomes binding on 11 Dec 2027</text>
+<text x="40" y="80" font-size="16" fill="#444">The two Chinese standards are recommended, not mandatory; we found no binding Chinese SBOM rule. Ticks mark 1 January.</text>
+<line x1="70" y1="340" x2="1130" y2="340" stroke="#333" stroke-width="2"/>
+<line x1="152" y1="332" x2="152" y2="348" stroke="#333" stroke-width="2"/>
+<text x="152" y="345" font-size="14" fill="#333" text-anchor="middle" dy="22">2025</text>
+<line x1="478" y1="332" x2="478" y2="348" stroke="#333" stroke-width="2"/>
+<text x="478" y="345" font-size="14" fill="#333" text-anchor="middle" dy="22">2026</text>
+<line x1="805" y1="332" x2="805" y2="348" stroke="#333" stroke-width="2"/>
+<text x="805" y="345" font-size="14" fill="#333" text-anchor="middle" dy="22">2027</text>
+<text x="40" y="116" font-size="18" font-weight="bold" fill="#0072B2">EU: Cyber Resilience Act (Reg. 2024/2847)</text>
+<text x="40" y="590" font-size="18" font-weight="bold" fill="#D55E00">China: SBOM standards (all recommended, none mandatory)</text>
+<line x1="115" y1="340" x2="115" y2="190" stroke="#0072B2" stroke-width="2"/>
+<circle cx="115" cy="340" r="6" fill="#0072B2"/>
+<text x="121" y="150" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start">20 Nov 2024</text>
+<text x="121" y="168" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">CRA published</text>
+<text x="121" y="186" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">in the OJ</text>
+<line x1="182" y1="340" x2="182" y2="270" stroke="#0072B2" stroke-width="2"/>
+<circle cx="182" cy="340" r="6" fill="#0072B2"/>
+<text x="188" y="230" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start">3 Feb 2025</text>
+<text x="188" y="248" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">standards request</text>
+<text x="188" y="266" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">M/606</text>
+<line x1="622" y1="340" x2="622" y2="270" stroke="#0072B2" stroke-width="2"/>
+<circle cx="622" cy="340" r="6" fill="#0072B2"/>
+<text x="616" y="230" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="end">11 Jun 2026</text>
+<text x="616" y="248" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">notified-body</text>
+<text x="616" y="266" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">chapter applies</text>
+<line x1="705" y1="340" x2="705" y2="190" stroke="#0072B2" stroke-width="2"/>
+<circle cx="705" cy="340" r="6" fill="#0072B2"/>
+<text x="711" y="150" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start">11 Sep 2026</text>
+<text x="711" y="168" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">incident reporting</text>
+<text x="711" y="186" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">applies (Art. 14)</text>
+<line x1="1112" y1="340" x2="1112" y2="270" stroke="#0072B2" stroke-width="2"/>
+<circle cx="1112" cy="340" r="6" fill="#0072B2"/>
+<text x="1106" y="230" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="end">11 Dec 2027</text>
+<text x="1106" y="248" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">CRA applies in full,</text>
+<text x="1106" y="266" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">SBOM duty included</text>
+<line x1="91" y1="340" x2="91" y2="410" stroke="#D55E00" stroke-width="2"/>
+<circle cx="91" cy="340" r="6" fill="#D55E00"/>
+<text x="97" y="426" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start">24 Oct 2024</text>
+<text x="97" y="444" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">NIISDRC draft</text>
+<text x="97" y="462" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">(community edition)</text>
+<line x1="503" y1="340" x2="503" y2="410" stroke="#D55E00" stroke-width="2"/>
+<circle cx="503" cy="340" r="6" fill="#D55E00"/>
+<text x="497" y="426" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="end">28 Jan 2026</text>
+<text x="497" y="444" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">GB/T 47020</text>
+<text x="497" y="462" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">published</text>
+<line x1="540" y1="340" x2="540" y2="490" stroke="#D55E00" stroke-width="2"/>
+<circle cx="540" cy="340" r="6" fill="#D55E00"/>
+<text x="534" y="506" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="end">11 Mar 2026</text>
+<text x="534" y="524" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">SJ/T 12097</text>
+<text x="534" y="542" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="end">published</text>
+<line x1="613" y1="340" x2="613" y2="490" stroke="#D55E00" stroke-width="2"/>
+<circle cx="613" cy="340" r="6" fill="#D55E00"/>
+<text x="619" y="506" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start">1 Jun 2026</text>
+<text x="619" y="524" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">SJ/T 12097</text>
+<text x="619" y="542" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">in force</text>
+<line x1="668" y1="340" x2="668" y2="410" stroke="#D55E00" stroke-width="2"/>
+<circle cx="668" cy="340" r="6" fill="#D55E00"/>
+<text x="674" y="426" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start">1 Aug 2026</text>
+<text x="674" y="444" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">GB/T 47020</text>
+<text x="674" y="462" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">in force</text>
+<text x="40" y="640" font-size="13" fill="#555">Source: EU-China Digital Commons Observatory, docs/CRA-SBOM-CN.md (27 Nov 2026), section 5; dates from the Regulation (Art. 71), std.samr.gov.cn and ndls.org.cn. CC BY 4.0.</text>
+</svg>

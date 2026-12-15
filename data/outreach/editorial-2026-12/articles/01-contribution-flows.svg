@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="50" y="52" font-size="28" font-weight="bold" fill="#1a1a1a">EU developers sent 383 times more code work to US-owned</text>
+<text x="50" y="88" font-size="28" font-weight="bold" fill="#1a1a1a">repositories than to China-owned ones in 2025</text>
+<text x="50" y="118" font-size="16" fill="#444">Git pushes and pull requests across borders, located by developer IP address. Counts, not quality or importance.</text>
+<!-- panel A -->
+<text x="50" y="165" font-size="18" font-weight="bold" fill="#1a1a1a">A. Where EU developers sent their work</text>
+<line x1="60" y1="540" x2="560" y2="540" stroke="#333" stroke-width="2"/>
+<rect x="130" y="210" width="160" height="330" fill="#0072B2"/>
+<rect x="340" y="539" width="160" height="1.5" fill="#E69F00"/>
+<text x="210" y="198" font-size="20" font-weight="bold" text-anchor="middle" fill="#1a1a1a">8,146,063</text>
+<text x="420" y="526" font-size="20" font-weight="bold" text-anchor="middle" fill="#1a1a1a">21,241</text>
+<text x="210" y="568" font-size="16" text-anchor="middle" fill="#222">US-owned</text>
+<text x="210" y="588" font-size="16" text-anchor="middle" fill="#222">repositories</text>
+<text x="420" y="568" font-size="16" text-anchor="middle" fill="#222">China-owned</text>
+<text x="420" y="588" font-size="16" text-anchor="middle" fill="#222">repositories</text>
+<text x="420" y="470" font-size="16" text-anchor="middle" fill="#222">ratio about</text>
+<text x="420" y="492" font-size="16" text-anchor="middle" fill="#222">1 : 383</text>
+<!-- panel B -->
+<text x="640" y="165" font-size="18" font-weight="bold" fill="#1a1a1a">B. Between the EU and China, both directions</text>
+<line x1="650" y1="540" x2="1150" y2="540" stroke="#333" stroke-width="2"/>
+<rect x="720" y="210" width="160" height="330" fill="#E69F00"/>
+<rect x="930" y="357" width="160" height="183" fill="#56B4E9"/>
+<text x="800" y="198" font-size="20" font-weight="bold" text-anchor="middle" fill="#1a1a1a">21,241</text>
+<text x="1010" y="345" font-size="20" font-weight="bold" text-anchor="middle" fill="#1a1a1a">11,760</text>
+<text x="800" y="568" font-size="16" text-anchor="middle" fill="#222">EU to China-owned</text>
+<text x="800" y="588" font-size="16" text-anchor="middle" fill="#222">repositories</text>
+<text x="1010" y="568" font-size="16" text-anchor="middle" fill="#222">China to EU-owned</text>
+<text x="1010" y="588" font-size="16" text-anchor="middle" fill="#222">repositories</text>
+<text x="1010" y="250" font-size="15" text-anchor="middle" fill="#444">Panels use different scales.</text>
+<text x="1010" y="270" font-size="15" text-anchor="middle" fill="#444">Heights are not comparable.</text>
+<text x="50" y="640" font-size="14" fill="#444">Source: GitHub Innovation Graph, economy_collaborators.csv (release of 28 Oct 2026), evidence level A; annual sums are our calculation.</text>
+<text x="50" y="660" font-size="14" fill="#444">IP-based location is a lower bound and is distorted by VPN use. EU27 counted as one economy. EU-China Commons Observatory, CC BY 4.0.</text>
+</svg>

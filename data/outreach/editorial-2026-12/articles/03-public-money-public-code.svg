@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="40" y="52" font-size="27" font-weight="bold" fill="#111">Administrations in Europe and China are running public IT on open code</text>
+<text x="40" y="80" font-size="15" fill="#444">Dated cases from the Observatory catalogue. Time axis shows selected years, not to scale.</text>
+<text x="540" y="122" font-size="18" font-weight="bold" fill="#0072B2" text-anchor="end">EUROPE</text>
+<text x="660" y="122" font-size="18" font-weight="bold" fill="#D55E00">CHINA</text>
+<line x1="600" y1="140" x2="600" y2="585" stroke="#DDDDDD" stroke-width="4"/>
+<circle cx="600" cy="172" r="26" fill="#fff" stroke="#555555" stroke-width="2"/>
+<text x="600" y="177" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">2019</text>
+<circle cx="600" cy="242" r="26" fill="#fff" stroke="#555555" stroke-width="2"/>
+<text x="600" y="247" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">2024</text>
+<circle cx="600" cy="392" r="26" fill="#fff" stroke="#555555" stroke-width="2"/>
+<text x="600" y="397" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">2025</text>
+<circle cx="600" cy="517" r="26" fill="#fff" stroke="#555555" stroke-width="2"/>
+<text x="600" y="522" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">2026</text>
+<text x="545" y="172" font-size="14.5" fill="#222" text-anchor="end">Apr: France announces the Tchap beta,</text>
+<text x="545" y="191" font-size="14.5" fill="#222" text-anchor="end">a Matrix-based messenger for state agents</text>
+<text x="545" y="242" font-size="14.5" fill="#222" text-anchor="end">Apr: Schleswig-Holstein cabinet decides</text>
+<text x="545" y="261" font-size="14.5" fill="#222" text-anchor="end">to move the administration to LibreOffice</text>
+<text x="545" y="392" font-size="14.5" fill="#222" text-anchor="end">2 Oct: about 44,000 mailboxes moved to</text>
+<text x="545" y="411" font-size="14.5" fill="#222" text-anchor="end">Open-Xchange and Thunderbird</text>
+<text x="545" y="446" font-size="14.5" fill="#222" text-anchor="end">Dec: almost 80% of workplaces on LibreOffice</text>
+<text x="545" y="465" font-size="14.5" fill="#222" text-anchor="end">(the state's own statement; tax office excluded)</text>
+<text x="545" y="517" font-size="14.5" fill="#222" text-anchor="end">Mar: DINUM slides cite about 400,000</text>
+<text x="545" y="536" font-size="14.5" fill="#222" text-anchor="end">monthly active users on Tchap</text>
+<text x="545" y="555" font-size="14.5" fill="#222" text-anchor="end">(DINUM pages give differing counts)</text>
+<text x="660" y="242" font-size="14.5" fill="#222">Jinan e-government cloud price list (2024)</text>
+<text x="660" y="261" font-size="14.5" fill="#222">yuan per set-month; open line = 47% of Windows (our calculation)</text>
+<rect x="660" y="285" width="236.2" height="22" fill="#555555"/>
+<text x="904.2" y="302" font-size="16" font-weight="bold" fill="#111">60.56</text>
+<rect x="660" y="327" width="110.2" height="22" fill="#D55E00"/>
+<text x="778.2" y="344" font-size="16" font-weight="bold" fill="#111">28.26</text>
+<text x="946.2" y="302" font-size="12.5" fill="#444">Windows Server</text>
+<text x="820.2" y="344" font-size="12.5" fill="#444">open-source OS</text>
+<text x="660" y="392" font-size="14.5" fill="#222">May: Fujian e-government cloud form lists</text>
+<text x="660" y="411" font-size="14.5" fill="#222">openEuler 20.03 as the default server OS</text>
+<text x="660" y="430" font-size="14.5" fill="#222">(how many machines run it: not published)</text>
+<text x="660" y="517" font-size="14.5" fill="#222">Jan: the Jinan price list is posted online</text>
+<text x="660" y="536" font-size="14.5" fill="#222">in the Big Data Bureau's 2024 accounts</text>
+<text x="660" y="555" font-size="14.5" fill="#222">(one catalogue line, not total cost)</text>
+<text x="40" y="632" font-size="12.5" fill="#444">Source: Europe-China Digital Commons Observatory catalogue (data/catalogue-verified.json): eu-tchap, eu-lasuite, eu-schleswig-holstein (A), cn-jinan-egov-cloud-openeuler,</text>
+<text x="40" y="650" font-size="12.5" fill="#444">cn-fujian-egov-cloud-openeuler (A). Primary documents: schleswig-holstein.de press releases; jndsj.jinan.gov.cn accounts PDF; xxzx.fujian.gov.cn form of 9 May 2025. CC BY 4.0.</text>
+</svg>

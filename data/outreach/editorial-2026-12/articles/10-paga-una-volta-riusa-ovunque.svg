@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="50" y="50" font-size="28" font-weight="bold" fill="#1a1a1a">The reuse cycle is written into Italian law and built as platforms in</text>
+<text x="50" y="86" font-size="28" font-weight="bold" fill="#1a1a1a">the Netherlands and France; no Chinese counterpart was found</text>
+<text x="50" y="114" font-size="16" fill="#444">Pay once, reuse everywhere: the five steps, with the real cases from the Observatory catalogue.</text>
+<rect x="45" y="145" width="200" height="90" rx="6" fill="#0072B2"/>
+<text x="57" y="173" font-size="19" font-weight="bold" fill="#ffffff">1  Commission</text>
+<text x="57" y="198" font-size="14" fill="#ffffff">The administration pays</text>
+<text x="57" y="218" font-size="14" fill="#ffffff">and keeps all rights</text>
+<rect x="45" y="250" width="200" height="135" rx="6" fill="#f2f2f2" stroke="#999"/>
+<text x="55" y="276" font-size="14" fill="#222">Italy, art. 69 CAD, c. 2:</text>
+<text x="55" y="298" font-size="14" fill="#222">contracts provide that</text>
+<text x="55" y="320" font-size="14" fill="#222">the body holds all rights</text>
+<text x="55" y="342" font-size="14" fill="#222">(unless too onerous)</text>
+<rect x="280" y="145" width="200" height="90" rx="6" fill="#0072B2"/>
+<text x="292" y="173" font-size="19" font-weight="bold" fill="#ffffff">2  Publish</text>
+<text x="292" y="198" font-size="14" fill="#ffffff">Code and documentation,</text>
+<text x="292" y="218" font-size="14" fill="#ffffff">open licence, public repo</text>
+<rect x="280" y="250" width="200" height="135" rx="6" fill="#f2f2f2" stroke="#999"/>
+<text x="290" y="276" font-size="14" fill="#222">Italy, art. 69, c. 1: duty</text>
+<text x="290" y="298" font-size="14" fill="#222">to publish and offer free</text>
+<text x="290" y="320" font-size="14" fill="#222">use to other bodies</text>
+<text x="290" y="342" font-size="14" fill="#222">NL: code.overheid.nl,</text>
+<text x="290" y="364" font-size="14" fill="#222">pilot since 27 Apr 2026</text>
+<rect x="515" y="145" width="200" height="90" rx="6" fill="#0072B2"/>
+<text x="527" y="173" font-size="19" font-weight="bold" fill="#ffffff">3  Describe</text>
+<text x="527" y="198" font-size="14" fill="#ffffff">A metadata file lets</text>
+<text x="527" y="218" font-size="14" fill="#ffffff">others find the code</text>
+<rect x="515" y="250" width="200" height="135" rx="6" fill="#f2f2f2" stroke="#999"/>
+<text x="525" y="276" font-size="14" fill="#222">Italy: publiccode.yml</text>
+<text x="525" y="298" font-size="14" fill="#222">and the Developers Italia</text>
+<text x="525" y="320" font-size="14" fill="#222">catalogue (size of the</text>
+<text x="525" y="342" font-size="14" fill="#222">catalogue: not retrieved)</text>
+<rect x="750" y="145" width="200" height="90" rx="6" fill="#0072B2"/>
+<text x="762" y="173" font-size="19" font-weight="bold" fill="#ffffff">4  Reuse</text>
+<text x="762" y="198" font-size="14" fill="#ffffff">Another administration</text>
+<text x="762" y="218" font-size="14" fill="#ffffff">adapts and runs it</text>
+<rect x="750" y="250" width="200" height="135" rx="6" fill="#f2f2f2" stroke="#999"/>
+<text x="760" y="276" font-size="14" fill="#222">FR + DE: La Suite Docs,</text>
+<text x="760" y="298" font-size="14" fill="#222">a joint initiative of DINUM</text>
+<text x="760" y="320" font-size="14" fill="#222">and ZenDiS, MIT licence</text>
+<text x="760" y="342" font-size="14" fill="#222">(adoption in France was</text>
+<text x="760" y="364" font-size="14" fill="#222">criticised in 2024)</text>
+<rect x="985" y="145" width="200" height="90" rx="6" fill="#0072B2"/>
+<text x="997" y="173" font-size="19" font-weight="bold" fill="#ffffff">5  Return</text>
+<text x="997" y="198" font-size="14" fill="#ffffff">Fixes and features flow</text>
+<text x="997" y="218" font-size="14" fill="#ffffff">back to the shared code</text>
+<rect x="985" y="250" width="200" height="135" rx="6" fill="#f2f2f2" stroke="#999"/>
+<text x="995" y="276" font-size="14" fill="#222">Open question: no count</text>
+<text x="995" y="298" font-size="14" fill="#222">of reuse or of outside</text>
+<text x="995" y="320" font-size="14" fill="#222">contributions is published</text>
+<text x="995" y="342" font-size="14" fill="#222">for the Italian catalogue</text>
+<text x="640" y="422" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">the next contract starts from existing code, not from zero</text>
+<rect x="30" y="455" width="1140" height="165" rx="6" fill="#ffffff" stroke="#D55E00" stroke-width="2.5" stroke-dasharray="9 5"/>
+<text x="48" y="485" font-size="19" font-weight="bold" fill="#1a1a1a">Chinese public sector, same cycle</text>
+<circle cx="52" cy="507" r="4" fill="#D55E00"/>
+<text x="66" y="512" font-size="14.5" fill="#222">No national or provincial platform for administrations to share code was found in our searches (not found is not the same as absent).</text>
+<circle cx="52" cy="533" r="4" fill="#D55E00"/>
+<text x="66" y="538" font-size="14.5" fill="#222">A 2023 EU-commissioned report: no formal open-source procurement or reuse policy in Chinese public administrations.</text>
+<circle cx="52" cy="559" r="4" fill="#D55E00"/>
+<text x="66" y="564" font-size="14.5" fill="#222">City plans, all targets: Shenzhen (Mar 2024), Wuhan (Jan 2026), Chongqing (Apr 2026) plan OpenHarmony versions of government apps.</text>
+<circle cx="52" cy="585" r="4" fill="#D55E00"/>
+<text x="66" y="590" font-size="14.5" fill="#222">Reuse runs through foundations: OpenAtom hosts openEuler and OpenHarmony. Fujian's provincial government cloud lists openEuler as default OS.</text>
+<text x="30" y="650" font-size="12" fill="#555">Source: normattiva.it (D.Lgs. 82/2005, art. 69), developers.italia.it, nldigitalgovernment.nl, github.com/suitenumerique/docs; Observatory catalogue (eu-developers-italia,</text>
+<text x="30" y="665" font-size="12" fill="#555">eu-nl-code-overheid, eu-lasuite, cn-no-pa-reuse-policy, cn-fujian-egov-cloud-openeuler, cn-openatom). EU-China Digital Commons Observatory, CC BY 4.0.</text>
+<line x1="248" y1="190" x2="267" y2="190" stroke="#333" stroke-width="2.5"/><polygon points="277,190 266,184 266,196" fill="#333"/>
+<line x1="483" y1="190" x2="502" y2="190" stroke="#333" stroke-width="2.5"/><polygon points="512,190 501,184 501,196" fill="#333"/>
+<line x1="718" y1="190" x2="737" y2="190" stroke="#333" stroke-width="2.5"/><polygon points="747,190 736,184 736,196" fill="#333"/>
+<line x1="953" y1="190" x2="972" y2="190" stroke="#333" stroke-width="2.5"/><polygon points="982,190 971,184 971,196" fill="#333"/>
+<path d="M1085,392 V430 H22 V190 H38" fill="none" stroke="#333" stroke-width="2.5" stroke-dasharray="7 5"/><polygon points="44,190 33,184 33,196" fill="#333"/>
+</svg>

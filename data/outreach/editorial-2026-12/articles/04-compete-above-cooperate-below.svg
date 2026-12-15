@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#fff"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#111">Competition sits on shared layers; few bridges across them are documented</text>
+<text x="40" y="78" font-size="15" fill="#444">Layers with examples from the Observatory catalogue. Border colour: EU case, China case, or EU-China link.</text>
+<rect x="40" y="100" width="1120" height="95" rx="6" fill="#FFF1DC"/>
+<text x="56" y="134" font-size="17" font-weight="bold" fill="#222">COMPETE</text>
+<text x="56" y="156" font-size="13" fill="#333">products, services, markets</text>
+<rect x="40" y="205" width="1120" height="105" rx="6" fill="#E6F0F8"/>
+<text x="56" y="239" font-size="17" font-weight="bold" fill="#222">COOPERATE</text>
+<text x="56" y="261" font-size="13" fill="#333">open platforms under</text>
+<text x="56" y="278" font-size="13" fill="#333">foundations</text>
+<rect x="40" y="320" width="1120" height="125" rx="6" fill="#D5E5F2"/>
+<text x="56" y="354" font-size="17" font-weight="bold" fill="#222">COOPERATE</text>
+<text x="56" y="376" font-size="13" fill="#333">standards and open</text>
+<text x="56" y="393" font-size="13" fill="#333">designs</text>
+<rect x="40" y="455" width="1120" height="80" rx="6" fill="#C3D9EC"/>
+<text x="56" y="489" font-size="17" font-weight="bold" fill="#222">COOPERATE</text>
+<text x="56" y="511" font-size="13" fill="#333">kernels, compilers,</text>
+<text x="56" y="528" font-size="13" fill="#333">crypto libraries</text>
+<rect x="250" y="115" width="280" height="65" rx="5" fill="#fff" stroke="#0072B2" stroke-width="2.5"/>
+<text x="260" y="137" font-size="13" font-weight="bold" fill="#111">openDesk</text>
+<text x="260" y="155" font-size="13" font-weight="normal" fill="#111">federal Germany, ZenDiS (A)</text>
+<text x="260" y="173" font-size="13" font-weight="normal" fill="#111">office and collaboration suite</text>
+<rect x="545" y="115" width="280" height="65" rx="5" fill="#fff" stroke="#0072B2" stroke-width="2.5"/>
+<text x="555" y="137" font-size="13" font-weight="bold" fill="#111">La Suite numerique</text>
+<text x="555" y="155" font-size="13" font-weight="normal" fill="#111">France, DINUM (A-v)</text>
+<text x="555" y="173" font-size="13" font-weight="normal" fill="#111">Docs, Visio, Tchap</text>
+<rect x="840" y="115" width="305" height="65" rx="5" fill="#fff" stroke="#D55E00" stroke-width="2.5"/>
+<text x="850" y="137" font-size="13" font-weight="bold" fill="#111">Kylin V10 / NeoKylin V7.0</text>
+<text x="850" y="155" font-size="13" font-weight="normal" fill="#111">server systems offered beside</text>
+<text x="850" y="173" font-size="13" font-weight="normal" fill="#111">openEuler in Fujian cloud (A)</text>
+<rect x="250" y="222" width="270" height="72" rx="5" fill="#fff" stroke="#D55E00" stroke-width="2.5"/>
+<text x="260" y="244" font-size="13" font-weight="bold" fill="#111">openEuler (OpenAtom, Beijing)</text>
+<text x="260" y="262" font-size="13" font-weight="normal" fill="#111">default OS, Fujian e-gov cloud (A)</text>
+<text x="260" y="280" font-size="13" font-weight="normal" fill="#111">Jinan cloud: open OS line (A)</text>
+<rect x="535" y="222" width="320" height="72" rx="5" fill="#fff" stroke="#009E73" stroke-width="2.5"/>
+<text x="545" y="244" font-size="13" font-weight="bold" fill="#111">OpenHarmony + Oniro</text>
+<text x="545" y="262" font-size="13" font-weight="normal" fill="#111">OpenAtom (CN) and Eclipse (Brussels):</text>
+<text x="545" y="280" font-size="13" font-weight="normal" fill="#111">the one open-source bridge found (A, B)</text>
+<rect x="870" y="222" width="275" height="72" rx="5" fill="#fff" stroke="#0072B2" stroke-width="2.5"/>
+<text x="880" y="244" font-size="13" font-weight="bold" fill="#111">Matrix protocol</text>
+<text x="880" y="262" font-size="13" font-weight="normal" fill="#111">Tchap (FR), BwMessenger (DE),</text>
+<text x="880" y="280" font-size="13" font-weight="normal" fill="#111">end-to-end encrypted (A)</text>
+<rect x="250" y="335" width="400" height="95" rx="5" fill="#fff" stroke="#009E73" stroke-width="2.5"/>
+<text x="260" y="357" font-size="13" font-weight="bold" fill="#111">RISC-V instruction set</text>
+<text x="260" y="375" font-size="13" font-weight="normal" fill="#111">RISC-V International, Swiss association</text>
+<text x="260" y="393" font-size="13" font-weight="normal" fill="#111">since Mar 2020 (official FAQ, read by us)</text>
+<text x="260" y="411" font-size="13" font-weight="normal" fill="#111">EU: DARE.  CN: XiangShan CPU (A)</text>
+<rect x="665" y="335" width="480" height="95" rx="5" fill="#fff" stroke="#009E73" stroke-width="2.5"/>
+<text x="675" y="357" font-size="13" font-weight="bold" fill="#111">Data standards exchange, 20 Mar 2026</text>
+<text x="675" y="375" font-size="13" font-weight="normal" fill="#111">CEN-CLC/JTC 25 (EU) and SAC/TC 609 (CN)</text>
+<text x="675" y="393" font-size="13" font-weight="normal" fill="#111">agreed to meet twice a year; next one planned</text>
+<text x="675" y="411" font-size="13" font-weight="normal" fill="#111">for Q4 2026, no report found by 5 Dec (A)</text>
+<rect x="250" y="470" width="895" height="52" rx="5" fill="#fff" stroke="#666666" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="260" y="492" font-size="13" font-weight="bold" fill="#111">Not yet in the catalogue with evidence: the manifesto names them as the base both sides depend on</text>
+<text x="260" y="510" font-size="13" font-weight="normal" fill="#111"> </text>
+<line x1="40" y1="203" x2="1160" y2="203" stroke="#222" stroke-width="2"/>
+<rect x="40" y="562" width="22" height="14" rx="3" fill="#fff" stroke="#0072B2" stroke-width="2.5"/>
+<text x="70" y="574" font-size="13" fill="#333">EU case</text>
+<rect x="170" y="562" width="22" height="14" rx="3" fill="#fff" stroke="#D55E00" stroke-width="2.5"/>
+<text x="200" y="574" font-size="13" fill="#333">China case</text>
+<rect x="330" y="562" width="22" height="14" rx="3" fill="#fff" stroke="#009E73" stroke-width="2.5"/>
+<text x="360" y="574" font-size="13" fill="#333">EU-China link or shared body</text>
+<text x="560" y="574" font-size="13" fill="#333">Sharing a licence is not yet sharing maintenance: only the bridges in green are documented.</text>
+<text x="40" y="618" font-size="12.5" fill="#444">Source: Europe-China Digital Commons Observatory, data/catalogue-verified.json: eu-opendesk, eu-lasuite, eu-tchap, eu-bwmessenger, cn-fujian-egov-cloud-openeuler, cn-jinan-egov-cloud-openeuler,</text>
+<text x="40" y="636" font-size="12.5" fill="#444">cn-openeuler, eu-eclipse-oniro, cn-openharmony (B), eu-dare-riscv, cn-xiangshan, xx-riscv-international-swiss; docs/EU-CN-COOPERATION-MAP.md (update of 11 Dec 2026); docs/MANIFESTO.md. CC BY 4.0.</text>
+</svg>

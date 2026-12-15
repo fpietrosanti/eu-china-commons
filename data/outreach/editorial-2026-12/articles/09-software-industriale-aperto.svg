@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="50" y="50" font-size="28" font-weight="bold" fill="#1a1a1a">From a signed agreement to an announced operation in 15 months:</text>
+<text x="50" y="86" font-size="28" font-weight="bold" fill="#1a1a1a">the China-Europe automotive data space</text>
+<text x="50" y="114" font-size="16" fill="#444">Dated milestones from public announcements, Apr 2025 to Dec 2026. Announced is not the same as running.</text>
+<!-- axis -->
+<line x1="70" y1="370" x2="1140" y2="370" stroke="#333" stroke-width="3"/>
+<g font-size="14" fill="#444" text-anchor="middle">
+<line x1="70" y1="364" x2="70" y2="376" stroke="#333" stroke-width="2"/><text x="70" y="400">Apr 2025</text>
+<line x1="324" y1="364" x2="324" y2="376" stroke="#333" stroke-width="2"/><text x="300" y="400">Sep 2025</text>
+<line x1="527" y1="364" x2="527" y2="376" stroke="#333" stroke-width="2"/><text x="527" y="400">Jan 2026</text>
+<line x1="930" y1="364" x2="930" y2="376" stroke="#333" stroke-width="2"/><text x="950" y="400">Sep 2026</text>
+</g>
+<!-- leaders above -->
+<g stroke="#777" stroke-width="1.5">
+<line x1="108" y1="370" x2="108" y2="215"/>
+<line x1="351" y1="370" x2="351" y2="215"/>
+<line x1="862" y1="370" x2="862" y2="215"/>
+<line x1="1054" y1="370" x2="1054" y2="215" stroke-dasharray="5 4"/>
+<line x1="248" y1="370" x2="248" y2="470"/>
+<line x1="395" y1="370" x2="395" y2="470"/>
+<line x1="737" y1="370" x2="737" y2="470"/>
+<line x1="882" y1="370" x2="882" y2="470"/>
+<line x1="1083" y1="370" x2="1083" y2="545"/>
+</g>
+<!-- markers -->
+<circle cx="108" cy="370" r="9" fill="#0072B2"/>
+<circle cx="248" cy="370" r="9" fill="#0072B2"/>
+<circle cx="351" cy="370" r="9" fill="#E69F00"/>
+<circle cx="395" cy="370" r="9" fill="#E69F00"/>
+<circle cx="737" cy="370" r="9" fill="#E69F00"/>
+<circle cx="862" cy="370" r="9" fill="#0072B2"/>
+<circle cx="882" cy="370" r="9" fill="#E69F00"/>
+<circle cx="1054" cy="370" r="9" fill="#ffffff" stroke="#0072B2" stroke-width="3"/>
+<rect x="1073" y="361" width="18" height="18" fill="#009E73"/>
+<!-- labels above -->
+<g font-size="15" fill="#222">
+<text x="70" y="140" font-weight="bold">24 Apr 2025</text>
+<text x="70" y="160">CAAM, VDA and Catena-X</text><text x="70" y="180">sign a cooperation</text><text x="70" y="200">agreement (Auto Shanghai)</text>
+<text x="300" y="140" font-weight="bold">17 Sep 2025</text>
+<text x="300" y="160">Pilot with 25 Chinese</text><text x="300" y="180">companies shown at IAA</text><text x="300" y="200">(Catena-X page date)</text>
+<text x="745" y="140" font-weight="bold">22 Jul 2026</text>
+<text x="745" y="160">Cross-border data ecosystem</text><text x="745" y="180">announced; operator in China:</text><text x="745" y="200">Zhonglian</text>
+<text x="960" y="140" font-weight="bold">Mid-Nov 2026</text>
+<text x="960" y="160">Operations announced as</text><text x="960" y="180">due to start; go-live</text><text x="960" y="200">not verified</text>
+</g>
+<!-- labels below -->
+<g font-size="15" fill="#222">
+<text x="150" y="494" font-weight="bold">17 Jul 2025</text>
+<text x="150" y="514">Letter of intent with CAICT</text><text x="150" y="534">and Sungent (Suzhou)</text>
+<text x="360" y="494" font-weight="bold">14 Oct 2025</text>
+<text x="360" y="514">T-Systems runs Catena-X</text><text x="360" y="534">connectivity on local</text><text x="360" y="554">infrastructure in China</text>
+<text x="590" y="494" font-weight="bold">8 May 2026</text>
+<text x="590" y="514">Jiangsu Data Bureau reports</text><text x="590" y="534">a China digital clearing</text><text x="590" y="554">house for Catena-X</text>
+<text x="800" y="494" font-weight="bold">3 Aug 2026</text>
+<text x="800" y="514">CAAM reports the signing;</text><text x="800" y="534">first use case: battery</text><text x="800" y="554">passport</text>
+<text x="1140" y="569" font-weight="bold" text-anchor="end">2 Dec 2026</text>
+<text x="1140" y="589" text-anchor="end">Tractus-X release 26.12:</text><text x="1140" y="609" text-anchor="end">101 contributors (53 in 25.12)</text>
+</g>
+<!-- legend -->
+<g font-size="14" fill="#222">
+<circle cx="70" cy="636" r="7" fill="#0072B2"/><text x="84" y="641">Agreement or announcement</text>
+<circle cx="300" cy="636" r="7" fill="#E69F00"/><text x="314" y="641">Pilot, infrastructure, use case</text>
+<rect x="545" y="629" width="14" height="14" fill="#009E73"/><text x="565" y="641">Open-source release</text>
+<circle cx="745" cy="636" r="7" fill="#fff" stroke="#0072B2" stroke-width="3"/><text x="759" y="641">Announced, not verified</text>
+</g>
+<text x="50" y="664" font-size="12" fill="#555">Source: catena-x.net, caam.org.cn, jszwb.jiangsu.gov.cn, dih.telekom.com, github.com/eclipse-tractusx; EU-China Digital Commons Observatory, catalogue entry xx-catenax-caam-trusted-data-space. CC BY 4.0.</text>
+</svg>

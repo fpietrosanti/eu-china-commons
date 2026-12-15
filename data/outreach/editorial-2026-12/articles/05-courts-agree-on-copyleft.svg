@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="40" y="52" font-size="27" font-weight="bold" fill="#111">Chinese and European courts reach the same three results on the GPL</text>
+<text x="40" y="84" font-size="16" fill="#444">Verified holdings only (evidence level A or A-v in the source note). Not settled: copyleft scope for linking, damages, notice-and-cure in Europe.</text>
+<rect x="40" y="104" width="1120" height="34" fill="#f0f0f0"/>
+<text x="48" y="127" font-size="16" font-weight="bold" fill="#222">Holding</text>
+<text x="233" y="127" font-size="16" font-weight="bold" fill="#D55E00">China</text>
+<text x="543" y="127" font-size="16" font-weight="bold" fill="#0072B2">Europe</text>
+<text x="853" y="127" font-size="16" font-weight="bold" fill="#222">What it means for a maintainer</text>
+<line x1="40" y1="138" x2="1160" y2="138" stroke="#bbb"/>
+<text x="48" y="162" font-size="14" font-weight="bold" fill="#1a1a1a">1. Breach ends the</text>
+<text x="48" y="181" font-size="14" font-weight="bold" fill="#1a1a1a">licence</text>
+<text x="233" y="162" font-size="14" font-weight="normal" fill="#1a1a1a">SPC IP Tribunal, 5 May 2023, Luohe v</text>
+<text x="233" y="181" font-size="14" font-weight="normal" fill="#1a1a1a">Fengling, appeal no. 2063 of 2021</text>
+<text x="233" y="200" font-size="14" font-weight="normal" fill="#1a1a1a">(GPLv3): a contract with a condition</text>
+<text x="233" y="219" font-size="14" font-weight="normal" fill="#1a1a1a">subsequent. Failing to release</text>
+<text x="233" y="238" font-size="14" font-weight="normal" fill="#1a1a1a">source ends the licence.</text>
+<text x="543" y="162" font-size="14" font-weight="normal" fill="#1a1a1a">LG München I, 19 May 2004, 21 O</text>
+<text x="543" y="181" font-size="14" font-weight="normal" fill="#1a1a1a">6123/04, Welte v Sitecom (GPLv2):</text>
+<text x="543" y="200" font-size="14" font-weight="normal" fill="#1a1a1a">section 4 works as a condition</text>
+<text x="543" y="219" font-size="14" font-weight="normal" fill="#1a1a1a">subsequent under section 158(2) BGB.</text>
+<text x="853" y="162" font-size="14" font-weight="normal" fill="#1a1a1a">A violator needs no notice to lose its</text>
+<text x="853" y="181" font-size="14" font-weight="normal" fill="#1a1a1a">licence. Later distribution is</text>
+<text x="853" y="200" font-size="14" font-weight="normal" fill="#1a1a1a">infringement, not only a breach of</text>
+<text x="853" y="219" font-size="14" font-weight="normal" fill="#1a1a1a">contract.</text>
+<line x1="40" y1="259" x2="1160" y2="259" stroke="#bbb"/>
+<text x="48" y="283" font-size="14" font-weight="bold" fill="#1a1a1a">2. Infringement</text>
+<text x="48" y="302" font-size="14" font-weight="bold" fill="#1a1a1a">claim is open</text>
+<text x="233" y="283" font-size="14" font-weight="normal" fill="#1a1a1a">Same SPC ruling: no notice-and-cure</text>
+<text x="233" y="302" font-size="14" font-weight="normal" fill="#1a1a1a">step (GPLv3 section 8) before suing.</text>
+<text x="233" y="321" font-size="14" font-weight="normal" fill="#1a1a1a">Award of RMB 500,000 upheld.</text>
+<text x="543" y="283" font-size="14" font-weight="normal" fill="#1a1a1a">Cour de cassation, 5 Oct 2022, no.</text>
+<text x="543" y="302" font-size="14" font-weight="normal" fill="#1a1a1a">21-15.386, applying CJEU C-666/18;</text>
+<text x="543" y="321" font-size="14" font-weight="normal" fill="#1a1a1a">CA Paris, 14 Feb 2024, RG 22/18071,</text>
+<text x="543" y="340" font-size="14" font-weight="normal" fill="#1a1a1a">Entr'ouvert v Orange: EUR 800,000</text>
+<text x="543" y="359" font-size="14" font-weight="normal" fill="#1a1a1a">plus EUR 60,000 costs.</text>
+<text x="853" y="283" font-size="14" font-weight="normal" fill="#1a1a1a">Plead copyright infringement, not</text>
+<text x="853" y="302" font-size="14" font-weight="normal" fill="#1a1a1a">contract alone. In the EU that opens</text>
+<text x="853" y="321" font-size="14" font-weight="normal" fill="#1a1a1a">the remedies of Directive 2004/48.</text>
+<line x1="40" y1="380" x2="1160" y2="380" stroke="#bbb"/>
+<text x="48" y="404" font-size="14" font-weight="bold" fill="#1a1a1a">3. A violator keeps</text>
+<text x="48" y="423" font-size="14" font-weight="bold" fill="#1a1a1a">its copyright</text>
+<text x="233" y="404" font-size="14" font-weight="normal" fill="#1a1a1a">SPC IP Tribunal, 12 Oct 2023, appeal</text>
+<text x="233" y="423" font-size="14" font-weight="normal" fill="#1a1a1a">no. 51 of 2021, Wangjing v Yibang</text>
+<text x="233" y="442" font-size="14" font-weight="normal" fill="#1a1a1a">(GPLv2): breach and copyright are</text>
+<text x="233" y="461" font-size="14" font-weight="normal" fill="#1a1a1a">two relatively independent legal</text>
+<text x="233" y="480" font-size="14" font-weight="normal" fill="#1a1a1a">questions (SPC wording).</text>
+<text x="543" y="404" font-size="14" font-weight="normal" fill="#1a1a1a">OLG Karlsruhe, 27 Jan 2021, 6 U</text>
+<text x="543" y="423" font-size="14" font-weight="normal" fill="#1a1a1a">60/20 (GPLv2): copyleft breach costs</text>
+<text x="543" y="442" font-size="14" font-weight="normal" fill="#1a1a1a">a modifier its rights in the</text>
+<text x="543" y="461" font-size="14" font-weight="normal" fill="#1a1a1a">original; no third party may publish</text>
+<text x="543" y="480" font-size="14" font-weight="normal" fill="#1a1a1a">its code.</text>
+<text x="853" y="404" font-size="14" font-weight="normal" fill="#1a1a1a">Do not take a violator's code.</text>
+<text x="853" y="423" font-size="14" font-weight="normal" fill="#1a1a1a">Enforcement belongs to the upstream</text>
+<text x="853" y="442" font-size="14" font-weight="normal" fill="#1a1a1a">authors, so keep clear records of who</text>
+<text x="853" y="461" font-size="14" font-weight="normal" fill="#1a1a1a">wrote what.</text>
+<line x1="40" y1="501" x2="1160" y2="501" stroke="#bbb"/>
+<text x="40" y="531" font-size="14" fill="#333">Amounts are as reported in the judgments; RMB and EUR are not converted. The CJEU holding is read through quotations in the French judgments.</text>
+<text x="40" y="640" font-size="13" fill="#555">Source: EU-China Digital Commons Observatory, docs/GPL-CASE-LAW.md (27 Nov 2026). Texts: ipc.court.gov.cn, ifrOSS, cms.law, curia.europa.eu. CC BY 4.0.</text>
+</svg>

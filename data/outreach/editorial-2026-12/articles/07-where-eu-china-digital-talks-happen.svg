@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="40" y="52" font-size="27" font-weight="bold" fill="#1a1a1a">EU-China digital talks: the ministerial channel is stalled, the standards channel meets</text>
+<text x="40" y="82" font-size="16" fill="#555555">Status of channels, 2026, as found by 5 Dec 2026. Orange = stalled or absent. Blue = working.</text>
+<text x="40" y="120" font-size="18" font-weight="bold" fill="#D55E00">STALLED OR ABSENT</text>
+<text x="620" y="120" font-size="18" font-weight="bold" fill="#0072B2">WORKING (technical)</text>
+<rect x="40" y="135" width="540" height="74" rx="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+<rect x="40" y="135" width="8" height="74" rx="3" fill="#D55E00"/>
+<text x="62" y="161" font-size="16" font-weight="bold" fill="#1a1a1a">High-Level Digital Dialogue</text>
+<text x="62" y="183" font-size="14" fill="#1a1a1a">Two rounds only (2020, 2023); June 2026 round</text>
+<text x="62" y="201" font-size="14" fill="#1a1a1a">reported cancelled, no new date found</text>
+<text x="566" y="161" font-size="12" font-weight="bold" fill="#D55E00" text-anchor="end">STALLED</text>
+<rect x="620" y="135" width="540" height="74" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/>
+<rect x="620" y="135" width="8" height="74" rx="3" fill="#0072B2"/>
+<text x="642" y="161" font-size="16" font-weight="bold" fill="#1a1a1a">CEN-CLC/JTC 25 with SAC/TC 609 (data)</text>
+<text x="642" y="183" font-size="14" fill="#1a1a1a">Joint exchange 20 Mar 2026; agreed to meet</text>
+<text x="642" y="201" font-size="14" fill="#1a1a1a">twice a year</text>
+<text x="1146" y="161" font-size="12" font-weight="bold" fill="#0072B2" text-anchor="end">WORKING</text>
+<rect x="40" y="219" width="540" height="74" rx="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+<rect x="40" y="219" width="8" height="74" rx="3" fill="#D55E00"/>
+<text x="62" y="245" font-size="16" font-weight="bold" fill="#1a1a1a">ICT dialogue (DG CONNECT-MIIT)</text>
+<text x="62" y="267" font-size="14" fill="#1a1a1a">Has not convened since 2020</text>
+<text x="566" y="245" font-size="12" font-weight="bold" fill="#D55E00" text-anchor="end">STALLED</text>
+<rect x="620" y="219" width="540" height="74" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/>
+<rect x="620" y="219" width="8" height="74" rx="3" fill="#0072B2"/>
+<text x="642" y="245" font-size="16" font-weight="bold" fill="#1a1a1a">CEN-CENELEC JTC 21 (AI) at WAIC</text>
+<text x="642" y="267" font-size="14" fill="#1a1a1a">Chair spoke in Shanghai, 17-20 Jul 2026</text>
+<text x="1146" y="245" font-size="12" font-weight="bold" fill="#0072B2" text-anchor="end">WORKING</text>
+<rect x="40" y="303" width="540" height="74" rx="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+<rect x="40" y="303" width="8" height="74" rx="3" fill="#D55E00"/>
+<text x="62" y="329" font-size="16" font-weight="bold" fill="#1a1a1a">Trade and Investment Consultations</text>
+<text x="62" y="351" font-size="14" fill="#1a1a1a">Oct 2026 annex of 16 points: no digital,</text>
+<text x="62" y="369" font-size="14" fill="#1a1a1a">data-flow or standards item</text>
+<text x="566" y="329" font-size="12" font-weight="bold" fill="#D55E00" text-anchor="end">NO DIGITAL ITEM</text>
+<rect x="620" y="303" width="540" height="74" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/>
+<rect x="620" y="303" width="8" height="74" rx="3" fill="#0072B2"/>
+<text x="642" y="329" font-size="16" font-weight="bold" fill="#1a1a1a">SESEC standardisation roundtable, Beijing</text>
+<text x="642" y="351" font-size="14" fill="#1a1a1a">5 Feb 2026, about 80 participants</text>
+<text x="1146" y="329" font-size="12" font-weight="bold" fill="#0072B2" text-anchor="end">WORKING</text>
+<rect x="40" y="387" width="540" height="74" rx="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+<rect x="40" y="387" width="8" height="74" rx="3" fill="#D55E00"/>
+<text x="62" y="413" font-size="16" font-weight="bold" fill="#1a1a1a">ETSI-TTA-TTC AI partnership (2 Nov)</text>
+<text x="62" y="435" font-size="14" fill="#1a1a1a">Letter of intent to explore; the release names</text>
+<text x="62" y="453" font-size="14" fill="#1a1a1a">no Chinese body</text>
+<text x="566" y="413" font-size="12" font-weight="bold" fill="#D55E00" text-anchor="end">NO CHINESE BODY</text>
+<rect x="620" y="387" width="540" height="74" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/>
+<rect x="620" y="387" width="8" height="74" rx="3" fill="#0072B2"/>
+<text x="642" y="413" font-size="16" font-weight="bold" fill="#1a1a1a">InDiCo-Global workshop (accessibility)</text>
+<text x="642" y="435" font-size="14" fill="#1a1a1a">28 Oct 2026; the project ends 31 Dec 2026</text>
+<text x="642" y="453" font-size="14" fill="#1a1a1a">no follow-up found</text>
+<text x="1146" y="413" font-size="12" font-weight="bold" fill="#0072B2" text-anchor="end">WORKING</text>
+<line x1="40" y1="482" x2="1160" y2="482" stroke="#cccccc"/>
+<text x="40" y="510" font-size="18" font-weight="bold" fill="#1a1a1a">Is open source named in the 2026 digital work plan?</text>
+<rect x="40" y="525" width="360" height="80" rx="6" fill="#fff" stroke="#0072B2" stroke-width="2"/>
+<rect x="40" y="525" width="8" height="80" rx="3" fill="#0072B2"/>
+<text x="62" y="551" font-size="16" font-weight="bold" fill="#1a1a1a">ASEAN-China</text>
+<text x="62" y="573" font-size="14" fill="#1a1a1a">Listed as a focus area</text>
+<text x="62" y="591" font-size="14" fill="#1a1a1a">(Jan 2026, ministers)</text>
+<text x="386" y="551" font-size="12" font-weight="bold" fill="#0072B2" text-anchor="end">YES</text>
+<rect x="420" y="525" width="360" height="80" rx="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+<rect x="420" y="525" width="8" height="80" rx="3" fill="#D55E00"/>
+<text x="442" y="551" font-size="16" font-weight="bold" fill="#1a1a1a">ASEAN-EU</text>
+<text x="442" y="573" font-size="14" fill="#1a1a1a">Not in the topic list of the</text>
+<text x="442" y="591" font-size="14" fill="#1a1a1a">ministerial statement (Apr 2026)</text>
+<text x="766" y="551" font-size="12" font-weight="bold" fill="#D55E00" text-anchor="end">NO</text>
+<rect x="800" y="525" width="360" height="80" rx="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+<rect x="800" y="525" width="8" height="80" rx="3" fill="#D55E00"/>
+<text x="822" y="551" font-size="16" font-weight="bold" fill="#1a1a1a">EU-China</text>
+<text x="822" y="573" font-size="14" fill="#1a1a1a">No digital work plan found:</text>
+<text x="822" y="591" font-size="14" fill="#1a1a1a">digital dialogue dormant</text>
+<text x="1146" y="551" font-size="12" font-weight="bold" fill="#D55E00" text-anchor="end">NONE</text>
+<text x="40" y="652" font-size="12" fill="#555555">Sources: cencenelec.eu (Mar, Aug 2026); sesec.eu; etsi.org; ine.org.pl (reported); europa.eu (Oct 2026); cordis.europa.eu; digital.go.jp; consilium.europa.eu 8291/26.</text>
+<text x="40" y="668" font-size="12" fill="#555555">CC BY 4.0, Europe-China Digital Commons Observatory</text>
+</svg>
