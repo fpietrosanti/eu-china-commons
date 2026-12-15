@@ -1102,3 +1102,6 @@
 2026-12-15T11:36:07Z	https://api.github.com/repos/deepseek-ai/dsh-superagent-prototype	api.github.com-2a73cd0dc9.agent.json	research-agent	200	a4b157c45a98db5a7873f436b9f361031ca71f9fbe387a279a63737ab38d215a
 2026-12-15T11:36:07Z	https://api.github.com/orgs/deepseek-ai/repos?sort=created&per_page=8	api.github.com-af96193257.agent.json	research-agent	200	d0a7ef6529e1c80d1ed3e5482eff06ea5f93e8fc6f15f474ab2d5ed7ebd27b59
 2026-12-15T11:36:07Z	https://api.deps.dev/v3alpha/systems/maven/packages/cn.hutool%3Ahutool-all/versions/5.8.48:dependents	api.deps.dev-9c22e14637.agent.json	research-agent	200	327e587f36fe9b5962b3733853d6e1d78b7034973bf6ab5242140ce2a96a5ddd
+2026-12-15T17:34:02Z	https://devstats.cncf.io/api/v1#CompaniesTable&range=Last%20year&project=kubernetes	devstats.cncf.io-b4ec0a243e.agent.json	research-agent	200	a4e77f71ac8906a11c9857a4ac02eae28836b747b68e649c41a1dd8ee5bee1b6
+2026-12-15T17:34:02Z	https://raw.githubusercontent.com/Project-HAMi/HAMi/master/MAINTAINERS.md	raw.githubusercontent.com-79803c93a9.agent.md	research-agent	200	caf5d83cead4c26ad2876731a4801ef5bf61d2f9a4faa98f2ea9274bde69489c
+2026-12-15T17:34:02Z	https://dynamia.ai/	dynamia.ai-3190ef9843.agent.html	research-agent	200	6c32de26cb0ae6bd7e15be0ec3ef17b428e337832a2aa785e87acc08d45fcad6
