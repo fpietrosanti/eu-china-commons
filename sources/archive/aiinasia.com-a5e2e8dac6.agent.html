@@ -1,0 +1,675 @@
+<!DOCTYPE html><html lang="en-SG" data-publication="asia" class="aii-publication"> <head><!-- FOUC baseline: deep slate bg + off-white text + cyan links so the page
+         has readable Asia palette even before the main CSS bundle loads. Mirrors
+         the dark-mode tokens in index.css. MUST stay first in <head>. --><style>
+      html, body { background: #F8F5EC; color: #1A1912; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; }
+      html.aii-publication[data-publication="asia"], html.aii-publication[data-publication="asia"] body { background:#fff; color:#161616; }
+      /* `a { color: #0AA9D9 }` removed 2026-04-30: it regressed every anchor
+         on the page to the brand accent colour, including article card titles
+         that should be white. FOUC briefly shows default browser-blue links
+         until the main CSS bundle arrives - acceptable tradeoff. */
+    </style><!-- Auto Ads anchor / vignette / Multiplex suppression. Must stay above the
+         adsbygoogle.js tag so the rules land before it parses. --><style>
+  ins.adsbygoogle.adsbygoogle-noablate,
+  ins.adsbygoogle[data-anchor-status],
+  ins.adsbygoogle[data-anchor-shown],
+  ins.adsbygoogle[data-vignette-loaded],
+  .google-auto-placed[data-anchor-status] {
+    display: none !important;
+  }
+  @media (max-width: 767px) {
+    ins.adsbygoogle[data-ad-format="autorelaxed"],
+    ins.adsbygoogle[data-ad-format="fluid"] {
+      display: none !important;
+    }
+    .google-auto-placed {
+      max-height: 280px !important;
+      overflow: hidden !important;
+    }
+  }
+</style><script>
+  (function () {
+    var SEL =
+      'ins.adsbygoogle-noablate,' +
+      'ins.adsbygoogle[data-anchor-status],' +
+      'ins.adsbygoogle[data-anchor-shown],' +
+      'ins.adsbygoogle[data-vignette-loaded]';
+
+    function hide(el) {
+      // Re-applying an identical value would retrigger the observer, so only
+      // touch nodes that are not already hidden. This is what terminates the
+      // attribute-mutation loop.
+      if (el.style.display === 'none') return;
+      el.style.setProperty('display', 'none', 'important');
+      el.setAttribute('data-overlay-suppressed', '1');
+    }
+
+    function sweep(root) {
+      if (!root || root.nodeType !== 1) return;
+      if (root.matches && root.matches(SEL)) hide(root);
+      if (!root.querySelectorAll) return;
+      var found = root.querySelectorAll(SEL);
+      for (var i = 0; i < found.length; i++) hide(found[i]);
+    }
+
+    sweep(document.documentElement);
+
+    new MutationObserver(function (records) {
+      for (var i = 0; i < records.length; i++) {
+        var r = records[i];
+        if (r.type === 'attributes') {
+          sweep(r.target);
+        } else {
+          for (var j = 0; j < r.addedNodes.length; j++) sweep(r.addedNodes[j]);
+        }
+      }
+    }).observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ['style', 'class', 'data-anchor-status', 'data-ad-status'],
+    });
+  })();
+</script><script>(function(){const activeProjectRef = "ukacqljogssreycumocn";
+
+  try {
+    const keep = activeProjectRef
+      ? `sb-${activeProjectRef}-auth-token`
+      : null;
+    Object.keys(localStorage)
+      .filter((k) =>
+        k.startsWith('sb-') &&
+        k.endsWith('-auth-token') &&
+        k !== keep
+      )
+      .forEach((k) => localStorage.removeItem(k));
+  } catch (e) {}
+})();</script><!-- Theme pre-paint. 2026-07-08 broadsheet redesign: light-first.
+         Only an EXPLICIT stored 'dark' preference re-applies the dark
+         tokens (future reader toggle); everyone else gets white. This
+         used to default to dark, which kept the old theme alive for
+         every visitor after the redesign deployed. --><script>
+      // Site is light-only. Strip any legacy dark theme preference from
+      // localStorage and remove the .dark class defensively on every load.
+      // 2026-07-20: reverted from prefers-dark toggle after LinkedIn/WhatsApp
+      // webviews carried a stale theme=dark across sessions and rendered the
+      // whole site inverted. See feedback_locked_voice_settings memory.
+      (function(){
+        try {
+          document.documentElement.classList.remove('dark');
+          localStorage.removeItem('theme');
+        } catch(e) {}
+      })();
+    </script><script data-aii-consent-loader="v1">
+(function(){
+ const readConsent = function readAiiConsent(cookie, now = Date.now()) {
+  try {
+    const value = cookie.split(";").map((x) => x.trim()).find((x) => x.startsWith("aii-consent-v1="));
+    if (!value) return null;
+    const state = JSON.parse(decodeURIComponent(value.slice("aii-consent-v1=".length)));
+    if (state.version !== 1 || typeof state.analytics !== "boolean" || typeof state.advertising !== "boolean" || !Number.isFinite(state.savedAt) || state.savedAt > now || now - state.savedAt > 180 * 864e5) return null;
+    return state;
+  } catch {
+    return null;
+  }
+};
+ const readCampaign = function readAiiCampaign(href) {
+  const fields = {};
+  try {
+    const params = new URL(href).searchParams;
+    for (const [query, field] of Object.entries({ utm_source: "campaign_source", utm_medium: "campaign_medium", utm_campaign: "campaign_name", utm_id: "campaign_id", utm_content: "campaign_content" })) {
+      const value = params.get(query);
+      if (value && /^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$/.test(value)) fields[field] = value;
+    }
+  } catch {
+  }
+  return fields;
+};
+ const config = {"ga4Id":"G-M981596ST2","adsensePubId":"ca-pub-4181437297386228","enabled":true,"adsAllowed":false};
+ window.__aiiConsent = readConsent(document.cookie) || {analytics:false,advertising:false};
+ window.dataLayer = window.dataLayer || [];
+ window.gtag = function(){ window.dataLayer.push(arguments); };
+ const consent = window.__aiiConsent;
+ window.gtag('consent','default',{
+  analytics_storage:consent.analytics?'granted':'denied',
+  ad_storage:consent.advertising?'granted':'denied',
+  ad_user_data:consent.advertising?'granted':'denied',
+  ad_personalization:consent.advertising?'granted':'denied',
+  functionality_storage:'granted',security_storage:'granted'
+ });
+ function load(src, attrs){
+  if(document.querySelector('script[data-aii-tag="'+attrs['data-aii-tag']+'"]'))return;
+  const s=document.createElement('script'); s.async=true;s.src=src;
+  Object.entries(attrs).forEach(([k,v])=>s.setAttribute(k,v));document.head.appendChild(s);
+ }
+ if(!config.enabled || /bot|crawler|spider|headlesschrome|playwright|selenium/i.test(navigator.userAgent))return;
+ let analyticsStarted=false, adsStarted=false, lastPage='';
+ function pageView(){
+  if(!window.__aiiConsent.analytics||!analyticsStarted)return;
+  const page=location.href;if(lastPage===page)return;lastPage=page;
+  window.gtag('event','page_view',{page_location:location.origin+location.pathname,page_title:document.title});
+ }
+ function startAllowedTags(){
+  const allowed=window.__aiiConsent;
+  if(allowed.analytics && config.ga4Id && !analyticsStarted){
+   analyticsStarted=true;
+   load('https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(config.ga4Id),{'data-aii-tag':'ga4'});
+   window.gtag('js',new Date());
+   const tagConfig={send_page_view:false,page_location:location.origin+location.pathname,...readCampaign(location.href)};
+   try{tagConfig.page_referrer=document.referrer?new URL(document.referrer).origin:'';}catch{tagConfig.page_referrer='';}
+   window.gtag('config',config.ga4Id,tagConfig);
+   if(document.readyState!=='loading')pageView();
+  }
+  if(allowed.advertising && config.adsAllowed && config.adsensePubId && !adsStarted){
+   adsStarted=true;
+   load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+encodeURIComponent(config.adsensePubId),{'data-aii-tag':'adsense',crossorigin:'anonymous'});
+  }
+ }
+ document.addEventListener('astro:page-load',pageView);
+ document.addEventListener('DOMContentLoaded',pageView,{once:true});
+ document.addEventListener('aii:consent-saved',()=>{
+  // Only persisted choices can start tags. Keeping this document preserves the
+  // original referral when a new reader accepts after arriving from a share.
+  const next=readConsent(document.cookie)||{analytics:false,advertising:false};
+  window.__aiiConsent=next;
+  window.gtag('consent','update',{
+   analytics_storage:next.analytics?'granted':'denied',
+   ad_storage:next.advertising?'granted':'denied',
+   ad_user_data:next.advertising?'granted':'denied',
+   ad_personalization:next.advertising?'granted':'denied'
+  });
+  startAllowedTags();
+ });
+ startAllowedTags();
+})();</script><script>(function(){const containerId = "GTM-NGVM7V73";
+const consentMode = "aii";
+const allowedHostnames = null;
+
+    (function () {
+      if (allowedHostnames && !allowedHostnames.includes(location.hostname)) return;
+      if (/bot|crawler|spider|headlesschrome|playwright|selenium/i.test(navigator.userAgent)) return;
+      if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
+      if (/^\/(me|auth|admin|api)(\/|$)/.test(location.pathname) || /^\/adopt\/login\/?$/.test(location.pathname)) return;
+      var started = false;
+      function startIfAllowed() {
+      if (started) return;
+      if (consentMode === 'aii') {
+        if (!window.__aiiConsent?.analytics || !window.__aiiConsent?.advertising) return;
+      } else {
+        try {
+          if (localStorage.getItem('udo_sqreem_optin') !== '1' || localStorage.getItem('udo_analytics_optout') === '1') return;
+        }
+        catch (e) { return; }
+        if (typeof window.gtag === 'function') window.gtag('consent', 'update', { ad_storage: 'granted' });
+      }
+      started = true;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(containerId);
+      document.head.appendChild(script);
+      }
+      startIfAllowed();
+      if (consentMode === 'aii') document.addEventListener('aii:consent-saved', startIfAllowed);
+    })();
+  })();</script><meta charset="UTF-8"><!-- Keep the manifest and browser-menu install, but decline Chrome's automatic promotion. --><script data-aii-no-automatic-install>
+  window.addEventListener('beforeinstallprompt', function(event) {
+    event.preventDefault();
+  }, { passive: false });
+</script><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light"><!-- IndexNow key verification. Value must match the file served at
+         /<key>.txt (public/c9b2f0110f8ed398b14d0b0ec652b6be.txt). --><meta name="indexnow:key" content="c9b2f0110f8ed398b14d0b0ec652b6be"><!-- OG / Twitter / canonical / hreflang / robots / description / title --><title>Inside China And ASEAN&#39;s 2026 To 2030 AI Cooperation… | AI in Asia</title><meta name="description" content="The ASEAN-China Action Plan 2026-2030 anchors open-source AI, the Nanning Digital Academy and the AI Industry Innovation Center as Beijing's pitch."><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://aiinasia.com/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01"><!-- OpenGraph --><meta property="og:site_name" content="AI in Asia"><meta property="og:type" content="article"><meta property="og:title" content="Inside China And ASEAN's 2026 To 2030 AI Cooperation… | AI in Asia"><meta property="og:description" content="The ASEAN-China Action Plan 2026-2030 anchors open-source AI, the Nanning Digital Academy and the AI Industry Innovation Center as Beijing's pitch."><meta property="og:url" content="https://aiinasia.com/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01"><meta property="og:image" content="https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/og-images/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01.webp"><meta property="og:image:secure_url" content="https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/og-images/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01.webp"><meta property="og:image:type" content="image/webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_SG"><meta property="article:published_time" content="2026-06-01T05:00:00+00:00"><meta property="article:modified_time" content="2026-05-31T20:16:30.965121+00:00"><meta property="article:author" content="AI in Asia News Desk"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Inside China And ASEAN's 2026 To 2030 AI Cooperation… | AI in Asia"><meta name="twitter:description" content="The ASEAN-China Action Plan 2026-2030 anchors open-source AI, the Nanning Digital Academy and the AI Industry Innovation Center as Beijing's pitch."><meta name="twitter:image" content="https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/og-images/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01.webp"><meta name="twitter:site" content="@@AI_in_Asia"><!-- hreflang --><link rel="alternate" hreflang="en-SG" href="https://aiinasia.com/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01"><link rel="alternate" hreflang="x-default" href="https://aiinasia.com/"><meta http-equiv="content-language" content="en-SG"><!-- RSS Feeds --><link rel="alternate" type="application/rss+xml" title="AI in Asia RSS Feed" href="https://aiinasia.com/rss.xml"><link rel="alternate" type="application/rss+xml" title="AI in Asia - Google News" href="https://aiinasia.com/google-news.rss"><!-- PWA / icons --><link rel="icon" type="image/png" sizes="256x256" href="/favicon.png?v=3"><link rel="icon" type="image/png" sizes="192x192" href="/icons/aiinasia-192.png?v=1"><link rel="icon" type="image/png" sizes="512x512" href="/icons/aiinasia-512.png?v=1"><link rel="shortcut icon" href="/favicon.ico?v=1" type="image/x-icon"><link rel="apple-touch-icon" href="/icons/aiinasia-ios-180.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#F8F5EC"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="AI in Asia"><!-- Preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link rel="preconnect" href="https://ukacqljogssreycumocn.supabase.co"><link rel="preconnect" href="https://pagead2.googlesyndication.com"><!-- Fonts: Inter + Plus Jakarta Sans + Poppins --><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400;1,6..72,500&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet"><!-- Optional vendor scripts are loaded only by AiiConsentHead after consent. --><!-- Global analytics events: scroll depth, outbound links, CTA clicks, Core Web Vitals.
+         Dual-writes to dataLayer (GTM/GA4) AND /api/analytics/event (Supabase).
+         The Supabase leg is the aiinasia-native first-party pipeline replacing
+         the legacy React SPA writer retired 2026-04-25. session_id is a random
+         UUID held in sessionStorage. Fire-and-forget via sendBeacon. --><script>(function(){const _domain = "aiinasia.com";
+const _analyticsEnabled = true;
+
+    (function() {
+      if (!_analyticsEnabled || /bot|crawler|spider|headlesschrome|playwright|selenium/i.test(navigator.userAgent)) return;
+      var TRACK_ENDPOINT = '/api/analytics/event';
+
+      function getSessionId() {
+        if (!window.__aiiConsent?.analytics) return null;
+        try {
+          var sid = sessionStorage.getItem('aiia_sid');
+          if (sid) return sid;
+          sid = 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+            var r = (Math.random() * 16) | 0;
+            return (c === 'x' ? r : (r & 0x3) | 0x8).toString(16);
+          });
+          sessionStorage.setItem('aiia_sid', sid);
+          return sid;
+        } catch (_) { return null; }
+      }
+
+      function mirror(eventName, payload) {
+        if (!window.__aiiConsent?.analytics) return;
+        try {
+          var sid = getSessionId();
+          if (!sid) return;
+          var body = JSON.stringify({
+            session_id: sid,
+            event_name: eventName,
+            page_path: window.location.pathname,
+            referrer: document.referrer,
+            viewport_width: window.innerWidth,
+            viewport_height: window.innerHeight,
+            payload: payload || null,
+          });
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon(TRACK_ENDPOINT, new Blob([body], { type: 'application/json' }));
+          } else {
+            fetch(TRACK_ENDPOINT, { method: 'POST', body: body, headers: { 'Content-Type': 'application/json' }, keepalive: true }).catch(function(){});
+          }
+        } catch (_) {}
+      }
+
+      var dl = function(obj) { if (!window.__aiiConsent?.analytics) return; var event=obj.event; if (event !== 'virtual_page_view' && typeof window.gtag === 'function') { var params=Object.assign({},obj); delete params.event; window.gtag('event',event,params); } };
+
+      // Fire page_view once on initial load (GTM does its own, but the
+      // Supabase pipeline needs the explicit signal).
+      var initialPageRecorded = false;
+      function recordInitialPage() {
+        if (initialPageRecorded || !window.__aiiConsent?.analytics) return;
+        initialPageRecorded = true;
+        mirror('page_view', { page_title: document.title });
+      }
+      recordInitialPage();
+      document.addEventListener('aii:consent-saved', recordInitialPage);
+
+      var scrollFired = {};
+      function onScroll() {
+        if (!window.__aiiConsent?.analytics) return;
+        var scrolled = window.scrollY + window.innerHeight;
+        var total = document.documentElement.scrollHeight;
+        if (total <= window.innerHeight) return;
+        var pct = Math.round((scrolled / total) * 100);
+        [25, 50, 75, 90, 100].forEach(function(mark) {
+          if (!scrollFired[mark] && pct >= mark) {
+            scrollFired[mark] = true;
+            var p = { scroll_percent: mark, page_path: window.location.pathname };
+            dl({ event: 'scroll_depth', scroll_percent: mark, page_path: window.location.pathname });
+            mirror('scroll_depth', p);
+          }
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      document.addEventListener('click', function(e) {
+        var a = e.target.closest('a[href]');
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        var isExternal = /^https?:\/\//i.test(href) && href.indexOf(_domain) === -1;
+        if (isExternal) {
+          try {
+            var p = {
+              link_url: href,
+              link_domain: new URL(href).hostname,
+              link_text: (a.textContent || '').trim().slice(0, 100),
+              page_path: window.location.pathname,
+            };
+            dl({ event: 'outbound_link_click', link_url: href, link_domain: p.link_domain, link_text: p.link_text, page_path: p.page_path });
+            mirror('outbound_click', p);
+          } catch(_) {}
+        }
+      }, true);
+
+      document.addEventListener('click', function(e) {
+        var el = e.target.closest('[data-cta]');
+        if (!el) return;
+        var p = {
+          cta_name: el.getAttribute('data-cta'),
+          cta_position: el.getAttribute('data-cta-position') || 'unknown',
+          page_path: window.location.pathname,
+        };
+        dl({ event: 'cta_click', cta_name: p.cta_name, cta_position: p.cta_position, page_path: p.page_path });
+        mirror('cta_click', p);
+      });
+
+      document.addEventListener('click', function(e) {
+        var a = e.target.closest('a[href]');
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        var platform =
+          href.indexOf('twitter.com') !== -1 || href.indexOf('x.com') !== -1 ? 'twitter' :
+          href.indexOf('linkedin.com') !== -1 ? 'linkedin' :
+          href.indexOf('facebook.com') !== -1 ? 'facebook' :
+          href.indexOf('whatsapp.com') !== -1 || href.indexOf('api.whatsapp') !== -1 ? 'whatsapp' : null;
+        if (platform) {
+          var p = { share_platform: platform, page_path: window.location.pathname };
+          dl({ event: 'social_share', share_platform: platform, page_path: p.page_path });
+          mirror('social_share', p);
+        }
+      }, true);
+
+      function sendVital(name, value) {
+        var val = Math.round(name === 'CLS' ? value * 1000 : value);
+        dl({ event: 'web_vital', metric_name: name, metric_value: val, page_path: window.location.pathname });
+        mirror('web_vital', { metric_name: name, metric_value: val });
+      }
+      try {
+        if ('PerformanceObserver' in window) {
+          new PerformanceObserver(function(l) {
+            var e = l.getEntries(); sendVital('LCP', e[e.length - 1].startTime);
+          }).observe({ type: 'largest-contentful-paint', buffered: true });
+
+          var clsVal = 0;
+          new PerformanceObserver(function(l) {
+            l.getEntries().forEach(function(e) { if (!e.hadRecentInput) clsVal += e.value; });
+            sendVital('CLS', clsVal);
+          }).observe({ type: 'layout-shift', buffered: true });
+
+          new PerformanceObserver(function(l) {
+            var e = l.getEntries()[0]; sendVital('FID', e.processingStart - e.startTime);
+          }).observe({ type: 'first-input', buffered: true });
+        }
+        window.addEventListener('load', function() {
+          setTimeout(function() {
+            var nav = performance.getEntriesByType('navigation')[0];
+            if (nav) sendVital('TTFB', nav.responseStart);
+            var fcp = performance.getEntriesByType('paint').find(function(e) { return e.name === 'first-contentful-paint'; });
+            if (fcp) sendVital('FCP', fcp.startTime);
+          }, 0);
+        });
+      } catch(_) {}
+
+      // Time-on-page bucket fires when the tab hides or unloads.
+      var pageStart = Date.now();
+      var firedTime = {};
+      function fireTime() {
+        var ms = Date.now() - pageStart;
+        var bucket = ms < 30000 ? '<30s' : ms < 120000 ? '30s-2m' : ms < 300000 ? '2m-5m' : '5m+';
+        if (firedTime[bucket]) return;
+        firedTime[bucket] = true;
+        mirror('time_on_page', { duration_bucket: bucket, duration_ms: ms });
+      }
+      document.addEventListener('visibilitychange', function() {
+        if (document.visibilityState === 'hidden') fireTime();
+      });
+      window.addEventListener('pagehide', fireTime);
+
+      document.addEventListener('astro:page-load', function() {
+        scrollFired = {};
+        firedTime = {};
+        pageStart = Date.now();
+        dl({
+          event: 'virtual_page_view',
+          page_path: window.location.pathname,
+          page_title: document.title,
+          page_location: window.location.href,
+        });
+        mirror('virtual_page_view', { page_title: document.title });
+      });
+    })();
+    })();</script><!-- JSON-LD: Organization + WebSite always; per-page extras (NewsArticle,
+         BreadcrumbList, etc.) merged in via the `jsonLd` prop.
+         organizationType / publishingPrinciplesUrl exposed via slot props so
+         the homepage can promote to NewsMediaOrganization and articles can
+         reference /fact-checking-policy without duplicating the block. --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aiinasia.com#organization","name":"AI in Asia","url":"https://aiinasia.com","description":"AI for business across Asia. Singapore-anchored, regionally informed. News, analysis and practical guides on AI across Asia.","logo":{"@type":"ImageObject","url":"https://aiinasia.com/aiinasia-logo.png","width":874,"height":157},"publishingPrinciples":"https://aiinasia.com/fact-checking-policy","contactPoint":{"@type":"ContactPoint","contactType":"editorial","email":"hello@aiinasia.com"},"sameAs":["https://www.linkedin.com/company/aiinasia/"]},{"@type":"WebSite","@id":"https://aiinasia.com#website","url":"https://aiinasia.com","name":"AI in Asia","description":"AI for business across Asia. Singapore-anchored, regionally informed. News, analysis and practical guides on AI across Asia.","publisher":{"@id":"https://aiinasia.com#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://aiinasia.com/search?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"https://schema.org","@type":"NewsArticle","headline":"Inside China And ASEAN's 2026 To 2030 AI Cooperation Plan","description":"The ASEAN-China Action Plan 2026-2030 anchors open-source AI, the Nanning Digital Academy and the AI Industry Innovation Center as Beijing's pitch.","datePublished":"2026-06-01T05:00:00+00:00","dateModified":"2026-05-31T20:16:30.965121+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://aiinasia.com/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01"},"publisher":{"@type":"Organization","name":"AI in Asia","logo":{"@type":"ImageObject","url":"https://aiinasia.com/aiinasia-logo.png","width":874,"height":157}},"image":["https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/article-images/articles/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01/hero.webp"],"articleSection":"Greater China","author":{"@type":"Organization","name":"AI in Asia News Desk","url":"https://aiinasia.com/author/intelligence-desk"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aiinasia.com"},{"@type":"ListItem","position":2,"name":"Greater China","item":"https://aiinasia.com/greater-china"},{"@type":"ListItem","position":3,"name":"Inside China And ASEAN's 2026 To 2030 AI Cooperation Plan","item":"https://aiinasia.com/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01"}]}]}</script><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CDGfc0hd.js"></script><link rel="stylesheet" href="/_astro/_slug_.B5RLNx4h.css">
+<link rel="stylesheet" href="/_astro/_slug_.DQfRoS75.css">
+<link rel="stylesheet" href="/_astro/_slug_.DbNjUEjY.css">
+<link rel="stylesheet" href="/_astro/australia.FL68L9G4.css">
+<link rel="stylesheet" href="/_astro/_slug_.TM15cQE0.css">
+<link rel="stylesheet" href="/_astro/_slug_.Bb2GPORZ.css">
+<link rel="stylesheet" href="/_astro/_slug_.S3cLYuNN.css">
+<link rel="stylesheet" href="/_astro/_slug_.Ccb1OVBc.css">
+<link rel="stylesheet" href="/_astro/_slug_.BibBc_kT.css">
+<link rel="stylesheet" href="/_astro/_slug_.fM8kTuv-.css">
+<link rel="stylesheet" href="/_astro/_slug_.4oGpOYKK.css"></head> <body class="asia-magazine-page"> <script type="module" src="/_astro/BaseLayout.astro_astro_type_script_index_0_lang.DD5kKNS7.js"></script> <!-- No optional tracking iframe is loaded without JavaScript consent. --> <a href="#main-content" class="skip-to-content">Skip to main content</a>  <div class="asia-utility-bar"><div class="asia-front-utility"> <time class="editorial-utility-date" data-editorial-utility-date datetime="2026-12-15" data-astro-cid-wyjdkxjd>Tuesday, 15 December</time>  <button type="button" class="asia-menu-button" aria-label="Browse AI in Asia" aria-expanded="false" aria-controls="asia-expanded-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"></path></svg></button> <a href="/media/aiinasia-intro-30s.mp4" class="asia-utility-reel" data-asia-intro-reel data-astro-reload aria-label="New here?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7z"></path></svg><span>New here?</span></a> <a class="asia-utility-wordmark asia-scroll-wordmark" href="/" aria-label="AI in Asia front page"><img src="/media/asia-wordmark.svg" alt="AI in Asia" width="8545" height="1530"></a> <div class="asia-utility-links"><a href="/#morning">3 Before 9</a><a href="/#diary">Diary</a><a href="/#contribute">Contribute</a></div> <div class="asia-utility-actions"><a href="/search" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"></circle><path d="m15 15 6 6"></path></svg></a><a class="asia-front-cta" href="/newsletter">Subscribe</a></div> </div> <a href="/#contribute" class="editorial-pocket-pitch">Pitch an article <span aria-hidden="true">↗</span></a> <nav id="asia-expanded-nav" class="asia-expanded-nav" aria-label="Browse AI in Asia" hidden> <div class="asia-drawer-links"> <a href="/">Front Page</a> <a href="/news">News</a><a href="/business">Business</a><a href="/life">Life</a><a href="/create">Create</a><a href="/learn">Learn</a><a href="/policy">Policy</a><a href="/voices">Voices</a> <a href="/#across-asia">Regions</a><a href="/events">Events</a><a href="/guides">Guides</a><a href="/reading-room">Reading Room</a> <a href="/#contribute">Contribute</a><a href="/media-and-partners">Partner with us</a><a href="/about">About</a> <details class="asia-drawer-more"><summary>More links</summary> <div class="asia-drawer-resources"> <div><strong>Regions</strong><a href="/asean">ASEAN</a><a href="/greater-china">Greater China</a><a href="/south-asia">South Asia</a><a href="/north-asia">North Asia</a><a href="/oceania">Oceania</a><a href="/pan-asia">Pan-Asia</a></div> <div><strong>Tools and resources</strong><a href="/tools">All Tools</a><a href="/directory">AI Directory</a><a href="/tools/ai-readiness">AI Pilot Planner</a><a href="/tools/ai-glossary">AI Glossary</a><a href="/tools/ai-policy-tracker">Policy Tracker</a><a href="/tools/ai-timeline">AI Timeline</a><a href="/prompts">Prompt Library</a><a href="/llms">Asian LLMs</a></div> <div><strong>Read and connect</strong><a href="/articles">All articles</a><a href="/#morning">3 Before 9</a><a href="/#diary">Diary</a><a href="/editorial-requests">Pitch an article</a><a href="/profile">My profile</a><a href="/auth">Sign in</a><nav aria-label="Business resources" class="aii-resource-nav" data-astro-cid-4fyrjw77> <a href="/privacy-and-compliance" data-astro-cid-4fyrjw77>Privacy &amp; compliance</a> <a href="/guides" data-astro-cid-4fyrjw77>Practical guides</a> <a href="/advertise" data-astro-cid-4fyrjw77>Partner with us</a> </nav> </div> </div> </details> </div> </nav> </div> <!-- Dateline strip: non-sticky, sits above the nav. Part of the
+     broadsheet identity - date left, standfirst centre, briefing right. --> <div class="asia-front-mast container mx-auto px-4"> <a class="asia-mast-note" href="/3-before-9"><svg viewBox="0 0 98 62" width="78" height="50" fill="none" stroke="currentColor" aria-hidden="true"><path d="M8 13l33-5 15 9 33-7v38l-32 7-16-9-33 6zm33-5v38m15-29v38M15 21l19-3m-19 11 19-3m-19 11 19-3m30-12 17-4m-17 12 17-4m-17 12 17-4" stroke-width="1.7"></path></svg>Edited in Singapore.<br>Read across Asia.</a> <a href="/" aria-label="AI in Asia front page"><img class="asia-wordmark" src="/media/asia-wordmark.svg" alt="AI in Asia" width="8545" height="1530" fetchpriority="high"></a> <a class="asia-mast-note asia-mast-right" href="/newsletter"><svg viewBox="0 0 98 62" width="78" height="50" fill="none" stroke="currentColor" aria-hidden="true"><path d="m21 20 60-11 8 41-60 11zm0 0 34 18L81 9M30 60l13-27m46 17L67 31M5 24l11-2M3 35l14-3M7 46l12-3" stroke-width="1.7"></path></svg>Regional intelligence<br>in your inbox.</a> </div> <!-- SSR placeholder: shown until SiteHeaderIsland hydrates to avoid flash --> <div id="site-header-ssr" class="site-header border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50 asia-front-sections"> <div class="container mx-auto px-4 py-3 flex items-center justify-between gap-4"> <a href="/" class="header-inline-logo shrink-0 flex items-center gap-2"> <img src="/media/asia-wordmark.svg" alt="AI in Asia" class="asia-wordmark h-auto sm:h-8 w-auto max-w-[120px] sm:max-w-[200px]" loading="eager"> </a> <nav class="hidden lg:flex items-center gap-4 text-sm flex-1 ml-4" aria-label="Main navigation"> <a href="/" class="nav-link whitespace-nowrap font-semibold">Front Page</a> <a href="/3-before-9" class="nav-link whitespace-nowrap text-amber-700 dark:text-amber-500 font-semibold text-sm px-2.5 py-1 rounded-full hover:bg-amber-500/10 transition-colors">3 Before 9</a> <a href="/news" class="nav-link whitespace-nowrap text-muted-foreground hover:text-foreground transition-colors">News</a><a href="/business" class="nav-link whitespace-nowrap text-muted-foreground hover:text-foreground transition-colors">Business</a><a href="/life" class="nav-link whitespace-nowrap text-muted-foreground hover:text-foreground transition-colors">Life</a><a href="/create" class="nav-link whitespace-nowrap text-muted-foreground hover:text-foreground transition-colors">Create</a><a href="/learn" class="nav-link whitespace-nowrap text-muted-foreground hover:text-foreground transition-colors">Learn</a><a href="/policy" class="nav-link whitespace-nowrap text-muted-foreground hover:text-foreground transition-colors">Policy</a><a href="/voices" class="nav-link whitespace-nowrap text-muted-foreground hover:text-foreground transition-colors">Voices</a> <button type="button" class="nav-link whitespace-nowrap transition-colors text-sm flex items-center gap-1 cursor-pointer text-muted-foreground hover:text-foreground" aria-haspopup="true" aria-expanded="false">
+Regions
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg> </button> <a href="/events" class="nav-link whitespace-nowrap">Events</a> <a href="/reading-room" class="nav-link whitespace-nowrap">Reading Room</a> <button type="button" class="nav-link whitespace-nowrap transition-colors text-sm flex items-center gap-1 cursor-pointer text-muted-foreground hover:text-foreground" aria-haspopup="true" aria-expanded="false">
+Tools
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg> </button> </nav> <div class="flex items-center gap-2 shrink-0"> <a href="/search" class="p-2 rounded-full text-muted-foreground hover:text-foreground hover:bg-muted transition-colors" aria-label="Search"> <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg> </a> <a href="/newsletter" class="header-subscribe inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 whitespace-nowrap rounded-full text-xs font-semibold bg-primary text-primary-foreground hover:opacity-90 transition-opacity">Subscribe free</a> </div> </div> </div> <!-- Interactive island: takes over header after hydration --> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).only=e;window.dispatchEvent(new Event("astro:only"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="3OkVX" component-url="/_astro/SiteHeaderIsland.DSY_StrZ.js" component-export="default" renderer-url="/_astro/client.D3WdaKIf.js" props="{&quot;currentPath&quot;:[0,&quot;/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01&quot;],&quot;supabaseUrl&quot;:[0,&quot;https://ukacqljogssreycumocn.supabase.co&quot;],&quot;supabaseAnonKey&quot;:[0,&quot;sb_publishable_2JbpFGEWwi17HCiFvlFjAg_ZmG6BCaj&quot;]}" ssr client="only" opts="{&quot;name&quot;:&quot;SiteHeaderIsland&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> <asia-intro-reel data-astro-cid-ix3nhmzl="true"> <dialog class="intro-reel-dialog" aria-labelledby="asia-intro-reel-title" data-astro-cid-ix3nhmzl> <div class="intro-reel-frame" data-astro-cid-ix3nhmzl> <header class="intro-reel-header" data-astro-cid-ix3nhmzl> <h2 id="asia-intro-reel-title" data-astro-cid-ix3nhmzl>New here?</h2> <form method="dialog" data-astro-cid-ix3nhmzl> <button type="submit" autofocus data-astro-cid-ix3nhmzl>Close <span aria-hidden="true" data-astro-cid-ix3nhmzl>×</span></button> </form> </header> <video controls muted playsinline preload="none" aria-label="An introduction to AI in Asia" data-astro-cid-ix3nhmzl>
+Your browser does not support embedded video.
+</video> <p class="intro-reel-fallback" data-astro-cid-ix3nhmzl><a href="/media/aiinasia-intro-30s.mp4" data-astro-cid-ix3nhmzl>Open video directly</a></p> </div> </dialog> </asia-intro-reel> <script type="module" src="/_astro/EditorialIntroReel.astro_astro_type_script_index_0_lang.ItKiox7h.js"></script>  <script type="module" src="/_astro/SiteHeader.astro_astro_type_script_index_0_lang.DTGp4NXF.js"></script> <astro-island uid="kcrP" component-url="/_astro/ReadingProgressBarIsland.DR_vg_Ro.js" component-export="default" renderer-url="/_astro/client.D3WdaKIf.js" props="{&quot;readingTime&quot;:[0,5],&quot;categoryColor&quot;:[0,&quot;#BE123C&quot;]}" ssr client="only" opts="{&quot;name&quot;:&quot;ReadingProgressBarIsland&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> <main id="main-content" class="publication-article asia-mag-reading"> <header class="article-header-mobile container mx-auto max-w-[1100px] px-4 pt-5 pb-3 lg:pt-8"> <p class="article-opening-kicker"><a href="/greater-china">Greater China</a></p> <h1 class="text-2xl sm:text-3xl font-display font-bold leading-tight mb-3">Inside China And ASEAN&#39;s 2026 To 2030 AI Cooperation Plan</h1> </header> <p class="asia-news-standfirst" data-aeo="quick-answer">The ASEAN-China Action Plan 2026-2030 frames open-source AI cooperation, the Nanning Digital Academy and the AI Industry Innovation Center as Beijing&#39;s coordinated regional pitch.</p> <!-- Author, reading time and reader tools under the lead image --> <div class="asia-article-meta container mx-auto max-w-[1100px] px-4"> <div class="asia-article-byline" data-testid="asia-article-byline"> <a class="text-sm font-semibold hover:underline" href="/author/intelligence-desk">AI in Asia News Desk</a>   <div class="asia-article-timing text-xs text-muted-foreground"> <span class="text-muted-foreground/40">·</span> <time datetime="2026-06-01T12:00:00.000Z">1 Jun 2026</time>   <span class="text-muted-foreground/40">·</span> <span>5 min read</span>  </div> </div> </div> <figure class="m-0 asia-news-hero"> <img src="https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/article-images/articles/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01/hero.webp" alt="Inside China And ASEAN's 2026 To 2030 AI Cooperation Plan" class="w-full h-full object-cover" loading="eager" fetchpriority="high">  </figure> <div class="asia-article-meta asia-article-meta-after container mx-auto max-w-[1100px] px-4"> <div class="asia-article-tools" data-testid="asia-article-tools"> <div class="lg:hidden"> <button type="button" class="asia-native-share" aria-label="Share article" data-asia-native-share="https://aiinasia.com/greater-china/china-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01" data-share-title="Inside China And ASEAN's 2026 To 2030 AI Cooperation Plan">Share</button> <span class="asia-native-share-status sr-only" role="status"></span> </div> <div class="asia-article-social hidden lg:flex" role="group" aria-label="Share article"> <span class="text-xs text-muted-foreground mr-0.5">Share:</span> <a href="https://wa.me/?text=Inside%20China%20And%20ASEAN's%202026%20To%202030%20AI%20Cooperation%20Plan%20https%3A%2F%2Faiinasia.com%2Fgreater-china%2Fchina-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp" class="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-muted text-muted-foreground hover:text-primary hover:bg-muted/70 transition-colors"> <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path></svg> <span class="hidden sm:inline">WhatsApp</span> </a> <a href="https://x.com/intent/tweet?text=Inside%20China%20And%20ASEAN's%202026%20To%202030%20AI%20Cooperation%20Plan&url=https%3A%2F%2Faiinasia.com%2Fgreater-china%2Fchina-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01" target="_blank" rel="noopener noreferrer" aria-label="Share on X" class="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-muted text-muted-foreground hover:text-primary hover:bg-muted/70 transition-colors"> <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg> <span class="hidden sm:inline">X</span> </a> <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Faiinasia.com%2Fgreater-china%2Fchina-asean-ai-action-plan-2026-2030-nanning-explainer-2026-06-01" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn" class="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-muted text-muted-foreground hover:text-primary hover:bg-muted/70 transition-colors"> <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg> <span class="hidden sm:inline">LinkedIn</span> </a> </div> <section class="follow-on-google" style="--fog-accent:#0891b2;" data-follow-on-google data-site="asia" data-ga4-id data-astro-cid-4mhslt3z> <a class="follow-on-google__link" href="https://google.com/preferences/source?q=aiinasia.com" target="_blank" rel="noopener noreferrer" data-fog-cta data-astro-cid-4mhslt3z> <svg class="follow-on-google__icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-4mhslt3z> <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" data-astro-cid-4mhslt3z></path> <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.99.66-2.25 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.85A11 11 0 0 0 12 23z" data-astro-cid-4mhslt3z></path> <path fill="#FBBC05" d="M5.84 14.09A6.6 6.6 0 0 1 5.5 12c0-.73.13-1.44.34-2.09V7.06H2.18A11 11 0 0 0 1 12c0 1.77.43 3.45 1.18 4.94z" data-astro-cid-4mhslt3z></path> <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1a11 11 0 0 0-9.82 6.06l3.66 2.85C6.71 7.31 9.14 5.38 12 5.38z" data-astro-cid-4mhslt3z></path> </svg> <span data-astro-cid-4mhslt3z>Add AI in Asia as a preferred source on Google</span> </a> <a class="follow-on-google__help" href="/help/follow-on-google" data-astro-cid-4mhslt3z>How does this work?</a> </section>  <script type="module" src="/_astro/FollowOnGoogleCTA.astro_astro_type_script_index_0_lang.CRxA3iaI.js"></script> </div> <div class="asia-article-context"> <div class="pl-1">  </div> <span class="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full bg-muted text-muted-foreground"> Explainer </span> </div> </div>  <!-- Full-bleed hero image (matches Arabia article pattern) --> <script type="module" src="/_astro/Signup.astro_astro_type_script_index_0_lang.oamlVzQO.js"></script> <div class="container mx-auto px-4 py-8 max-w-[1100px] asia-story-wrap"> <!-- Breadcrumbs --> <!-- LOCKED:article-header-mobile-compact (Class 35): breadcrumb hidden on mobile. --> <nav aria-label="Breadcrumb" class="hidden lg:flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground mb-6"> <a href="/" class="hover:text-foreground transition-colors">Home</a>  <span aria-hidden="true">/</span> <a href="/greater-china" class="hover:text-foreground transition-colors">Greater China</a>  <span aria-hidden="true">/</span> <span class="truncate max-w-[240px]">Inside China And ASEAN&#39;s 2026 To 2030 AI Cooperation Plan</span> </nav> <div class="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-10"> <article> <header class="asia-story-context">   <!-- LOCKED:standfirst-renders-once - this is the article's single
+                 standfirst and carries the AEO hook. Do not also mount the
+                 QuickAnswer lede on the same text below. --> </header> <!-- Audio player (3 Before 9 articles) -->  <!-- QuickAnswer AEO lede (playbook 2.2). Reads as an editorial
+               lede; Perplexity / Google AI Overview lift it cleanly.
+               Only mounted when the header standfirst did not already carry
+               this text, so the same sentence never prints twice. -->  <!-- TL;DR Snapshot --> <div class="my-8 asia-reading-callout asia-article-takeaways" style="background:rgba(8,145,178,0.06);border-color:rgba(6,182,212,0.35)"> <div class="px-6 pt-5 pb-3"> <!-- LOCKED:essay-btn-accent-correct - siteConfig.accent. --> <div class="flex items-center gap-2 mb-1" style="color:#0B6E8D"> <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#0B6E8D" stroke="#0B6E8D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg> <span class="font-bold text-xl">Key Takeaways</span> </div> <p class="text-sm text-muted-foreground italic">The TL;DR: what matters, fast.</p> </div> <div class="px-6 pb-5 space-y-2"> <div class="flex gap-3"> <div class="flex-shrink-0 mt-2"> <!-- LOCKED:essay-btn-accent-correct - siteConfig.accent. --> <div class="w-2 h-2 rounded-full" style="background:#0B6E8D"></div> </div> <!-- LOCKED:no-markdown-leak - bullet text from tldr_snapshot may carry **bold**/[link]; render via inline-md helper, never as plain {value}. --> <p class="text-sm leading-relaxed text-foreground">The ASEAN-China Action Plan 2026-2030 was finalised in early 2026.</p> </div><div class="flex gap-3"> <div class="flex-shrink-0 mt-2"> <!-- LOCKED:essay-btn-accent-correct - siteConfig.accent. --> <div class="w-2 h-2 rounded-full" style="background:#0B6E8D"></div> </div> <!-- LOCKED:no-markdown-leak - bullet text from tldr_snapshot may carry **bold**/[link]; render via inline-md helper, never as plain {value}. --> <p class="text-sm leading-relaxed text-foreground">It frames digital talent, open-source AI and AI security governance as the three cooperation lanes.</p> </div><div class="flex gap-3"> <div class="flex-shrink-0 mt-2"> <!-- LOCKED:essay-btn-accent-correct - siteConfig.accent. --> <div class="w-2 h-2 rounded-full" style="background:#0B6E8D"></div> </div> <!-- LOCKED:no-markdown-leak - bullet text from tldr_snapshot may carry **bold**/[link]; render via inline-md helper, never as plain {value}. --> <p class="text-sm leading-relaxed text-foreground">The China-ASEAN Digital Academy and AI Industry Innovation Center anchor the plan in Nanning, Guangxi.</p> </div><div class="flex gap-3"> <div class="flex-shrink-0 mt-2"> <!-- LOCKED:essay-btn-accent-correct - siteConfig.accent. --> <div class="w-2 h-2 rounded-full" style="background:#0B6E8D"></div> </div> <!-- LOCKED:no-markdown-leak - bullet text from tldr_snapshot may carry **bold**/[link]; render via inline-md helper, never as plain {value}. --> <p class="text-sm leading-relaxed text-foreground">The plan aligns with China&#39;s 15th Five-Year Plan and ASEAN&#39;s Digital Master Plan 2030.</p> </div><div class="flex gap-3"> <div class="flex-shrink-0 mt-2"> <!-- LOCKED:essay-btn-accent-correct - siteConfig.accent. --> <div class="w-2 h-2 rounded-full" style="background:#0B6E8D"></div> </div> <!-- LOCKED:no-markdown-leak - bullet text from tldr_snapshot may carry **bold**/[link]; render via inline-md helper, never as plain {value}. --> <p class="text-sm leading-relaxed text-foreground">Vietnam&#39;s President To Lam visited the Nanning AI Application Cooperation Center earlier in 2026.</p> </div>  </div> </div> <!-- Mobile TOC (hidden lg+) --> <astro-island uid="MpaaY" component-url="/_astro/TableOfContentsIsland.CYdSPqe8.js" component-export="TableOfContentsMobile" renderer-url="/_astro/client.D3WdaKIf.js" props="{&quot;readingTime&quot;:[0,5],&quot;categoryColor&quot;:[0,&quot;#BE123C&quot;]}" ssr client="only" opts="{&quot;name&quot;:&quot;TableOfContentsMobile&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island>  <!-- Article content split for inline ads (format-tagged for variant CSS).
+               LOCKED:ad-slots-rendered-article --> <div class="prose prose-lg max-w-none article-content article-format-explainer" data-format="explainer"><p class="leading-relaxed mb-6"></p><aside class="key-takeaways"><h2>Key Takeaways</h2><p class="key-takeaways__deck">The TL;DR: what matters, fast.</p><ul> <li>The ASEAN-China Plan of Action 2026-2030 frames the regional digital relationship for the next five years and was finalised at the start of 2026.</li> <li>Three cooperation lanes anchor it: digital talent pipelines, open-source AI distribution and AI security governance.</li> <li>Nanning in Guangxi hosts the new China-ASEAN Digital Academy and the AI Industry Innovation Center, both announced on 14 January 2026.</li> <li>The plan deliberately aligns China's 15th Five-Year Plan with ASEAN's Digital Master Plan 2030 so the funding and talent cadence move together.</li> </ul></aside><p></p>
+
+<aside class="pull-quote pull-quote--card" style="--pq-accent:#0B6E8D; position:relative; border-left:6px solid #0B6E8D; background:linear-gradient(180deg, #0B6E8D14 0%, #0B6E8D07 100%); border-radius:0 10px 10px 0; padding:2rem 2rem 1.6rem 3.2rem; margin:2.5rem 0; box-shadow:0 1px 0 #0B6E8D33;" aria-label="Expert pull quote">
+  <span aria-hidden="true" style="position:absolute; top:-0.3rem; left:1rem; font-family:'Georgia','Playfair Display',serif; font-size:6.5rem; line-height:1; font-weight:700; color:#0B6E8D; opacity:0.9; user-select:none;">&ldquo;</span>
+  <p style="margin:0 0 1rem 0; padding:0; font-family:'Georgia','Playfair Display',serif; font-style:normal; font-size:1.3rem; line-height:1.55; font-weight:600; color:hsl(var(--foreground)); border:none;">The action plan aligns China&#39;s 15th Five-Year Plan with ASEAN&#39;s Digital Master Plan 2030, with open-source AI distribution as the deliberate counter to the US and Japan playbooks.</p>
+  <footer style="display:flex; flex-wrap:wrap; gap:0.3rem 0.7rem; align-items:baseline; padding-top:0.6rem; border-top:1px solid #0B6E8D30;">
+    <cite style="font-style:normal; font-weight:700; font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:#0B6E8D;">Lingua Sinica analysis of the China-ASEAN Digital Academy launch.</cite>
+    
+  </footer>
+</aside>
+
+<p class="leading-relaxed mb-6"></p></div> <div class="ad-slot ad-slot-article-inline-1" data-ad-position="article-inline-1" data-astro-cid-zylpbk7b><span class="ad-slot-label" data-astro-cid-zylpbk7b>Advertisement</span><div id="ad-7126249963-otlhp7-wrap" class="ad-fallback-wrap" style="position:relative" data-astro-cid-ml73l2zx><ins id="ad-7126249963-otlhp7" class="adsbygoogle block" style="display:block;width:100%" data-ad-client="ca-pub-4181437297386228" data-ad-slot="7126249963" data-ad-format="auto" data-full-width-responsive="false" data-astro-cid-ml73l2zx></ins></div><script>(function(){const _uid = "ad-7126249963-otlhp7";
+const _slotIsValid = true;
+
+  (function () {
+    if (!_slotIsValid) return;
+    var wrap = document.getElementById(_uid + '-wrap');
+    var ins = document.getElementById(_uid);
+
+    // Push the AdSense fill request immediately.
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+
+    // After AdSense has had time to fill, collapse unfilled slots.
+    setTimeout(function () {
+      if (!ins || !wrap) return;
+
+      var status = ins.getAttribute('data-ad-status');
+      var hasIframe = !!ins.querySelector('iframe');
+      var filled = status === 'filled' && hasIframe && ins.offsetHeight > 50;
+
+      if (!filled) {
+        // AdSense didn't fill: collapse the slot to zero height, and hide
+        // the "Advertisement" label above it (AdSlot.astro's wrapperClass
+        // div renders the label as this wrap's previous sibling whenever
+        // slot+client are configured, regardless of actual fill - so on
+        // an unfilled slot the label was left standing alone otherwise).
+        wrap.style.display = 'none';
+        var label = wrap.previousElementSibling;
+        if (label && label.classList && label.classList.contains('ad-slot-label')) {
+          label.style.display = 'none';
+        }
+      }
+    }, 2500);
+  })();
+})();</script></div><style>
+.ad-slot-article-inline-1 { float: right; width: 300px; max-width: 100%; margin: 0.5rem 0 1.25rem 1.5rem; clear: right; }
+@media (max-width: 768px) { .ad-slot-article-inline-1 { float: none; width: 100%; max-width: 336px; margin: 1.5rem auto; clear: both; } }
+.ad-slot-article-inline-2 { clear: both; max-width: 300px; margin: 2rem auto; }
+</style> <div class="prose prose-lg max-w-none article-content article-format-explainer" data-format="explainer"><p>For most of the past three years the AI in Asia desk has tracked the China-ASEAN digital cooperation thread as a slow build of bilateral memoranda, training programmes and trade fair language. The <a href="https://asean.org/wp-content/uploads/2025/08/Final-ASEAN-China-POA-2026-2030.pdf" target="_blank" rel="noopener noreferrer">ASEAN-China Plan of Action 2026-2030</a>, finalised at the end of 2025 and operational from this year, takes that diffuse build and snaps it into a single five year frame.</p><p></p>
+<p class="leading-relaxed mb-6"></p><p>For the regional reader, three things are worth understanding clearly. The plan structure, the Nanning anchor and the strategic logic that sets it apart from the Japan and US regional AI playbooks.</p><p></p></div> <div class="ad-slot ad-slot-article-inline-2" data-ad-position="article-inline-2" data-astro-cid-zylpbk7b><span class="ad-slot-label" data-astro-cid-zylpbk7b>Advertisement</span><div id="ad-7126249963-0vt1p9-wrap" class="ad-fallback-wrap" style="position:relative" data-astro-cid-ml73l2zx><ins id="ad-7126249963-0vt1p9" class="adsbygoogle block" style="display:block;width:100%" data-ad-client="ca-pub-4181437297386228" data-ad-slot="7126249963" data-ad-format="auto" data-full-width-responsive="false" data-astro-cid-ml73l2zx></ins></div><script>(function(){const _uid = "ad-7126249963-0vt1p9";
+const _slotIsValid = true;
+
+  (function () {
+    if (!_slotIsValid) return;
+    var wrap = document.getElementById(_uid + '-wrap');
+    var ins = document.getElementById(_uid);
+
+    // Push the AdSense fill request immediately.
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+
+    // After AdSense has had time to fill, collapse unfilled slots.
+    setTimeout(function () {
+      if (!ins || !wrap) return;
+
+      var status = ins.getAttribute('data-ad-status');
+      var hasIframe = !!ins.querySelector('iframe');
+      var filled = status === 'filled' && hasIframe && ins.offsetHeight > 50;
+
+      if (!filled) {
+        // AdSense didn't fill: collapse the slot to zero height, and hide
+        // the "Advertisement" label above it (AdSlot.astro's wrapperClass
+        // div renders the label as this wrap's previous sibling whenever
+        // slot+client are configured, regardless of actual fill - so on
+        // an unfilled slot the label was left standing alone otherwise).
+        wrap.style.display = 'none';
+        var label = wrap.previousElementSibling;
+        if (label && label.classList && label.classList.contains('ad-slot-label')) {
+          label.style.display = 'none';
+        }
+      }
+    }, 2500);
+  })();
+})();</script></div><style>
+.ad-slot-article-inline-1 { float: right; width: 300px; max-width: 100%; margin: 0.5rem 0 1.25rem 1.5rem; clear: right; }
+@media (max-width: 768px) { .ad-slot-article-inline-1 { float: none; width: 100%; max-width: 336px; margin: 1.5rem auto; clear: both; } }
+.ad-slot-article-inline-2 { clear: both; max-width: 300px; margin: 2rem auto; }
+</style> <div class="prose prose-lg max-w-none article-content article-format-explainer" data-format="explainer">
+<h2>The three cooperation lanes</h2>
+<p class="leading-relaxed mb-6"></p><p>The plan rests on three explicit cooperation lanes. The first is digital talent. Beijing has committed to expand the China-ASEAN Digital Academy track to cover frontier AI engineering, with scholarships and dual-degree programmes aimed at Vietnam, Cambodia, Indonesia, Laos and Myanmar. The second is open-source AI distribution. Chinese frontier model labs, including DeepSeek and Qwen, are positioned as default reference stacks for ASEAN deployments, with the Hugging Face and ModelScope mirrors carrying the weights without licensing friction. The third is AI security governance, which in the ASEAN context covers data localisation, model auditing and content provenance.</p><p></p>
+<p class="leading-relaxed mb-6"></p><p><a href="https://table.media/en/china/news-en/ai-how-china-and-asean-plan-to-finance-joint-projects" target="_blank" rel="noopener noreferrer">Table.Briefings reporting</a> noted that the financing structure mixes Chinese policy bank lending, the ASEAN Infrastructure Fund and bilateral matching from member states. That mix is what gives the plan execution teeth rather than declarative weight.</p><p></p>
+<blockquote class="pull-quote">
+<p>The action plan aligns China's 15th Five-Year Plan with ASEAN's Digital Master Plan 2030, with open-source AI distribution as the deliberate counter to the US and Japan playbooks.</p>
+<cite>Lingua Sinica analysis of the China-ASEAN Digital Academy launch.</cite>
+</blockquote>
+<h2>Why Nanning</h2>
+<p class="leading-relaxed mb-6"></p><p>Nanning, the capital of Guangxi, was confirmed as the operational anchor on 14 January 2026 when Beijing and ASEAN announced the <a href="https://lingua-sinica.org/dispatch/china-asean-digital-academy-and-ai-industry-innovation-center-announced/" target="_blank" rel="noopener noreferrer">China-ASEAN Digital Academy and the AI Industry Innovation Center</a>. The choice is geographic and political. Geographically, Guangxi sits at the China-ASEAN frontier, with land borders into Vietnam and direct rail and road links south. Politically, it gives Beijing a regional hub that is not Beijing or Shanghai, which lowers the optics of centralised steering.</p><p></p>
+<p class="leading-relaxed mb-6"></p><p>Vietnam's President To Lam visited the China-ASEAN AI Application Cooperation Center in Nanning earlier in 2026, the highest profile ASEAN visit to the new hub. The visit signals that even the regional government most exposed to US Section 301 pressure is hedging into the China cooperation track on AI specifically.</p><p></p>
+<h2>The strategic logic</h2>
+<p class="leading-relaxed mb-6"></p><p>The cleanest contrast is with the Japan-ASEAN AI cooperation lane Tokyo has been building in parallel. Japan is pursuing a made-to-order approach, co-developing national language models such as the Khmer LLM with Cambodia's National Institute of Information and Communications Technology. The model is bespoke and bilateral. The Chinese approach is the opposite. Distribute the open-source stack, train ASEAN engineers on it, then let the local deployments pick which Chinese reference model to fine tune. Volume rather than tailoring.</p><p></p>
+<p class="leading-relaxed mb-6"></p><p>The Hudson Institute analysis of <a href="https://www.hudson.org/innovation/chinas-plan-win-ai-race-southeast-asia-john-lee" target="_blank" rel="noopener noreferrer">China's plan to win the AI race in Southeast Asia</a> framed the difference as throughput versus customisation. Throughput is what scales an open-source playbook across ten national markets. Customisation is what builds sovereignty in any one of them. Both can coexist, but the regional capacity question is which one ASEAN government procurement actually reaches for first.</p><p></p>
+<h2>What to watch in 2026</h2>
+<p class="leading-relaxed mb-6"></p><p>Three milestones to track. The first cohort of the China-ASEAN Digital Academy is expected to start before the end of 2026 with about 500 scholarships. The first AI Industry Innovation Center demonstrators are due to land in Indonesia and Vietnam in the second half. And the China-ASEAN Frontier AI Governance dialogue, the third cooperation lane, runs its first ministerial in the fourth quarter and will set the public template for what content provenance and model audit look like in the regional context.</p><p></p>
+<h2>THE AI IN ASIA VIEW</h2>
+<p class="leading-relaxed mb-6"></p><p>The China-ASEAN action plan is the most coherent regional AI cooperation framework any major power has put on the table this year. The Japan native language track is intellectually more interesting and the US bilateral semiconductor and security pact stack is more politically powerful, but neither moves at the cadence of a five year plan with a single anchor city and a finance pipe. For ASEAN governments the practical question is what they take from each lane. Open-source models and engineering scholarships from China, native language fine tuning from Japan, and the security posture from the US. The countries that triangulate well across the three will be the ones whose AI deployments actually run inside their own economies five years from now.</p><p></p></div> <!-- Article footer ad: full-width responsive before related-articles strip.
+               LOCKED:ad-slots-rendered-article --> <div class="ad-slot ad-slot-article-footer" data-ad-position="article-footer" data-astro-cid-zylpbk7b><span class="ad-slot-label" data-astro-cid-zylpbk7b>Advertisement</span><div id="ad-7317821654-ujhc4u-wrap" class="ad-fallback-wrap" style="position:relative" data-astro-cid-ml73l2zx><ins id="ad-7317821654-ujhc4u" class="adsbygoogle block" style="display:block;width:100%" data-ad-client="ca-pub-4181437297386228" data-ad-slot="7317821654" data-ad-format="auto" data-full-width-responsive="false" data-astro-cid-ml73l2zx></ins></div><script>(function(){const _uid = "ad-7317821654-ujhc4u";
+const _slotIsValid = true;
+
+  (function () {
+    if (!_slotIsValid) return;
+    var wrap = document.getElementById(_uid + '-wrap');
+    var ins = document.getElementById(_uid);
+
+    // Push the AdSense fill request immediately.
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+
+    // After AdSense has had time to fill, collapse unfilled slots.
+    setTimeout(function () {
+      if (!ins || !wrap) return;
+
+      var status = ins.getAttribute('data-ad-status');
+      var hasIframe = !!ins.querySelector('iframe');
+      var filled = status === 'filled' && hasIframe && ins.offsetHeight > 50;
+
+      if (!filled) {
+        // AdSense didn't fill: collapse the slot to zero height, and hide
+        // the "Advertisement" label above it (AdSlot.astro's wrapperClass
+        // div renders the label as this wrap's previous sibling whenever
+        // slot+client are configured, regardless of actual fill - so on
+        // an unfilled slot the label was left standing alone otherwise).
+        wrap.style.display = 'none';
+        var label = wrap.previousElementSibling;
+        if (label && label.classList && label.classList.contains('ad-slot-label')) {
+          label.style.display = 'none';
+        }
+      }
+    }, 2500);
+  })();
+})();</script></div> <!-- Numbers are rendered once beside relevant early copy. The right rail
+               is a fallback when there is no heading to anchor them inline. -->  </article> <!-- Sticky right rail sidebar --> <aside class="hidden lg:block"> <div class="sticky top-20 space-y-6"> <!-- Desktop fallback for stories without an inline numbers anchor. --> <!-- LOCKED:essay-btn-accent-correct - siteConfig.accent (Asia teal). -->
+               <!-- Sidebar top + mid MPUs. LOCKED:ad-slots-rendered-article --> <div class="ad-slot ad-slot-article-sidebar" data-ad-position="article-sidebar-top" data-astro-cid-zylpbk7b><span class="ad-slot-label" data-astro-cid-zylpbk7b>Advertisement</span><div id="ad-7317821654-v5gzn7-wrap" class="ad-fallback-wrap" style="position:relative" data-astro-cid-ml73l2zx><ins id="ad-7317821654-v5gzn7" class="adsbygoogle block" style="display:block;width:100%" data-ad-client="ca-pub-4181437297386228" data-ad-slot="7317821654" data-ad-format="rectangle" data-full-width-responsive="false" data-astro-cid-ml73l2zx></ins></div><script>(function(){const _uid = "ad-7317821654-v5gzn7";
+const _slotIsValid = true;
+
+  (function () {
+    if (!_slotIsValid) return;
+    var wrap = document.getElementById(_uid + '-wrap');
+    var ins = document.getElementById(_uid);
+
+    // Push the AdSense fill request immediately.
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+
+    // After AdSense has had time to fill, collapse unfilled slots.
+    setTimeout(function () {
+      if (!ins || !wrap) return;
+
+      var status = ins.getAttribute('data-ad-status');
+      var hasIframe = !!ins.querySelector('iframe');
+      var filled = status === 'filled' && hasIframe && ins.offsetHeight > 50;
+
+      if (!filled) {
+        // AdSense didn't fill: collapse the slot to zero height, and hide
+        // the "Advertisement" label above it (AdSlot.astro's wrapperClass
+        // div renders the label as this wrap's previous sibling whenever
+        // slot+client are configured, regardless of actual fill - so on
+        // an unfilled slot the label was left standing alone otherwise).
+        wrap.style.display = 'none';
+        var label = wrap.previousElementSibling;
+        if (label && label.classList && label.classList.contains('ad-slot-label')) {
+          label.style.display = 'none';
+        }
+      }
+    }, 2500);
+  })();
+})();</script></div> <div class="ad-slot ad-slot-article-sidebar" data-ad-position="article-sidebar-mid" data-astro-cid-zylpbk7b><span class="ad-slot-label" data-astro-cid-zylpbk7b>Advertisement</span><div id="ad-7317821654-py8le8-wrap" class="ad-fallback-wrap" style="position:relative" data-astro-cid-ml73l2zx><ins id="ad-7317821654-py8le8" class="adsbygoogle block" style="display:block;width:100%" data-ad-client="ca-pub-4181437297386228" data-ad-slot="7317821654" data-ad-format="rectangle" data-full-width-responsive="false" data-astro-cid-ml73l2zx></ins></div><script>(function(){const _uid = "ad-7317821654-py8le8";
+const _slotIsValid = true;
+
+  (function () {
+    if (!_slotIsValid) return;
+    var wrap = document.getElementById(_uid + '-wrap');
+    var ins = document.getElementById(_uid);
+
+    // Push the AdSense fill request immediately.
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+
+    // After AdSense has had time to fill, collapse unfilled slots.
+    setTimeout(function () {
+      if (!ins || !wrap) return;
+
+      var status = ins.getAttribute('data-ad-status');
+      var hasIframe = !!ins.querySelector('iframe');
+      var filled = status === 'filled' && hasIframe && ins.offsetHeight > 50;
+
+      if (!filled) {
+        // AdSense didn't fill: collapse the slot to zero height, and hide
+        // the "Advertisement" label above it (AdSlot.astro's wrapperClass
+        // div renders the label as this wrap's previous sibling whenever
+        // slot+client are configured, regardless of actual fill - so on
+        // an unfilled slot the label was left standing alone otherwise).
+        wrap.style.display = 'none';
+        var label = wrap.previousElementSibling;
+        if (label && label.classList && label.classList.contains('ad-slot-label')) {
+          label.style.display = 'none';
+        }
+      }
+    }, 2500);
+  })();
+})();</script></div> <astro-island uid="11rSfJ" component-url="/_astro/ArticleSidebarIsland.BiahamEP.js" component-export="default" renderer-url="/_astro/client.D3WdaKIf.js" props="{&quot;readingTime&quot;:[0,5],&quot;categoryColor&quot;:[0,&quot;#BE123C&quot;],&quot;supabaseUrl&quot;:[0,&quot;https://ukacqljogssreycumocn.supabase.co&quot;],&quot;supabaseAnonKey&quot;:[0,&quot;sb_publishable_2JbpFGEWwi17HCiFvlFjAg_ZmG6BCaj&quot;]}" ssr client="only" opts="{&quot;name&quot;:&quot;ArticleSidebarIsland&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> </div> </aside> </div> <!-- Related reading and the existing article newsletter copy, on one rail. --> <div class="asia-essay-end" data-testid="asia-news-related-and-signup"> <section class="essay-related" aria-label="Related reading" data-testid="essay-related-articles" data-astro-cid-a4lurefn><div class="essay-related__inner" data-astro-cid-a4lurefn><div class="essay-related__rule" style="background:#0B6E8D" data-astro-cid-a4lurefn></div><h2 class="essay-related__heading" data-astro-cid-a4lurefn>Related reading</h2><p class="essay-related__deck" data-astro-cid-a4lurefn>More reporting from AI in Asia.</p><ul class="essay-related__grid" data-astro-cid-a4lurefn><li class="essay-related__card" data-astro-cid-a4lurefn><a href="/greater-china/nvidia-taiwan-export-fines-material-huang-dollar-salary" class="essay-related__link" style="--accent:#0B6E8D" data-astro-cid-a4lurefn><div class="essay-related__thumb-wrap" data-astro-cid-a4lurefn><img src="https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/article-images/responsive-v1/6a1e6a0ec1bc6102cafd1ce2/max1280/w1280.webp" alt="Nvidia Warns Taiwan Export Fines Could Be Material as Huang's Pay Cut to $1" class="essay-related__thumb" loading="lazy" data-astro-cid-a4lurefn></div><div class="essay-related__body" data-astro-cid-a4lurefn><span class="essay-related__eyebrow" style="color:#0B6E8D" data-astro-cid-a4lurefn>Greater China</span><h3 class="essay-related__title" data-astro-cid-a4lurefn>Nvidia Warns Taiwan Export Fines Could Be Material as Huang&#39;s Pay Cut to $1</h3><p class="essay-related__excerpt" data-astro-cid-a4lurefn>Nvidia warns Taiwan export fines are &#39;reasonably possible and could be material&#39; as CEO Jensen Huang returns on a $1 salary.</p><div class="essay-related__meta" data-astro-cid-a4lurefn><span class="essay-related__author" data-astro-cid-a4lurefn>Intelligence Desk</span><span class="essay-related__sep" data-astro-cid-a4lurefn>·</span><time datetime="2026-12-10T20:10:49.602+00:00" data-astro-cid-a4lurefn>10 Dec 2026</time></div></div></a></li><li class="essay-related__card" data-astro-cid-a4lurefn><a href="/greater-china/californian-indicted-300m-nvidia-chip-smuggling-asean" class="essay-related__link" style="--accent:#0B6E8D" data-astro-cid-a4lurefn><div class="essay-related__thumb-wrap" data-astro-cid-a4lurefn><img src="https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/article-images/responsive-v1/b844a8133e6257066c456095/max1280/w1280.webp" alt="Californian indicted over $300m Nvidia chip smuggling route through ASEAN" class="essay-related__thumb" loading="lazy" data-astro-cid-a4lurefn></div><div class="essay-related__body" data-astro-cid-a4lurefn><span class="essay-related__eyebrow" style="color:#0B6E8D" data-astro-cid-a4lurefn>Greater China</span><h3 class="essay-related__title" data-astro-cid-a4lurefn>Californian indicted over $300m Nvidia chip smuggling route through ASEAN</h3><p class="essay-related__excerpt" data-astro-cid-a4lurefn>US prosecutors allege a California CEO funnelled $300 million in Nvidia servers to China via Malaysia and Singapore shell shipments.</p><div class="essay-related__meta" data-astro-cid-a4lurefn><span class="essay-related__author" data-astro-cid-a4lurefn>Intelligence Desk</span><span class="essay-related__sep" data-astro-cid-a4lurefn>·</span><time datetime="2026-10-05T08:49:59.861+00:00" data-astro-cid-a4lurefn>5 Oct 2026</time></div></div></a></li><li class="essay-related__card" data-astro-cid-a4lurefn><a href="/greater-china/moonshot-ai-kimi-revenue-anthropic-dispute-greater-china-explainer-2026-09-12" class="essay-related__link" style="--accent:#0B6E8D" data-astro-cid-a4lurefn><div class="essay-related__thumb-wrap" data-astro-cid-a4lurefn><img src="https://ukacqljogssreycumocn.supabase.co/storage/v1/object/public/article-images/responsive-v1/a494daed1943f37a04a2db34/max1280/w1280.webp" alt="Moonshot AI's $2 Billion Kimi Goal Collides With an Anthropic Dispute" class="essay-related__thumb" loading="lazy" data-astro-cid-a4lurefn></div><div class="essay-related__body" data-astro-cid-a4lurefn><span class="essay-related__eyebrow" style="color:#0B6E8D" data-astro-cid-a4lurefn>Greater China</span><h3 class="essay-related__title" data-astro-cid-a4lurefn>Moonshot AI&#39;s $2 Billion Kimi Goal Collides With an Anthropic Dispute</h3><p class="essay-related__excerpt" data-astro-cid-a4lurefn>Moonshot AI wants $2 billion in Kimi revenue by year end, but an Anthropic distillation dispute complicates the story.</p><div class="essay-related__meta" data-astro-cid-a4lurefn><span class="essay-related__author" data-astro-cid-a4lurefn>Intelligence Desk</span><span class="essay-related__sep" data-astro-cid-a4lurefn>·</span><time datetime="2026-09-12T05:00:00+00:00" data-astro-cid-a4lurefn>12 Sept 2026</time></div></div></a></li></ul></div></section> <aside aria-label="Newsletter and feedback"> <section class="newsletter-signup" data-newsletter-signup data-site="asia" data-placement="article_end" aria-labelledby="newsletter-asia-article_end-title" data-astro-cid-jo35p7wo> <div class="signup-grid" data-astro-cid-jo35p7wo>  <div class="signup-magazine-content" data-astro-cid-jo35p7wo> <div data-astro-cid-jo35p7wo> <p class="signup-kicker" data-astro-cid-jo35p7wo>AI in Asia Brief · Free newsletter</p> <h2 id="newsletter-asia-article_end-title" data-astro-cid-jo35p7wo>Make better AI decisions across Asia.</h2> <p class="signup-description" data-astro-cid-jo35p7wo>Regional reporting, practical ways to use AI at work, and the policy changes that affect your business.</p> </div> <div data-astro-cid-jo35p7wo> <form action="/api/newsletter/subscribe" method="post" data-astro-cid-jo35p7wo> <label for="newsletter-asia-article_end-email" data-astro-cid-jo35p7wo>Your email address</label> <div class="signup-fields" data-astro-cid-jo35p7wo> <input id="newsletter-asia-article_end-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="you@example.com" required aria-describedby="newsletter-asia-article_end-terms" data-astro-cid-jo35p7wo> <button type="submit" data-astro-cid-jo35p7wo>Subscribe free</button> </div>  <p id="newsletter-asia-article_end-terms" class="signup-terms" data-astro-cid-jo35p7wo>Get every newsletter we publish. Confirm by email. Unsubscribe anytime. <a href="/privacy" data-astro-cid-jo35p7wo>Privacy policy</a>.</p> </form> <p class="signup-result" role="status" aria-live="polite" tabindex="-1" hidden data-astro-cid-jo35p7wo></p> <a class="signup-preview" href="/newsletter#preview" data-astro-cid-jo35p7wo>See what you’ll receive →</a> <noscript><p data-astro-cid-jo35p7wo>Enable JavaScript to request your confirmation email.</p></noscript> </div> </div> </div>  </section>    <p class="asia-article-tip"><a href="/editorial-requests">Send a correction or tip</a></p> </aside> </div> </div>  <div class="article-after-related" aria-label="Author or reader discussion">   </div> </main>  <div class="ad-slot ad-slot-mobile-banner" data-ad-position="mobile-banner" data-astro-cid-zylpbk7b><div id="ad-2373676227-ortao1-wrap" class="ad-fallback-wrap" style="position:relative" data-astro-cid-ml73l2zx><ins id="ad-2373676227-ortao1" class="adsbygoogle block" style="display:block;width:100%" data-ad-client="ca-pub-4181437297386228" data-ad-slot="2373676227" data-ad-format="auto" data-full-width-responsive="false" data-astro-cid-ml73l2zx></ins></div><script>(function(){const _uid = "ad-2373676227-ortao1";
+const _slotIsValid = true;
+
+  (function () {
+    if (!_slotIsValid) return;
+    var wrap = document.getElementById(_uid + '-wrap');
+    var ins = document.getElementById(_uid);
+
+    // Push the AdSense fill request immediately.
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+
+    // After AdSense has had time to fill, collapse unfilled slots.
+    setTimeout(function () {
+      if (!ins || !wrap) return;
+
+      var status = ins.getAttribute('data-ad-status');
+      var hasIframe = !!ins.querySelector('iframe');
+      var filled = status === 'filled' && hasIframe && ins.offsetHeight > 50;
+
+      if (!filled) {
+        // AdSense didn't fill: collapse the slot to zero height, and hide
+        // the "Advertisement" label above it (AdSlot.astro's wrapperClass
+        // div renders the label as this wrap's previous sibling whenever
+        // slot+client are configured, regardless of actual fill - so on
+        // an unfilled slot the label was left standing alone otherwise).
+        wrap.style.display = 'none';
+        var label = wrap.previousElementSibling;
+        if (label && label.classList && label.classList.contains('ad-slot-label')) {
+          label.style.display = 'none';
+        }
+      }
+    }, 2500);
+  })();
+})();</script></div> <footer class="asia-magazine-footer asia-edition" data-astro-cid-gcn2mc3v><div class="page foot" data-astro-cid-gcn2mc3v> <div class="foot-brand" data-astro-cid-gcn2mc3v><a href="/" data-astro-cid-gcn2mc3v><img src="/media/asia-wordmark-footer.svg" alt="AI in Asia" width="8545" height="1530" loading="lazy" data-astro-cid-gcn2mc3v></a><p data-astro-cid-gcn2mc3v>Edited in Singapore. Read across Asia.</p><div class="foot-social" data-astro-cid-gcn2mc3v> <a href="https://x.com/AI_in_Asia" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" class="text-muted-foreground hover:text-foreground transition-colors" data-astro-cid-gcn2mc3v> <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" data-astro-cid-gcn2mc3v><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" data-astro-cid-gcn2mc3v></path></svg> </a> <a href="https://www.linkedin.com/company/112977266" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-muted-foreground hover:text-foreground transition-colors" data-astro-cid-gcn2mc3v> <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" data-astro-cid-gcn2mc3v><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" data-astro-cid-gcn2mc3v></path></svg> </a> <a href="https://www.facebook.com/profile.php?id=61561997634431" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-muted-foreground hover:text-foreground transition-colors" data-astro-cid-gcn2mc3v> <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" data-astro-cid-gcn2mc3v><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" data-astro-cid-gcn2mc3v></path></svg> </a> <a href="https://www.instagram.com/aiinasia" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-muted-foreground hover:text-foreground transition-colors" data-astro-cid-gcn2mc3v> <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" data-astro-cid-gcn2mc3v><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" data-astro-cid-gcn2mc3v></path></svg> </a> <a href="/rss.xml" target="_blank" rel="noopener noreferrer" aria-label="RSS Feed" class="text-muted-foreground hover:text-foreground transition-colors" data-astro-cid-gcn2mc3v> <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" data-astro-cid-gcn2mc3v><path d="M6.503 20.752c0 1.794-1.456 3.248-3.251 3.248-1.796 0-3.252-1.454-3.252-3.248 0-1.794 1.456-3.248 3.252-3.248 1.795 0 3.251 1.454 3.251 3.248zm-6.503-12.572v4.811c6.05.062 10.96 4.966 11.022 11.009h4.817c-.062-8.71-7.118-15.758-15.839-15.82zm0-8.18v4.819c12.951.115 23.357 10.71 23.497 23.625h4.503c-.145-15.761-12.958-28.558-28-28.444z" data-astro-cid-gcn2mc3v></path></svg> </a> </div></div> <nav aria-label="Explore" data-astro-cid-gcn2mc3v><b data-astro-cid-gcn2mc3v>Explore</b><a href="/news" data-astro-cid-gcn2mc3v>News</a><a href="/business" data-astro-cid-gcn2mc3v>Business</a><a href="/create" data-astro-cid-gcn2mc3v>Create</a><a href="/voices" data-astro-cid-gcn2mc3v>Voices</a></nav> <nav aria-label="Discover" data-astro-cid-gcn2mc3v><b data-astro-cid-gcn2mc3v>Discover</b><a href="/3-before-9" data-astro-cid-gcn2mc3v>3 Before 9</a><a href="/guides" data-astro-cid-gcn2mc3v>Practical guides</a><a href="/reading-room" data-astro-cid-gcn2mc3v>Reading Room</a><a href="/tools/ai-policy-tracker" data-astro-cid-gcn2mc3v>Policy tracker</a><a href="/events" data-astro-cid-gcn2mc3v>AI events</a><a href="/media/aiinasia-intro-30s.mp4" data-asia-intro-reel data-astro-reload data-astro-cid-gcn2mc3v>New here?</a></nav> <nav aria-label="Get in touch" data-astro-cid-gcn2mc3v><b data-astro-cid-gcn2mc3v>Get in touch</b><a href="/editorial-requests" data-astro-cid-gcn2mc3v>Pitch a story</a><a href="/contact" data-astro-cid-gcn2mc3v>Contact</a><a href="/media-and-partners" data-astro-cid-gcn2mc3v>Media &amp; partners</a><a href="/privacy" data-astro-cid-gcn2mc3v>Privacy</a></nav> <nav aria-label="Sister editions" data-astro-cid-gcn2mc3v><b data-astro-cid-gcn2mc3v>Sister editions</b><a href="https://aiineurope.co/" data-astro-cid-gcn2mc3v>AI in Europe</a><a href="https://aiinarabia.com/" data-astro-cid-gcn2mc3v>AI in Arabia</a></nav> <div class="footnote" data-astro-cid-gcn2mc3v> <p data-astro-cid-gcn2mc3v>© 2026 <a href="https://democratising.ai/" data-astro-cid-gcn2mc3v>democratising.ai</a>. All rights reserved.</p> <div data-astro-cid-gcn2mc3v><a href="/about" data-astro-cid-gcn2mc3v>About</a><a href="/editorial-standards" data-astro-cid-gcn2mc3v>Editorial standards</a><a href="/fact-checking-policy" data-astro-cid-gcn2mc3v>Fact-checking</a><a href="/terms" data-astro-cid-gcn2mc3v>Terms</a><a href="/cookie-policy" data-astro-cid-gcn2mc3v>Cookie policy</a><button type="button" data-aii-consent-open data-astro-cid-gcn2mc3v>Cookie settings</button><a href="/rss.xml" data-astro-cid-gcn2mc3v>RSS</a><a href="/sitemap.xml" data-astro-cid-gcn2mc3v>Sitemap</a></div> </div> </div></footer>  <script type="module" src="/_astro/_slug_.astro_astro_type_script_index_0_lang.Cg170Vvw.js"></script>   <!-- Service worker --> <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function(e) {
+          console.warn('SW registration failed:', e);
+        });
+      }
+    </script> <div id="consent-banner" class="consent-banner consent-banner--compact consent-banner--in-flow" hidden role="region" aria-label="Cookie preferences" data-astro-cid-ona26klt> <div class="consent-banner__body" data-astro-cid-ona26klt> <p class="consent-banner__title" data-astro-cid-ona26klt>Optional cookies</p> <p class="consent-banner__text" data-astro-cid-ona26klt>We use optional cookies for analytics and advertising. <a href="/cookie-policy" data-astro-cid-ona26klt>Cookie policy</a></p> <div class="consent-options" id="consent-options" hidden data-astro-cid-ona26klt> <label data-astro-cid-ona26klt><input id="aii-consent-analytics" type="checkbox" data-astro-cid-ona26klt> Analytics</label> <label data-astro-cid-ona26klt><input id="aii-consent-advertising" type="checkbox" data-astro-cid-ona26klt> Advertising</label> </div> </div> <div class="consent-banner__actions" data-astro-cid-ona26klt> <button type="button" data-consent-settings class="consent-btn consent-btn--settings" aria-expanded="false" aria-controls="consent-options" data-astro-cid-ona26klt>Settings</button> <button type="button" data-consent="reject" class="consent-btn consent-btn--secondary" data-astro-cid-ona26klt>Reject optional</button> <button type="button" data-consent="save" class="consent-btn consent-btn--secondary" hidden data-astro-cid-ona26klt>Save choices</button> <button type="button" data-consent="accept" class="consent-btn consent-btn--secondary" data-astro-cid-ona26klt>Accept all</button> </div> </div> <script type="module" src="/_astro/ConsentBanner.astro_astro_type_script_index_0_lang.CDX1jLjn.js"></script>  </body></html>
