@@ -113,3 +113,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-14	project-funding	v3	chatgpt	zh	0	0	0	0	not run: runner box nobox
 2026-12-14	project-funding	v3	deepseek	en	0	0	0	0	not run: toggle Search nolabel / box nobox (third round)
 2026-12-14	project-funding	v3	deepseek	zh	0	0	0	0	not run: toggle Search nolabel / box nobox (third round)
+2026-12-15	cn-oss-landscape	v3	chatgpt	en	6	5	0	1	COSR25 OSPP split 307/86/30, HF Fall 2026; X: case variant DeepSeek-ai/DeepSeek-Harness + false not-found on A stars
+2026-12-15	cn-oss-landscape	v3	chatgpt	zh	6	5	1	0	best answer: COSR25 Table 2.5 country split (DE 1.35%/6.84%), Table 3.7 OpenAtom initiator, People's Daily origin
+2026-12-15	cn-oss-landscape	v3	qwen	en	6	4	1	1	Qwen4 4 Dec and AtomGit Nov 2025 are date-kind V; X: COSR25 'released 2025'
+2026-12-15	cn-oss-landscape	v3	qwen	zh	6	5	0	1	AtomGit 21 Nov 2025 launch V; X: AtomGit 11-12m from July CCTV (by-product: 10 bn already in July)
+2026-12-15	cn-oss-landscape	v3	zai	en	6	2	3	1	28 Oct 2025 deep-integration wording V; X: AtomGit >13m overstated (Baike mid-2026); 3 false not-found on COSR25
+2026-12-15	cn-oss-landscape	v3	zai	zh	0	0	0	0	no table: captured mid-research, logged as saved
+2026-12-15	cn-oss-landscape	v3	mistral	en	0	0	0	0	not run: box nobox
+2026-12-15	cn-oss-landscape	v3	mistral	zh	6	3	3	0	Gitee says 开发者 not 注册会员 (V); HF Summer 2026 151k (V); 2 false not-found on COSR25
+2026-12-15	cn-oss-landscape	v3	gemini	en	0	0	0	0	no answer: upgrade banner only (Fai l'upgrade)
+2026-12-15	cn-oss-landscape	v3	gemini	zh	6	2	4	0	all rows 'not opened'; People's Daily print URL V; Qwen4-Max API-only U
+2026-12-15	cn-oss-landscape	v3	grok	en	0	0	0	0	no answer: Free tier limit reached
+2026-12-15	cn-oss-landscape	v3	grok	zh	6	5	1	0	Florence 3 Sep 2025 V; Qwen4 blog 4 Dec V; harness ~295k V
+2026-12-15	cn-oss-landscape	v3	deepseek	en	0	0	0	0	not run: toggle Search nolabel / box nobox (4th round)
+2026-12-15	cn-oss-landscape	v3	deepseek	zh	0	0	0	0	not run: toggle Search nolabel / box nobox (4th round)

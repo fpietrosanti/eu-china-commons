@@ -1,0 +1,90 @@
+# Qwen (web) — ZH — 2026-12-15
+
+Prompt file: protocols/llm-panel/cn-oss-landscape-zh.txt
+Page: https://chat.qwen.ai/c/5785b941-5e9c-445c-a5b2-5460e61be64b
+Level D: model output, not a source. Page text as captured (UI labels included).
+
+---
+
+我们在做一个非营利、非竞争性的研究项目，关注中欧在开源软件和数字公共资源领域的合作。下面是一份研究笔记的摘要，内容是源自中国的最重要、使用最广的开源项目，以及中国的代码托管平台（Gitee、AtomGit/GitCode、GitHub）；请尽可能使用联网搜索，并打开你所引用的页面。
+
+摘要
+- 排名来源：《2025 China Open Source Annual Report》（COSR25，KAIYUANSHE/开源社，2026年6月22日发布，https://github.com/kaiyuanshe/2025-China-Open-Source-Report）。按2025年OpenRank，OpenHarmony是全球第1的开源项目（60,089），openEuler排第10（16,258）；两者都是由Huawei发起的OpenAtom Foundation项目。Huawei是全球第2的公司（89,369），仅次于Microsoft（205,597）。
+- AI模型：Qwen占10亿参数以上模型下载量的20%（Meta 23.2%，DeepSeek 3.8%）[COSR25]。Hugging Face 2026年3月17日的报告（https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026）称，过去一年中国模型占下载量的41%，Qwen的衍生模型超过113,000个。Alibaba于2026年12月3日在Hugging Face以Apache-2.0发布了Qwen4-35B-A3B。
+- 2026年12月4日GitHub上星标最多的源自中国的仓库：deepseek-ai/deepseek-harness 290,592（MIT，创建于2026年8月13日）、langgenius/dify 162,379、DeepSeek-V3约105k、Ant Design 100,478、RAGFlow 95,114、ECharts 67,864。
+- 贡献者：2024年，中国主导项目的贡献中有79.14%来自中国境内，而美国主导项目的境内贡献为38.21% [COSR25]。第二届OpenHarmony全球技术大会于2026年10月在布拉格举行，第一届于2025年在佛罗伦萨举行。
+- 平台：GitHub Octoverse 2026（2026年10月28日）统计中国有1240万个开发者账号（第3，次于美国3830万和印度3200万）；COSR25统计2025年底GitHub上中国活跃开发者超过210万。Gitee自称注册会员超过1400万、托管项目4000万（https://gitee.com/about_us）；AtomGit（2025年10月与GitCode合并）自称注册用户超过1300万（2026年11月）。
+- 迁移：Gitee上的openeuler/kernel和mindspore/mindspore仓库状态为“关闭”（最后推送分别为2026年1月4日和2026年1月24日），openeuler/kernel指向atomgit.com/openeuler/kernel。AtomGit的仓库指标无法匿名读取（API返回401）。
+- Gitee原生项目中星标最多的是Java后台脚手架和工具库（Sa-Token、Pig、RuoYi-Vue、Hutool、JeecgBoot）。许多源自中国的基础设施项目已捐赠给Apache软件基金会（Doris、ECharts、Dubbo、RocketMQ、APISIX、ShardingSphere）。
+- 官方汇总数据（2026年11月，Guangming转载，https://m.gmw.cn/2026-11/21/content_1304587920.htm）：中国开源模型全球累计下载量超过100亿次（MIIT数据），在OpenRouter每周token用量上连续29周排名第一。
+
+任务：返回一张最多6行的表格，按对我们的重要性排序，列为：(1) 摘要中错误、缺失或有争议之处；(2) 确切标识（报告、仓库、数据集、网址）；(3) “我打开了该页面：是 / 否（凭记忆）”；(4) 你的把握程度（高/中/低）。请先列出你认为摘要中有误的标识，并给出正确的标识。不要编造标识或网址，不确定时写“不确定”。表格不限字数，表格之外的文字不超过150字。
+
+Thinking completed
+摘要中有误的标识及更正：
+错误：“2025年10月与GitCode合并”。正确：开放原子开源基金会于2025年11月21日宣布AtomGit和GitCode深度融合。⁫
+错误：“注册用户超过1300万”。正确：2026年公开报道多显示为超1100万或者1200万，⁣1300万缺乏确切官方来源支撑。‍
+(1) 摘要中错误、缺失或有争议之处
+	
+(2) 确切标识（报告、仓库、数据集、网址）
+	
+(3) 我打开了该页面：是 / 否（凭记忆）
+	
+(4) 把握程度
+
+
+AtomGit与GitCode合并时间有误，实为2025年11月而非10月
+	
+https://www.openatom.org/journalism/detail/Q5U5ZPm9veBs
+	
+是
+	
+高
+
+
+AtomGit注册用户数“超1300万”存疑，公开报道多为超1100万或1200万
+	
+https://english.cctv.cn/2026/07/30/ARTIbNzKTZKfiQm3lXIJPizi260730.shtml
+	
+是
+	
+中
+
+
+deepseek-harness星标数290,592为历史快照，当前已超29.5万，需注明动态性
+	
+https://github.com/deepseek-ai/deepseek-harness
+	
+是
+	
+高
+
+
+光明网链接有效，内容确为工信部披露“开源大模型下载量突破100亿次”
+	
+https://m.gmw.cn/2026-11/21/content_1304587920.htm
+	
+是
+	
+高
+
+
+HF春季报告称Qwen衍生模型超113,000个，与原文“more than 113,000”一致，无误
+	
+https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026
+	
+是
+	
+高
+
+
+Gitee上openeuler/kernel与mindspore/mindspore确为“Closed”且已迁移，无误
+	
+https://gitee.com/openeuler/kernel
+	
+是
+	
+高
++165
+Auto
+AI-generated content may not be accurate.

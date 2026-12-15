@@ -141,3 +141,23 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-14	Qwen (web)	chat.qwen.ai	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/qwen-zh.md	4432 chars captured
 2026-12-14	Gemini (web)	gemini.google.com	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/gemini-zh.md	3320 chars captured
 2026-12-14	Grok (web)	grok.com	default	pilot project-funding (zh)	protocols/llm-panel/project-funding-zh.txt	reviews/llm-panel/2026-12-14-project-funding/grok-zh.md	4155 chars captured
+2026-12-14	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot contacts (en)	protocols/llm-panel/contacts-en.txt	reviews/llm-panel/2026-12-14-contacts/chatgpt-en.md	17469 chars captured
+2026-12-14	GLM via Z.ai (web, free)	chat.z.ai	default	pilot contacts (en)	protocols/llm-panel/contacts-en.txt	reviews/llm-panel/2026-12-14-contacts/zai-en.md	7737 chars captured
+2026-12-14	Mistral Le Chat (web)	chat.mistral.ai	default	pilot contacts (en)	protocols/llm-panel/contacts-en.txt	reviews/llm-panel/2026-12-14-contacts/mistral-en.md	2668 chars captured
+2026-12-14	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot contacts (zh)	protocols/llm-panel/contacts-zh.txt	reviews/llm-panel/2026-12-14-contacts/chatgpt-zh.md	9719 chars captured
+2026-12-14	GLM via Z.ai (web, free)	chat.z.ai	default	pilot contacts (zh)	protocols/llm-panel/contacts-zh.txt	reviews/llm-panel/2026-12-14-contacts/zai-zh.md	17121 chars captured
+2026-12-14	Mistral Le Chat (web)	chat.mistral.ai	default	pilot contacts (zh)	protocols/llm-panel/contacts-zh.txt	reviews/llm-panel/2026-12-14-contacts/mistral-zh.md	1118 chars captured
+2026-12-14	Qwen (web)	chat.qwen.ai	default	pilot contacts (zh)	protocols/llm-panel/contacts-zh.txt	reviews/llm-panel/2026-12-14-contacts/qwen-zh.md	5681 chars captured
+2026-12-14	Gemini (web)	gemini.google.com	default	pilot contacts (zh)	protocols/llm-panel/contacts-zh.txt	reviews/llm-panel/2026-12-14-contacts/gemini-zh.md	6465 chars captured
+2026-12-14	Grok (web)	grok.com	default	pilot contacts (zh)	protocols/llm-panel/contacts-zh.txt	reviews/llm-panel/2026-12-14-contacts/grok-zh.md	3459 chars captured
+2026-12-15	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot cn-oss-landscape (en)	protocols/llm-panel/cn-oss-landscape-en.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/chatgpt-en.md	14163 chars captured
+2026-12-15	GLM via Z.ai (web, free)	chat.z.ai	default	pilot cn-oss-landscape (en)	protocols/llm-panel/cn-oss-landscape-en.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/zai-en.md	8354 chars captured
+2026-12-15	Qwen (web)	chat.qwen.ai	default	pilot cn-oss-landscape (en)	protocols/llm-panel/cn-oss-landscape-en.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/qwen-en.md	4950 chars captured
+2026-12-15	Gemini (web)	gemini.google.com	default	pilot cn-oss-landscape (en)	protocols/llm-panel/cn-oss-landscape-en.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/gemini-en.md	3451 chars captured
+2026-12-15	Grok (web)	grok.com	default	pilot cn-oss-landscape (en)	protocols/llm-panel/cn-oss-landscape-en.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/grok-en.md	4151 chars captured
+2026-12-15	ChatGPT (web, temporary chat)	chatgpt.com	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/chatgpt-zh.md	6607 chars captured
+2026-12-15	GLM via Z.ai (web, free)	chat.z.ai	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/zai-zh.md	5583 chars captured
+2026-12-15	Mistral Le Chat (web)	chat.mistral.ai	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/mistral-zh.md	3770 chars captured
+2026-12-15	Qwen (web)	chat.qwen.ai	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/qwen-zh.md	2839 chars captured
+2026-12-15	Gemini (web)	gemini.google.com	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/gemini-zh.md	4069 chars captured
+2026-12-15	Grok (web)	grok.com	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/grok-zh.md	2890 chars captured
