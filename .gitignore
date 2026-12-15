@@ -4,3 +4,5 @@ tools/registry/.cache/
 data/cn_worker/
 tools/llm_panel/node_modules
 tools/llm_panel/__pycache__
+# over GitHub 100 MB limit; kept locally only, see sources/archive/OVERSIZE.md
+sources/archive/sfj.beijing.gov.cn-bdd1976851.agent.pdf
