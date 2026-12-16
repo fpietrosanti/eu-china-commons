@@ -161,3 +161,12 @@ date	model_shown	service	search	task	prompt_file	output_file	notes
 2026-12-15	Qwen (web)	chat.qwen.ai	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/qwen-zh.md	2839 chars captured
 2026-12-15	Gemini (web)	gemini.google.com	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/gemini-zh.md	4069 chars captured
 2026-12-15	Grok (web)	grok.com	default	pilot cn-oss-landscape (zh)	protocols/llm-panel/cn-oss-landscape-zh.txt	reviews/llm-panel/2026-12-15-cn-oss-landscape/grok-zh.md	2890 chars captured
+2026-12-15	Qwen (web)	chat.qwen.ai	default	pilot contacts (en)	protocols/llm-panel/contacts-en.txt	reviews/llm-panel/2026-12-15-contacts/qwen-en.md	11045 chars captured
+2026-12-15	Gemini (web)	gemini.google.com	default	pilot contacts (en)	protocols/llm-panel/contacts-en.txt	reviews/llm-panel/2026-12-15-contacts/gemini-en.md	2437 chars captured
+2026-12-15	Grok (web)	grok.com	default	pilot contacts (en)	protocols/llm-panel/contacts-en.txt	reviews/llm-panel/2026-12-15-contacts/grok-en.md	10010 chars captured
+2026-12-16	GLM via Z.ai (web, free)	chat.z.ai	default	pilot cn-foundations (en)	protocols/llm-panel/cn-foundations-en.txt	reviews/llm-panel/2026-12-16-cn-foundations/zai-en.md	8202 chars captured
+2026-12-16	Gemini (web)	gemini.google.com	default	pilot cn-foundations (en)	protocols/llm-panel/cn-foundations-en.txt	reviews/llm-panel/2026-12-16-cn-foundations/gemini-en.md	3524 chars captured
+2026-12-16	Grok (web)	grok.com	default	pilot cn-foundations (en)	protocols/llm-panel/cn-foundations-en.txt	reviews/llm-panel/2026-12-16-cn-foundations/grok-en.md	3667 chars captured
+2026-12-16	GLM via Z.ai (web, free)	chat.z.ai	default	pilot cn-foundations (zh)	protocols/llm-panel/cn-foundations-zh.txt	reviews/llm-panel/2026-12-16-cn-foundations/zai-zh.md	22011 chars captured
+2026-12-16	Gemini (web)	gemini.google.com	default	pilot cn-foundations (zh)	protocols/llm-panel/cn-foundations-zh.txt	reviews/llm-panel/2026-12-16-cn-foundations/gemini-zh.md	1667 chars captured
+2026-12-16	Grok (web)	grok.com	default	pilot cn-foundations (zh)	protocols/llm-panel/cn-foundations-zh.txt	reviews/llm-panel/2026-12-16-cn-foundations/grok-zh.md	1810 chars captured

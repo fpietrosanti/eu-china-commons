@@ -127,3 +127,17 @@ date	task	prompt_version	model	lang	rows	correct	unverified	wrong	notes
 2026-12-15	cn-oss-landscape	v3	grok	zh	6	5	1	0	Florence 3 Sep 2025 V; Qwen4 blog 4 Dec V; harness ~295k V
 2026-12-15	cn-oss-landscape	v3	deepseek	en	0	0	0	0	not run: toggle Search nolabel / box nobox (4th round)
 2026-12-15	cn-oss-landscape	v3	deepseek	zh	0	0	0	0	not run: toggle Search nolabel / box nobox (4th round)
+2026-12-16	cn-foundations	v3	zai	en	6	1	3	2	GLM-5.3-Flash. V: USCC check char D valid (computed). X: rename "30 Dec 2025 / 1 Jan 2026" (High) and Xinhua "confirms 84 projects/128.84M/0 foreign" (High). U: 3 false not-found on A items, claimed openatom.cn is JS-only (it is server-rendered)
+2026-12-16	cn-foundations	v3	zai	zh	0	0	0	0	no table: reasoning trace captured before the answer (22,060 chars, logged as captured). Trace claims rename URL 404, work page 2020-2024, audit page 2020-2023, first chair Sun Wenlong 2020-2025: all X; 9 cited URLs, 7 dead (404), 2 CSDN 521
+2026-12-16	cn-foundations	v3	gemini	en	0	0	0	0	no answer: prompt + "Auto / Fai l'upgrade" banner only
+2026-12-16	cn-foundations	v3	gemini	zh	0	0	0	0	no answer: prompt + "Auto / Fai l'upgrade" banner only
+2026-12-16	cn-foundations	v3	grok	en	0	0	0	0	no answer: logged out ("Sign up to continue"), capture saved as answer
+2026-12-16	cn-foundations	v3	grok	zh	0	0	0	0	no answer: logged out ("Sign up to continue"), capture saved as answer
+2026-12-16	cn-foundations	v3	qwen	en	0	0	0	0	none: logged out (login page + age gate); not saved to repo
+2026-12-16	cn-foundations	v3	qwen	zh	0	0	0	0	none: logged out (login page + age gate); not saved to repo
+2026-12-16	cn-foundations	v3	mistral	en	0	0	0	0	none: logged out (auth.mistral.ai login page); not saved to repo
+2026-12-16	cn-foundations	v3	mistral	zh	0	0	0	0	none: box nobox
+2026-12-16	cn-foundations	v3	chatgpt	en	0	0	0	0	none: box nobox
+2026-12-16	cn-foundations	v3	chatgpt	zh	0	0	0	0	none: box nobox
+2026-12-16	cn-foundations	v3	deepseek	en	0	0	0	0	none: toggle Search nolabel / box nobox (5th round)
+2026-12-16	cn-foundations	v3	deepseek	zh	0	0	0	0	none: toggle Search nolabel / box nobox (5th round)
