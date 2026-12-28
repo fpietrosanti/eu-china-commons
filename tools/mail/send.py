@@ -12,10 +12,10 @@ SIG = {
 OPT = {'en': "If you would rather not hear from us again, reply with the word STOP and I will remove you.",
        'it': "Se preferisci non ricevere altre email, rispondi STOP e ti cancello dall'elenco."}
 LOG = os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'outreach', 'send-log.tsv')
-def send(to, subject, body, lang='en', dry=False, optout=True, tag=''):
+def send(to, subject, body, lang='en', dry=False, optout=True, tag='', bcc=None):
     m = EmailMessage()
     m['From'] = 'Fabio Pietrosanti <contact@eu-china-commons.eu>'; m['To'] = to; m['Subject'] = subject
-    m['Reply-To'] = 'contact@eu-china-commons.eu'; m['Date'] = formatdate(localtime=True); m['Message-ID'] = make_msgid(domain='eu-china-commons.eu')
+    (m.__setitem__('Bcc', bcc) if bcc else None); m['Reply-To'] = 'contact@eu-china-commons.eu'; m['Date'] = formatdate(localtime=True); m['Message-ID'] = make_msgid(domain='eu-china-commons.eu')
     m.set_content(body.rstrip() + '\n\n-- \n' + SIG[lang] + ('\n\n' + OPT[lang] if optout else ''))
     if dry: print(m.as_string()); return None
     g = build('gmail', 'v1', credentials=creds())
