@@ -8,12 +8,13 @@ from google_auth import creds
 from googleapiclient.discovery import build
 SIG = {
  'en': "Fabio Pietrosanti\nAssociazione Hermes · EU–China Digital Commons Observatory 中欧数字公地观察站\n\nOpen research on how Europe and China can cooperate on digital commons.\neu-china-commons.eu\nMobile +39 340 180 1049 · contact@eu-china-commons.eu",
+ 'zh': "Fabio Pietrosanti\nAssociazione Hermes · EU–China Digital Commons Observatory 中欧数字公地观察站\n\n关于中欧如何在数字公地领域开展合作的开放研究。\neu-china-commons.eu\n手机 +39 340 180 1049 · contact@eu-china-commons.eu",
  'it': "Fabio Pietrosanti\nAssociazione Hermes · EU–China Digital Commons Observatory 中欧数字公地观察站\n\nRicerca aperta sulla cooperazione tra Europa e Cina sui beni comuni digitali.\neu-china-commons.eu\nCell. +39 340 180 1049 · contact@eu-china-commons.eu"}
-OPT = {'en': "If you would rather not hear from us again, reply with the word STOP and I will remove you.",
+OPT = {'zh': "如果您不希望再收到我们的邮件，请回复“STOP”，我会将您从名单中删除。If you prefer not to hear from us again, reply STOP.", 'en': "If you would rather not hear from us again, reply with the word STOP and I will remove you.",
        'it': "Se preferisci non ricevere altre email, rispondi STOP e ti cancello dall'elenco."}
 import html, re
 ACC = '#1f4e8c'
-SIGH = {'en': "Open research on how Europe and China can cooperate on digital commons.",
+SIGH = {'zh': "关于中欧如何在数字公地领域开展合作的开放研究。", 'en': "Open research on how Europe and China can cooperate on digital commons.",
         'it': "Ricerca aperta sulla cooperazione tra Europa e Cina sui beni comuni digitali."}
 def _paras(body):
     out = []; items = []
@@ -31,7 +32,7 @@ def _paras(body):
     return re.sub(r'(https?://[^\s<]+)', lambda m: f'<a href="{m.group(1)}" style="color:{ACC}">{m.group(1)}</a>', h)
 def render_html(body, lang, optout):
     sig = (f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:24px;border-collapse:collapse"><tr>'
-           f'<td style="border-left:3px solid {ACC};padding:2px 0 2px 14px;font:14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#333">'
+           f'<td style="border-left:3px solid {ACC};padding:2px 0 2px 14px;font:14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,PingFang SC,Microsoft YaHei,sans-serif;color:#333">'
            f'<div style="font-size:16px;font-weight:600;color:#111">Fabio Pietrosanti</div>'
            f'<div>Associazione Hermes</div>'
            f'<div style="margin-top:6px;font-weight:600;color:{ACC}">EU–China Digital Commons Observatory &nbsp;中欧数字公地观察站</div>'
@@ -41,7 +42,7 @@ def render_html(body, lang, optout):
            f'<a href="tel:+393401801049" style="color:#333;text-decoration:none">+39 340 180 1049</a></div></td></tr></table>')
     foot = f'<p style="margin:22px 0 0 0;font-size:12px;color:#777">{html.escape(OPT[lang])}</p>' if optout else ''
     return ('<!doctype html><html><body style="margin:0;padding:0;background:#ffffff"><div style="max-width:620px;padding:16px;'
-            'font:15px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#222">' + _paras(body) + 'Fabio' + sig + foot + '</div></body></html>')
+            'font:15px/1.6 -apple-system,Segoe UI,Helvetica,Arial,PingFang SC,Microsoft YaHei,sans-serif;color:#222">' + _paras(body) + 'Fabio' + sig + foot + '</div></body></html>')
 LOG = os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'outreach', 'send-log.tsv')
 def send(to, subject, body, lang='en', dry=False, optout=True, tag='', bcc=None):
     m = EmailMessage()

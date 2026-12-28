@@ -1,0 +1,166 @@
+https://chat.deepseek.com/a/chat/s/54aae6f1-98e1-47e1-be3c-85218c379844
+New chat
+Today
+邀请信中文编辑修改
+Yesterday
+Porównanie Oyster z EOR Włochy
+Deel Italy EOR comparison
+Oyster vs Deel vs Remote Italy EOR
+7 Days
+Remote EOR Italien Vergleich
+Deel 이탈리아 EOR 비교
+Сравнение Deel с EOR Италия
+Deel vs Remote Oyster Italia
+PeoItaly EOR confronto
+Deel Italy EOR comparison
+Deel Italy EOR comparison
+Deel EOR Itália comparação
+Remote vs EOR Italy comparison
+Deel Remote Oyster porównanie EOR
+Comparación Remote EOR Italia
+Oyster EOR Italien Vergleich
+Deel EOR Italien Vergleich
+Remote EOR Italy comparison
+30 Days
+DeelイタリアEOR比較
+Remote vs Deel vs Pebl Italy EOR
+Malta OSS missing items
+Latvia OSS missing items
+Luxembourg OSS missing items
+Lithuania OSS missing items
+Missing Italian open source items
+Ireland open source missing items
+Hungarian OSS missing items
+Croatia OSS missing items
+Greece OSS missing items
+Missing French open source items
+FI open source public admin missing items
+Missing Spanish OSS items
+Estonia OSS missing items
+Danish public sector OSS additions
+Open source reuse DE additional items
+CZ open source missing items
+Porównanie EOR Włochy
+Cyprus OSS missing items
+BG open source missing items
+Belgian OSS missing items
+Austrian OSS missing items
+Valutazione comparativa software PA
+French public sector open source mapping
+Luxembourg public sector OSS map
+Belgian public sector open source map
+Overheid open source mapping
+Open Source AT Public Sector
+AT Open Source Mapping
+Open Source in deutschen Behörden
+中欧开源资助比较
+EU China open source funding
+Revisione skill produzione
+Revisione skill analisi
+Ricerca valutazioni comparative
+中欧开源合作研究纠错
+EU China digital commons assessment
+中欧开源数据核查
+EU China open source errors
+中欧开源合作核查
+EU China open source review
+Saluto
+O
+o**@employitaly.com
+邀请信中文编辑修改
+你是一位精通商务与学术书信的中文母语编辑。下面是一位意大利研究者写给中国开源社区、高校和智库的一封邀请信。请：
+1. 逐句检查语法、措辞、语气是否自然、得体、尊重，是否有翻译腔或不符合中国机构习惯的说法；
+2. 指出具体问题并给出修改理由（简短）；
+3. 最后给出一份完整的修改后版本，保留原有的段落和编号结构，不要增加夸张的词语。
+信件中的 {org_zh} 和 {hook_zh} 是之后会被替换的占位符，请原样保留。
+
+信件：
+
+尊敬的{org_zh}：
+
+您好！我是 Fabio Pietrosanti，来自意大利的 Hermes 协会（Associazione Hermes）。我们正在开展一项开放的研究项目——中欧数字公地观察站（Europe–China Digital Commons Observatory），诚邀您参与。
+
+我们研究中国和欧洲如何制定开源与数字公地政策，以及如何为其提供资金、如何治理和复用，范围从国家层面到城市、基金会和社区。每个来源都有存档，每个结论都标明证据等级，任何人都可以核实。文本采用 CC BY 4.0 许可，数据公开。
+
+我们之所以联系您，是{hook_zh}
+
+参与方式有三种，均无任何约束：
+1. 请指出我们关于贵方的描述中有哪些错误或遗漏。
+2. 请告诉我们您了解并信任的中欧开源合作案例。
+3. 阅读我们的简短宣言，如果认同，欢迎署名支持（姓名仅在您同意时公开）：https://eu-china-commons.eu/zh/manifesto/
+
+我们独立于任何政府或企业，也不声称任何机构支持我们。如果有更合适的联系人或邮箱，请转交或告知。
+
+谢谢您的时间。
+逐句检查与修改意见
+
+称呼与开头
+
+「尊敬的{org_zh}：」 — 可以。中国机构习惯用「尊敬的」开头，保留。
+
+「您好！我是 Fabio Pietrosanti，来自意大利的 Hermes 协会（Associazione Hermes）。」 — 基本自然。但「来自」略口语化，商务/学术书信中更常用「我是……协会的」或「我代表……协会」。建议改为「我是意大利 Hermes 协会（Associazione Hermes）的 Fabio Pietrosanti」或保留「来自」但稍作调整。另，「Hermes 协会」首次出现建议加「（Associazione Hermes）」已做，可以。
+
+「我们正在开展一项开放的研究项目——中欧数字公地观察站（Europe–China Digital Commons Observatory），诚邀您参与。」 — 「开展一项开放的研究项目」中「开放」修饰「研究项目」略含混（是开放式研究？开放获取？）。原文应是 open research project，建议改为「开放式研究项目」或「开放研究项目」均可，但更自然的是「我们正在推进一项开放研究项目」。破折号使用中文全角「——」正确。「诚邀您参与」得体。
+
+第二段
+
+「我们研究中国和欧洲如何制定开源与数字公地政策，以及如何为其提供资金、如何治理和复用，范围从国家层面到城市、基金会和社区。」 — 句子过长，且「如何为其提供资金、如何治理和复用」并列结构略显翻译腔（对应英文 how they are funded, governed and reused）。中文更自然的表达是「以及这些政策如何获得资金支持、如何治理和复用」或拆句。另外「范围从国家层面到城市、基金会和社区」中「范围从……到……」可以，但「城市、基金会和社区」与「国家层面」并列时层级不对称（国家层面 vs 城市/基金会/社区），建议改为「涵盖从国家层面到城市、基金会和社区各层级」。
+
+「每个来源都有存档，每个结论都标明证据等级，任何人都可以核实。」 — 自然，保留。「证据等级」可以，学术语境中也可说「证据等级标注」。
+
+「文本采用 CC BY 4.0 许可，数据公开。」 — 「文本」指什么不够明确（报告文本？网站内容？）。建议改为「所有文本内容采用 CC BY 4.0 许可，数据公开可获取。」或「报告文本采用……」。另「数据公开」稍显生硬，可改为「数据公开可查」或「数据对外开放」。
+
+第三段
+
+「我们之所以联系您，是{hook_zh}」 — 占位符保留。句式「之所以……是……」正确，但注意 hook_zh 替换后句尾是否需要标点。目前无句号，建议在占位符后加句号（如果 hook_zh 本身不含句号）。保留结构，提示替换时注意。
+
+第四段（编号列表）
+
+「参与方式有三种，均无任何约束：」 — 「均无任何约束」略翻译腔（no obligation whatsoever）。中文更自然：「三种参与方式，均不构成任何约束」或「以下三种方式均无任何约束力」。「无任何约束」可以接受，但「均不具约束力」更正式。建议改为「参与方式有三种，均不具任何约束力：」。
+
+「1. 请指出我们关于贵方的描述中有哪些错误或遗漏。」 — 自然，保留。
+
+「2. 请告诉我们您了解并信任的中欧开源合作案例。」 — 「了解并信任」略生硬（know and trust）。中文可说「您了解并认可的」或「您熟悉且信赖的」。建议改为「您了解并信赖的中欧开源合作案例」。
+
+「3. 阅读我们的简短宣言，如果认同，欢迎署名支持（姓名仅在您同意时公开）：https://...」 — 「简短宣言」可以。「如果认同，欢迎署名支持」自然。括号内「姓名仅在您同意时公开」清楚。网址前用冒号可以，但中文书信中网址前常用「：」或直接另起。保留。建议「如果认同」改为「如您认同」更书面。
+
+第五段
+
+「我们独立于任何政府或企业，也不声称任何机构支持我们。」 — 「不声称任何机构支持我们」略翻译腔（do not claim any institutional support）。中文更自然：「也不宣称获得任何机构的支持」或「亦不声称有任何机构背书」。建议改为「也不宣称获得任何机构的支持」。
+
+「如果有更合适的联系人或邮箱，请转交或告知。」 — 「请转交或告知」中「转交」对象不明（转交此信？）。建议改为「请协助转交或告知我们」。或「请转发给更合适的联系人或告知其邮箱」。
+
+结尾
+
+「谢谢您的时间。」 — 自然，但中文书信结尾常加「顺祝商祺」等。不过邀请信简洁风格可以保留。可改为「感谢您拨冗阅读。」更书面，但「谢谢您的时间」也可接受，不算失礼。建议保留或微调为「感谢您的时间与关注。」
+
+修改后完整版本
+
+尊敬的{org_zh}：
+
+您好！我是意大利 Hermes 协会（Associazione Hermes）的 Fabio Pietrosanti。我们正在推进一项开放研究项目——中欧数字公地观察站（Europe–China Digital Commons Observatory），诚邀您参与。
+
+我们研究中国和欧洲如何制定开源与数字公地政策，以及这些政策如何获得资金支持、如何治理和复用，涵盖从国家层面到城市、基金会和社区各层级。每个来源都有存档，每个结论都标明证据等级，任何人都可以核实。所有文本内容采用 CC BY 4.0 许可，数据公开可查。
+
+我们之所以联系您，是{hook_zh}。
+
+参与方式有三种，均不具任何约束力：
+
+请指出我们关于贵方的描述中有哪些错误或遗漏。
+
+请告诉我们您了解并信赖的中欧开源合作案例。
+
+阅读我们的简短宣言，如您认同，欢迎署名支持（姓名仅在您同意时公开）：https://eu-china-commons.eu/zh/manifesto/
+
+我们独立于任何政府或企业，也不宣称获得任何机构的支持。如果有更合适的联系人或邮箱，请协助转交或告知我们。
+
+感谢您的时间与关注。
+
+DeepThink
+Search
+AI-generated, for reference only
+Cookie Settings
+We use cookies to provide and improve services and ensure security. Click to view our 
+cookie policy. You can choose to accept all or only necessary cookies, which may affect some functionalities.
+Necessary cookies only
+Accept all cookies

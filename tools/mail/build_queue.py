@@ -39,6 +39,18 @@ for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committee
         h = (HOOK_IT if it else HOOK)[seg].format(n=n)
         have.add(em)
         out.append([em, f"{'la ' if False else ''}{name}", 'it' if it else 'eu', h])
+EN = f'{X}/enriched.jsonl'
+if os.path.exists(EN):
+    for l in open(EN):
+        d = json.loads(l)
+        if not d['emails']: continue
+        em = sorted(d['emails'], key=lambda e: (e.split('@')[0] not in ('info', 'contact', 'contacts'), e))[0]
+        if em in have or BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1]): continue
+        seg = d['segment'] if d['segment'] in HOOK else 'academia'
+        it = em.endswith('.it') or d.get('country') == 'IT'
+        if it and 'gov.it' in em: continue
+        name = d['name'].title() if d['name'].isupper() else d['name']
+        have.add(em); out.append([em, name, 'it' if it else 'eu', (HOOK_IT if it else HOOK)[seg].format(n=d.get('n') or 0)])
 with open(f'{B}/mailing/queue.tsv', 'a', newline='') as f:
     w = csv.writer(f, delimiter='\t', lineterminator='\n'); w.writerows(out)
 print(len(out), 'added')
