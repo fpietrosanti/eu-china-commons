@@ -12,6 +12,7 @@ HOOK = {
  'academia': "because your institution works on Europe–China topics, and we would value an academic reading of our findings.",
  'cordis': "because it has taken part in {n} EU-funded research projects with Chinese partners, which makes it the kind of organisation whose experience our research needs.",
  'committees': "because it follows EU–China and digital policy, where open source has had almost no place so far.",
+ 'bilateral': "because it works to bring Europe and China closer, and open source and digital commons are a question that relationship has barely addressed yet.",
 }
 HOOK_IT = {k: v for k, v in {
  'sovereignty': "perché si occupa di sovranità digitale, open source, standard o politica tecnologica, il campo che la nostra ricerca copre.",
@@ -19,16 +20,19 @@ HOOK_IT = {k: v for k, v in {
  'local': "perché collega una città o una regione con la Cina, e la pratica open source municipale è uno dei luoghi in cui la cooperazione può iniziare in piccolo.",
  'academia': "perché la vostra istituzione lavora su temi Europa–Cina e ci interessa una lettura accademica dei nostri risultati.",
  'cordis': "perché ha partecipato a {n} progetti di ricerca finanziati dall'UE con partner cinesi, il tipo di esperienza che la nostra ricerca deve ascoltare.",
- 'committees': "perché segue la politica UE–Cina e digitale, dove l'open source finora ha avuto pochissimo spazio."}.items()}
+ 'committees': "perché segue la politica UE–Cina e digitale, dove l'open source finora ha avuto pochissimo spazio.",
+ 'bilateral': "perché lavora per avvicinare Europa e Cina, e open source e beni comuni digitali sono una questione che quel rapporto ha affrontato ancora poco."}.items()}
 have = {r['to'].lower() for r in csv.DictReader(open(f'{B}/mailing/queue.tsv'), delimiter='\t')}
 out = []
-for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committees'):
+for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committees', 'bilateral-A', 'bilateral-B', 'bilateral-C'):
     for l in open(f'{X}/{seg}.jsonl'):
         if not l.startswith('{'): continue
         d = json.loads(l)
         em = (d.get('contact') or {}).get('email') if seg != 'committees' else d.get('functional_email')
+        if seg.startswith('bilateral'): seg_key = 'bilateral'
+        else: seg_key = seg
         kind = (d.get('contact') or {}).get('kind', 'generic') if seg != 'committees' else 'generic'
-        if not em or kind not in ('generic', 'role'): continue
+        if not em or kind not in ('generic', 'role', 'email', 'functional'): continue
         em = em.lower().strip()
         if em in have or BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1]): continue
         name = d.get('name_en') or d.get('name')
@@ -36,7 +40,7 @@ for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committee
         if d.get('side') == 'CN' or em.endswith('.cn'): continue   # Chinese side handled by hand
         if it and d.get('type') in ('public-agency', 'public-administration'): continue
         n = d.get('joint_projects') or 0
-        h = (HOOK_IT if it else HOOK)[seg].format(n=n)
+        h = (HOOK_IT if it else HOOK)[seg_key].format(n=n)
         have.add(em)
         out.append([em, f"{'la ' if False else ''}{name}", 'it' if it else 'eu', h])
 EN = f'{X}/enriched.jsonl'
