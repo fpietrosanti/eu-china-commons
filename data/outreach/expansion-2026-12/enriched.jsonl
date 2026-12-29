@@ -1,3 +1,196 @@
 {"host": "cnrs.fr", "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS", "country": "FR", "segment": "cordis", "n": 77, "emails": {}, "retrieved": "2026-12-28"}
 {"host": "csic.es", "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS", "country": "ES", "segment": "cordis", "n": 66, "emails": {}, "retrieved": "2026-12-28"}
 {"host": "fraunhofer.de", "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV", "country": "DE", "segment": "cordis", "n": 38, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cnr.it", "name": "CONSIGLIO NAZIONALE DELLE RICERCHE", "country": "IT", "segment": "cordis", "n": 46, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ethz.ch", "name": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH", "country": "CH", "segment": "cordis", "n": 36, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "certh.gr", "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS", "country": "GR", "segment": "cordis", "n": 27, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "jrc.ec.europa.eu", "name": "JRC -JOINT RESEARCH CENTRE- EUROPEAN COMMISSION", "country": "BE", "segment": "cordis", "n": 37, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "manchester.ac.uk", "name": "THE UNIVERSITY OF MANCHESTER", "country": "GB", "segment": "cordis", "n": 29, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "kit.edu", "name": "KARLSRUHER INSTITUT FUER TECHNOLOGIE", "country": "DE", "segment": "cordis", "n": 28, "emails": {"info@kit.edu": "https://www.kit.edu/impressum.php"}, "retrieved": "2026-12-28"}
+{"host": "mpg.de", "name": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV", "country": "DE", "segment": "cordis", "n": 39, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ucl.ac.uk", "name": "UNIVERSITY COLLEGE LONDON", "country": "GB", "segment": "cordis", "n": 27, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "wageningenur.nl", "name": "WAGENINGEN UNIVERSITY", "country": "NL", "segment": "cordis", "n": 49, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "inra.fr", "name": "INSTITUT NATIONAL DE RECHERCHE POUR L'AGRICULTURE, L'ALIMENTATION ET L'ENVIRONNEMENT", "country": "FR", "segment": "cordis", "n": 47, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "kuleuven.be", "name": "KATHOLIEKE UNIVERSITEIT LEUVEN", "country": "BE", "segment": "cordis", "n": 42, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "leeds.ac.uk", "name": "UNIVERSITY OF LEEDS", "country": "GB", "segment": "cordis", "n": 26, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "universityofcalifornia.edu", "name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA", "country": "US", "segment": "cordis", "n": 24, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ed.ac.uk", "name": "THE UNIVERSITY OF EDINBURGH", "country": "GB", "segment": "cordis", "n": 28, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cea.fr", "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES", "country": "FR", "segment": "cordis", "n": 26, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "auth.gr", "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS", "country": "GR", "segment": "cordis", "n": 25, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "upm.es", "name": "UNIVERSIDAD POLITECNICA DE MADRID", "country": "ES", "segment": "cordis", "n": 24, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "rwth-aachen.de", "name": "RHEINISCH-WESTFAELISCHE TECHNISCHE HOCHSCHULE AACHEN", "country": "DE", "segment": "cordis", "n": 20, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "surrey.ac.uk", "name": "UNIVERSITY OF SURREY", "country": "GB", "segment": "cordis", "n": 18, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "au.dk", "name": "AARHUS UNIVERSITET", "country": "DK", "segment": "cordis", "n": 37, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ugent.be", "name": "UNIVERSITEIT GENT", "country": "BE", "segment": "cordis", "n": 31, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "southampton.ac.uk", "name": "UNIVERSITY OF SOUTHAMPTON", "country": "GB", "segment": "cordis", "n": 19, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uu.se", "name": "UPPSALA UNIVERSITET", "country": "SE", "segment": "cordis", "n": 18, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "polimi.it", "name": "POLITECNICO DI MILANO", "country": "IT", "segment": "cordis", "n": 26, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "bham.ac.uk", "name": "THE UNIVERSITY OF BIRMINGHAM", "country": "GB", "segment": "cordis", "n": 25, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unipd.it", "name": "UNIVERSITA DEGLI STUDI DI PADOVA", "country": "IT", "segment": "cordis", "n": 24, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "helsinki.fi", "name": "HELSINGIN YLIOPISTO", "country": "FI", "segment": "cordis", "n": 22, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ucd.ie", "name": "UNIVERSITY COLLEGE DUBLIN, NATIONAL UNIVERSITY OF IRELAND, DUBLIN", "country": "IE", "segment": "cordis", "n": 22, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "infn.it", "name": "ISTITUTO NAZIONALE DI FISICA NUCLEARE", "country": "IT", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ox.ac.uk", "name": "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD", "country": "GB", "segment": "cordis", "n": 35, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unibo.it", "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA", "country": "IT", "segment": "cordis", "n": 32, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "chalmers.se", "name": "CHALMERS TEKNISKA HOGSKOLA AKTIEBOLAG", "country": "SE", "segment": "cordis", "n": 25, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ncl.ac.uk", "name": "UNIVERSITY OF NEWCASTLE UPON TYNE", "country": "GB", "segment": "cordis", "n": 23, "emails": {"internationalrelations@ncl.ac.uk": "https://www.ncl.ac.uk/who-we-are/contact/"}, "retrieved": "2026-12-28"}
+{"host": "maastrichtuniversity.nl", "name": "UNIVERSITEIT MAASTRICHT", "country": "NL", "segment": "cordis", "n": 16, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tu-muenchen.de", "name": "TECHNISCHE UNIVERSITAET MUENCHEN", "country": "DE", "segment": "cordis", "n": 15, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unige.it", "name": "UNIVERSITA DEGLI STUDI DI GENOVA", "country": "IT", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "wur.nl", "name": "STICHTING WAGENINGEN RESEARCH", "country": "NL", "segment": "cordis", "n": 51, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "dtu.dk", "name": "DANMARKS TEKNISKE UNIVERSITET", "country": "DK", "segment": "cordis", "n": 36, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "imperial.ac.uk", "name": "IMPERIAL COLLEGE OF SCIENCE TECHNOLOGY AND MEDICINE", "country": "GB", "segment": "cordis", "n": 33, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "shef.ac.uk", "name": "THE UNIVERSITY OF SHEFFIELD", "country": "GB", "segment": "cordis", "n": 27, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "nottingham.ac.uk", "name": "THE UNIVERSITY OF NOTTINGHAM", "country": "GB", "segment": "cordis", "n": 20, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ntua.gr", "name": "ETHNICON METSOVION POLYTECHNION", "country": "GR", "segment": "cordis", "n": 17, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "epfl.ch", "name": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE", "country": "CH", "segment": "cordis", "n": 16, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "kth.se", "name": "KUNGLIGA TEKNISKA HOEGSKOLAN", "country": "SE", "segment": "cordis", "n": 15, "emails": {"info@kth.se": "http://www.kth.se/om/kontakt"}, "retrieved": "2026-12-28"}
+{"host": "uni-muenchen.de", "name": "LUDWIG-MAXIMILIANS-UNIVERSITAET MUENCHEN", "country": "DE", "segment": "cordis", "n": 15, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "polito.it", "name": "POLITECNICO DI TORINO", "country": "IT", "segment": "cordis", "n": 15, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uv.es", "name": "UNIVERSITAT DE VALENCIA", "country": "ES", "segment": "cordis", "n": 14, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unipi.it", "name": "UNIVERSITA DI PISA", "country": "IT", "segment": "cordis", "n": 13, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cvut.cz", "name": "CESKE VYSOKE UCENI TECHNICKE V PRAZE", "country": "CZ", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uam.es", "name": "UNIVERSIDAD AUTONOMA DE MADRID", "country": "ES", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cern.ch", "name": "ORGANISATION EUROPEENNE POUR LA RECHERCHE NUCLEAIRE", "country": "CH", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cam.ac.uk", "name": "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE", "country": "GB", "segment": "cordis", "n": 28, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "boku.ac.at", "name": "UNIVERSITAET FUER BODENKULTUR WIEN", "country": "AT", "segment": "cordis", "n": 22, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "slu.se", "name": "SVERIGES LANTBRUKSUNIVERSITET", "country": "SE", "segment": "cordis", "n": 21, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "vtt.fi", "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY", "country": "FI", "segment": "cordis", "n": 15, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uio.no", "name": "UNIVERSITETET I OSLO", "country": "NO", "segment": "cordis", "n": 15, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "iccs.gr", "name": "EREVNITIKO PANEPISTIMIAKO INSTITOUTO SYSTIMATON EPIKOINONION KAI YPOLOGISTON", "country": "GR", "segment": "cordis", "n": 13, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "inria.fr", "name": "INSTITUT NATIONAL DE RECHERCHE EN INFORMATIQUE ET AUTOMATIQUE", "country": "FR", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "sintef.no", "name": "SINTEF AS", "country": "NO", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "empa.ch", "name": "EIDGENOSSISCHE MATERIALPRUFUNGS- UND FORSCHUNGSANSTALT", "country": "CH", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "hw.ac.uk", "name": "HERIOT-WATT UNIVERSITY", "country": "GB", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uu.nl", "name": "UNIVERSITEIT UTRECHT", "country": "NL", "segment": "cordis", "n": 22, "emails": {"info@uu.nl": "http://www.uu.nl/organisatie/contact"}, "retrieved": "2026-12-28"}
+{"host": "dlr.de", "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV", "country": "DE", "segment": "cordis", "n": 19, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "iiasa.ac.at", "name": "INTERNATIONALES INSTITUT FUER ANGEWANDTE SYSTEMANALYSE", "country": "AT", "segment": "cordis", "n": 18, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ki.se", "name": "KAROLINSKA INSTITUTET", "country": "SE", "segment": "cordis", "n": 16, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "qub.ac.uk", "name": "THE QUEEN'S UNIVERSITY OF BELFAST", "country": "GB", "segment": "cordis", "n": 16, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "aau.dk", "name": "AALBORG UNIVERSITET", "country": "DK", "segment": "cordis", "n": 13, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "rug.nl", "name": "RIJKSUNIVERSITEIT GRONINGEN", "country": "NL", "segment": "cordis", "n": 13, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tecnalia.com", "name": "FUNDACION TECNALIA RESEARCH & INNOVATION", "country": "ES", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "worldsoflithium.eu", "name": "UNIVERSITEIT VAN AMSTERDAM", "country": "NL", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "research.plymouth.ac.uk", "name": "UNIVERSITY OF PLYMOUTH", "country": "GB", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ltu.se", "name": "LULEA TEKNISKA UNIVERSITET", "country": "SE", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "dur.ac.uk", "name": "UNIVERSITY OF DURHAM", "country": "GB", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "pw.edu.pl", "name": "POLITECHNIKA WARSZAWSKA", "country": "PL", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tid.es", "name": "TELEFONICA INVESTIGACION Y DESARROLLO SA", "country": "ES", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ntnu.no", "name": "NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET NTNU", "country": "NO", "segment": "cordis", "n": 18, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "exeter.ac.uk", "name": "THE UNIVERSITY OF EXETER", "country": "GB", "segment": "cordis", "n": 18, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uni-lj.si", "name": "UNIVERZA V LJUBLJANI", "country": "SI", "segment": "cordis", "n": 17, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "aston.ac.uk", "name": "ASTON UNIVERSITY", "country": "GB", "segment": "cordis", "n": 16, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unimi.it", "name": "UNIVERSITA DEGLI STUDI DI MILANO", "country": "IT", "segment": "cordis", "n": 16, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "forth.gr", "name": "IDRYMA TECHNOLOGIAS KAI EREVNAS", "country": "GR", "segment": "cordis", "n": 15, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "usp.br", "name": "UNIVERSIDADE DE SAO PAULO", "country": "BR", "segment": "cordis", "n": 14, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "upc.edu", "name": "UNIVERSITAT POLITECNICA DE CATALUNYA", "country": "ES", "segment": "cordis", "n": 14, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "upv.es", "name": "UNIVERSITAT POLITECNICA DE VALENCIA", "country": "ES", "segment": "cordis", "n": 14, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "aalto.fi", "name": "AALTO KORKEAKOULUSAATIO SR", "country": "FI", "segment": "cordis", "n": 13, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "universiteitleiden.nl", "name": "UNIVERSITEIT LEIDEN", "country": "NL", "segment": "cordis", "n": 13, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "sussex.ac.uk", "name": "THE UNIVERSITY OF SUSSEX", "country": "GB", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unive.it", "name": "UNIVERSITA CA' FOSCARI  VENEZIA", "country": "IT", "segment": "cordis", "n": 11, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ucm.es", "name": "UNIVERSIDAD COMPLUTENSE DE MADRID", "country": "ES", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "open.ac.uk", "name": "THE OPEN UNIVERSITY", "country": "GB", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "usyd.edu.au", "name": "THE UNIVERSITY OF SYDNEY", "country": "AU", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unina.it", "name": "UNIVERSITA DEGLI STUDI DI NAPOLI FEDERICO II", "country": "IT", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "univie.ac.at", "name": "UNIVERSITAT WIEN", "country": "AT", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uni-tuebingen.de", "name": "EBERHARD KARLS UNIVERSITAET TUEBINGEN", "country": "DE", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "elke.uoa.gr", "name": "ETHNIKO KAI KAPODISTRIAKO PANEPISTIMIO ATHINON", "country": "GR", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unican.es", "name": "UNIVERSIDAD DE CANTABRIA", "country": "ES", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uniroma2.it", "name": "UNIVERSITA DEGLI STUDI DI ROMA TOR VERGATA", "country": "IT", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "thalesgroup.com", "name": "THALES SIX GTS FRANCE SAS", "country": "FR", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ku.dk", "name": "KOBENHAVNS UNIVERSITET", "country": "DK", "segment": "cordis", "n": 22, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "liverpool.ac.uk", "name": "THE UNIVERSITY OF LIVERPOOL", "country": "GB", "segment": "cordis", "n": 17, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ub.edu", "name": "UNIVERSITAT DE BARCELONA", "country": "ES", "segment": "cordis", "n": 16, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "inserm.fr", "name": "INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE", "country": "FR", "segment": "cordis", "n": 13, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "csiro.au", "name": "COMMONWEALTH SCIENTIFIC AND INDUSTRIAL RESEARCH ORGANISATION", "country": "AU", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unito.it", "name": "UNIVERSITA DEGLI STUDI DI TORINO", "country": "IT", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "lancaster.ac.uk", "name": "UNIVERSITY OF LANCASTER", "country": "GB", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uni-stuttgart.de", "name": "UNIVERSITY OF STUTTGART", "country": "DE", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "sorbonne-universite.fr", "name": "SORBONNE UNIVERSITE", "country": "FR", "segment": "cordis", "n": 11, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "kcl.ac.uk", "name": "KING'S COLLEGE LONDON", "country": "GB", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "interface.t.u-tokyo.ac.jp", "name": "NATIONAL UNIVERSITY CORPORATION THE UNIVERSITY OF TOKYO", "country": "JP", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "vu.nl", "name": "STICHTING VU", "country": "NL", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tu-berlin.de", "name": "TECHNISCHE UNIVERSITAT BERLIN", "country": "DE", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "vito.be", "name": "VLAAMSE INSTELLING VOOR TECHNOLOGISCH ONDERZOEK N.V.", "country": "BE", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unam.mx", "name": "UNIVERSIDAD NACIONAL AUTONOMA DE MEXICO (UNAM)", "country": "MX", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "le.ac.uk", "name": "UNIVERSITY OF LEICESTER", "country": "GB", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "stanford.edu", "name": "BOARD OF TRUSTEES OF THE LELAND STANFORD JUNIOR UNIVERSITY", "country": "US", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ntu.edu.sg", "name": "NANYANG TECHNOLOGICAL UNIVERSITY", "country": "SG", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uni-heidelberg.de", "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG", "country": "DE", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tue.nl", "name": "TECHNISCHE UNIVERSITEIT EINDHOVEN", "country": "NL", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tcd.ie", "name": "THE PROVOST, FELLOWS, FOUNDATION SCHOLARS & THE OTHER MEMBERS OF BOARD, OF THE COLLEGE OF THE HOLY & UNDIVIDED TRINITY OF QUEEN ELIZABETH NEAR DUBLIN", "country": "IE", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "dmu.ac.uk", "name": "DE MONTFORT UNIVERSITY", "country": "GB", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tugraz.at", "name": "TECHNISCHE UNIVERSITAET GRAZ", "country": "AT", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ugr.es", "name": "UNIVERSIDAD DE GRANADA", "country": "ES", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cicbiomagune.es", "name": "ASOCIACION CENTRO DE INVESTIGACION COOPERATIVA EN BIOMATERIALES- CIC biomaGUNE", "country": "ES", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "bam.de", "name": "BUNDESANSTALT FUER MATERIALFORSCHUNG UND -PRUEFUNG", "country": "DE", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "iom-world.org", "name": "INSTITUTE OF OCCUPATIONAL MEDICINE", "country": "GB", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "man.poznan.pl", "name": "INSTYTUT CHEMII BIOORGANICZNEJ POLSKIEJ AKADEMII NAUK", "country": "PL", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "kaist.ac.kr", "name": "KOREA ADVANCED INSTITUTE OF SCIENCE AND TECHNOLOGY", "country": "KR", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "demokritos.gr", "name": "NATIONAL CENTER FOR SCIENTIFIC RESEARCH \"\"DEMOKRITOS\"\"\"\"", "country": "GR", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "sigma-orionis.com", "name": "SIGMA ORIONIS SA", "country": "FR", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "european-research-services.eu", "name": "EUROPEAN RESEARCH SERVICES GMBH", "country": "DE", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "imec.be", "name": "INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM", "country": "BE", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "grnet.gr", "name": "NATIONAL INFRASTRUCTURES FOR RESEARCH AND TECHNOLOGY", "country": "GR", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ote.gr", "name": "ORGANISMOS TILEPIKOINONION TIS ELLADOS OTE AE", "country": "GR", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "santannapisa.it", "name": "SCUOLA SUPERIORE DI STUDI UNIVERSITARI E DI PERFEZIONAMENTO S ANNA", "country": "IT", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "univ-lille.fr", "name": "UNIVERSITE DE LILLE", "country": "FR", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "inra-transfert.fr", "name": "INRAE TRANSFERT SAS", "country": "FR", "segment": "cordis", "n": 17, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "aua.gr", "name": "GEOPONIKO PANEPISTIMION ATHINON", "country": "GR", "segment": "cordis", "n": 14, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "erasmusmc.nl", "name": "ERASMUS UNIVERSITAIR MEDISCH CENTRUM ROTTERDAM", "country": "NL", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "pasteur.fr", "name": "INSTITUT PASTEUR", "country": "FR", "segment": "cordis", "n": 12, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cranfield.ac.uk", "name": "CRANFIELD UNIVERSITY", "country": "GB", "segment": "cordis", "n": 11, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ucc.ie", "name": "UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK", "country": "IE", "segment": "cordis", "n": 11, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "brunel.ac.uk", "name": "BRUNEL UNIVERSITY LONDON", "country": "GB", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "fli.bund.de", "name": "FRIEDRICH LOEFFLER INSTITUT - BUNDESFORSCHUNGSINSTITUT FUER TIERGESUNDHEIT", "country": "DE", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ird.fr", "name": "INSTITUT DE RECHERCHE POUR LE DEVELOPPEMENT", "country": "FR", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ljmu.ac.uk", "name": "LIVERPOOL JOHN MOORES UNIVERSITY", "country": "GB", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ruhr-uni-bochum.de", "name": "RUHR-UNIVERSITAET BOCHUM", "country": "DE", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "su.se", "name": "STOCKHOLMS UNIVERSITET", "country": "SE", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "up.ac.za", "name": "UNIVERSITY OF PRETORIA", "country": "ZA", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "strath.ac.uk", "name": "UNIVERSITY OF STRATHCLYDE", "country": "GB", "segment": "cordis", "n": 10, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "cardiff.ac.uk", "name": "CARDIFF UNIVERSITY", "country": "GB", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tuni.fi", "name": "TAMPEREEN KORKEAKOULUSAATIO SR", "country": "FI", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "tu-dresden.de", "name": "TECHNISCHE UNIVERSITAET DRESDEN", "country": "DE", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ukri.org", "name": "UNITED KINGDOM RESEARCH AND INNOVATION", "country": "GB", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "ua.pt", "name": "UNIVERSIDADE DE AVEIRO", "country": "PT", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "uab.es", "name": "UNIVERSITAT AUTONOMA DE BARCELONA", "country": "ES", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "unistra.fr", "name": "UNIVERSITE DE STRASBOURG", "country": "FR", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "hull.ac.uk", "name": "UNIVERSITY OF HULL", "country": "GB", "segment": "cordis", "n": 9, "emails": {}, "retrieved": "2026-12-28"}
+{"host": "fu-berlin.de", "name": "FREIE UNIVERSITAET BERLIN", "country": "DE", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "uni-goettingen.de", "name": "GEORG-AUGUST-UNIVERSITAT GOTTINGEN STIFTUNG OFFENTLICHEN RECHTS", "country": "DE", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "tau.ac.il", "name": "TEL AVIV UNIVERSITY", "country": "IL", "segment": "cordis", "n": 8, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "inaf.it", "name": "ISTITUTO NAZIONALE DI ASTROFISICA", "country": "IT", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "hopkinsmedicine.org", "name": "JOHNS HOPKINS UNIVERSITY", "country": "US", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "oulu.fi", "name": "OULUN YLIOPISTO", "country": "FI", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "technion.ac.il", "name": "TECHNION - ISRAEL INSTITUTE OF TECHNOLOGY", "country": "IL", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "tuwien.ac.at", "name": "TECHNISCHE UNIVERSITAET WIEN", "country": "AT", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "uq.edu.au", "name": "THE UNIVERSITY OF QUEENSLAND", "country": "AU", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "usc.es", "name": "UNIVERSIDAD DE SANTIAGO DE COMPOSTELA", "country": "ES", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "ehu.es", "name": "UNIVERSIDAD DEL PAIS VASCO/ EUSKAL HERRIKO UNIBERTSITATEA", "country": "ES", "segment": "cordis", "n": 7, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "bfr.bund.de", "name": "BUNDESINSTITUT FUER RISIKOBEWERTUNG", "country": "DE", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "eur.nl", "name": "ERASMUS UNIVERSITEIT ROTTERDAM", "country": "NL", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "uni-erlangen.de", "name": "FRIEDRICH-ALEXANDER-UNIVERSITAET ERLANGEN-NUERNBERG", "country": "DE", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "unimib.it", "name": "UNIVERSITA' DEGLI STUDI DI MILANO-BICOCCA", "country": "IT", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "unibas.ch", "name": "UNIVERSITAT BASEL", "country": "CH", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "univ-iyon1.fr", "name": "UNIVERSITE LYON 1 CLAUDE BERNARD", "country": "FR", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "vu.lt", "name": "VILNIAUS UNIVERSITETAS", "country": "LT", "segment": "cordis", "n": 6, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "cornell.edu", "name": "CORNELL UNIVERSITY", "country": "US", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "mcgill.ca", "name": "ROYAL INSTITUTION FOR THE ADVANCEMENT OF LEARNING MCGILL UNIVERSITY", "country": "CA", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "nwo.nl", "name": "STICHTING NEDERLANDSE WETENSCHAPPELIJK ONDERZOEK INSTITUTEN", "country": "NL", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "uba.ar", "name": "UNIVERSIDAD DE BUENOS AIRES", "country": "AR", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "udc.es", "name": "UNIVERSIDADE DA CORUNA", "country": "ES", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "unipv.eu", "name": "UNIVERSITA DEGLI STUDI DI PAVIA", "country": "IT", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "uni-ieipzig.de", "name": "UNIVERSITAET LEIPZIG", "country": "DE", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "uni-muenster.de", "name": "UNIVERSITAET MUENSTER", "country": "DE", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "utm.my", "name": "UNIVERSITI TEKNOLOGI MALAYSIA", "country": "MY", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "york.ac.uk", "name": "UNIVERSITY OF YORK", "country": "GB", "segment": "cordis", "n": 5, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "bangor.ac.uk", "name": "BANGOR UNIVERSITY", "country": "GB", "segment": "cordis", "n": 4, "emails": {"international@bangor.ac.uk": "http://www.bangor.ac.uk/international"}, "retrieved": "2026-12-29"}
+{"host": "bournemouth.ac.uk", "name": "BOURNEMOUTH UNIVERSITY", "country": "GB", "segment": "cordis", "n": 4, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "napier.ac.uk", "name": "EDINBURGH NAPIER UNIVERSITY", "country": "GB", "segment": "cordis", "n": 4, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "eurecom.fr", "name": "EURECOM GIE", "country": "FR", "segment": "cordis", "n": 4, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "ctag.com", "name": "FUNDACION PARA LA PROMOCION DE LA INNOVACION INVESTIGACION Y DESARROLLO TECNOLOGICO EN LA INDUSTRIA DE AUTOMOCION DE GALICIA", "country": "ES", "segment": "cordis", "n": 4, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "ict-etics.eu", "name": "NOKIA BELL LABS FRANCE", "country": "FR", "segment": "cordis", "n": 4, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "francetelecom.com", "name": "ORANGE SA", "country": "FR", "segment": "cordis", "n": 4, "emails": {}, "retrieved": "2026-12-29"}
+{"host": "philips.com", "name": "PHILIPS ELECTRONICS NEDERLAND BV", "country": "NL", "segment": "cordis", "n": 4, "emails": {}, "retrieved": "2026-12-29"}
