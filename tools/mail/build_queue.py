@@ -24,7 +24,7 @@ HOOK_IT = {k: v for k, v in {
  'bilateral': "perché lavora per avvicinare Europa e Cina, e open source e beni comuni digitali sono una questione che quel rapporto ha affrontato ancora poco."}.items()}
 have = {r['to'].lower() for r in csv.DictReader(open(f'{B}/mailing/queue.tsv'), delimiter='\t')}
 out = []
-for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committees', 'bilateral-A', 'bilateral-B', 'bilateral-C'):
+for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committees', 'bilateral-A', 'bilateral-B', 'bilateral-C', 'bilateral-IT'):
     for l in open(f'{X}/{seg}.jsonl'):
         if not l.startswith('{'): continue
         d = json.loads(l)
