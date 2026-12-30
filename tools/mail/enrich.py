@@ -20,7 +20,7 @@ def hosts():
             if not w: continue
             if not w.startswith('http'): w = 'http://' + w
             h = urllib.parse.urlparse(w).netloc.lower().removeprefix('www.')
-            if not h or h in seen or re.search(r'(\.gov\.it|confuci|konfuz)', h): continue
+            if not h or h in seen or re.search(r'(\.gov\.it)', h): continue
             seen.add(h); yield h, w, d.get('name_en'), d.get('country'), seg, d.get('joint_projects') or 0
 def lab(d):
     p = d.split('.')

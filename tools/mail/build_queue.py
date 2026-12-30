@@ -34,11 +34,15 @@ for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committee
         kind = (d.get('contact') or {}).get('kind', 'generic') if seg != 'committees' else 'generic'
         if not em or kind not in ('generic', 'role', 'email', 'functional'): continue
         em = em.lower().strip()
-        if em in have or BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1]): continue
+        cleared = bool(d.get('china_function')) or (d.get('media') and d.get('it_cn_specific'))
+        conf = re.search(r'confuci|konfuz', em, re.I)   # Confucius Institutes are in again (Fabio, 30 Dec 2026)
+        if em in have: continue
+        if not (cleared or conf) and (BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1])): continue
+        if conf and re.match(r'^(webmaster|press|stampa)', em): continue
         name = d.get('name_en') or d.get('name')
         it = em.endswith('.it') or d.get('country') == 'IT'
         if d.get('side') == 'CN' or em.endswith('.cn'): continue   # Chinese side handled by hand
-        if it and d.get('type') in ('public-agency', 'public-administration'): continue
+        if it and d.get('type') in ('public-agency', 'public-administration') and not d.get('china_function'): continue
         n = d.get('joint_projects') or 0
         h = (HOOK_IT if it else HOOK)[seg_key].format(n=n)
         have.add(em)
@@ -49,7 +53,11 @@ if os.path.exists(EN):
         d = json.loads(l)
         if not d['emails']: continue
         em = sorted(d['emails'], key=lambda e: (e.split('@')[0] not in ('info', 'contact', 'contacts'), e))[0]
-        if em in have or BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1]): continue
+        cleared = bool(d.get('china_function')) or (d.get('media') and d.get('it_cn_specific'))
+        conf = re.search(r'confuci|konfuz', em, re.I)   # Confucius Institutes are in again (Fabio, 30 Dec 2026)
+        if em in have: continue
+        if not (cleared or conf) and (BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1])): continue
+        if conf and re.match(r'^(webmaster|press|stampa)', em): continue
         seg = d['segment'] if d['segment'] in HOOK else 'academia'
         it = em.endswith('.it') or d.get('country') == 'IT'
         if it and 'gov.it' in em: continue
