@@ -22,6 +22,7 @@ HOOK_IT = {k: v for k, v in {
  'cordis': "perché ha partecipato a {n} progetti di ricerca finanziati dall'UE con partner cinesi, il tipo di esperienza che la nostra ricerca deve ascoltare.",
  'committees': "perché segue la politica UE–Cina e digitale, dove l'open source finora ha avuto pochissimo spazio.",
  'bilateral': "perché lavora per avvicinare Europa e Cina, e open source e beni comuni digitali sono una questione che quel rapporto ha affrontato ancora poco."}.items()}
+HOOK_ZH_BIL = '因为贵机构致力于促进中国与欧洲之间的交流与合作，而开源与数字公地是这一关系中至今讨论不多的议题。'
 have = {r['to'].lower() for r in csv.DictReader(open(f'{B}/mailing/queue.tsv'), delimiter='\t')}
 out = []
 for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committees', 'bilateral-A', 'bilateral-B', 'bilateral-C', 'bilateral-IT'):
@@ -46,7 +47,10 @@ for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committee
         n = d.get('joint_projects') or 0
         h = (HOOK_IT if it else HOOK)[seg_key].format(n=n)
         have.add(em)
-        out.append([em, f"{'la ' if False else ''}{name}", 'it' if it else 'eu', h])
+        if it and seg_key == 'bilateral':   # Italy–China bodies: Italian + Chinese letter (Fabio, 30 Dec 2026)
+            out.append([em, name, 'itzh', h, name, HOOK_ZH_BIL])
+        else:
+            out.append([em, f"{'la ' if False else ''}{name}", 'it' if it else 'eu', h])
 EN = f'{X}/enriched.jsonl'
 if os.path.exists(EN):
     for l in open(EN):

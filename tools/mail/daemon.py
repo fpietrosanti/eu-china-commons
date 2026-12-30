@@ -10,7 +10,7 @@ from googleapiclient.discovery import build
 D = os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'outreach')
 DAILY, START, END, BCC = 30, 7, 21, 'fabio.pietrosanti@hermescenter.org'
 TZ = zoneinfo.ZoneInfo('Europe/Rome'); OWN = ('eu-china-commons.eu', 'glslatina.it', 'hermescenter.org', 'google.com', 'googlemail.com')
-SUBJ = {'zh': '邀请参与中欧数字公地开放研究 · Invitation: take part in open EU–China digital commons research', 'en': 'Invitation: take part in open EU–China digital commons research', 'it': 'Invito a partecipare a una ricerca aperta sui beni comuni digitali Europa–Cina'}
+SUBJ = {'itzh': 'Invito a partecipare a una ricerca aperta sui beni comuni digitali Europa–Cina · 邀请参与中欧数字公地开放研究', 'zh': '邀请参与中欧数字公地开放研究 · Invitation: take part in open EU–China digital commons research', 'en': 'Invitation: take part in open EU–China digital commons research', 'it': 'Invito a partecipare a una ricerca aperta sui beni comuni digitali Europa–Cina'}
 def log(*a): print(datetime.datetime.now(TZ).isoformat(timespec='seconds'), *a, flush=True)
 def rows(p): return list(csv.DictReader(open(p), delimiter='\t'))
 def sent_log(): return rows(f'{D}/send-log.tsv')
@@ -60,10 +60,10 @@ def main():
         sup = suppressed(); done = {r['to'].lower() for r in sent_log()}
         nxt = next((r for r in rows(f'{D}/mailing/queue.tsv') if r['to'].lower() not in done | sup), None)
         if not nxt: log('queue empty'); time.sleep(1800); continue
-        lang = nxt['letter'] if nxt['letter'] in ('it', 'zh') else 'en'
+        lang = 'it' if nxt['letter'] == 'itzh' else nxt['letter'] if nxt['letter'] in ('it', 'zh') else 'en'
         body = open(f"{D}/mailing/letter-{nxt['letter']}.txt").read().format(org=nxt['org'], hook=nxt['hook'], org_zh=nxt.get('org_zh') or nxt['org'], hook_zh=nxt.get('hook_zh') or '')
         try:
-            r = send.send(nxt['to'], nxt.get('subject') or SUBJ[lang], body, lang=lang, tag='daemon', bcc=BCC if n < 5 else None); log('sent', nxt['to'], r['id'])
+            r = send.send(nxt['to'], nxt.get('subject') or SUBJ.get(nxt['letter'], SUBJ[lang]), body, lang=lang, tag='daemon', bcc=BCC if n < 5 else None); log('sent', nxt['to'], r['id'])
         except Exception as e: log('send error', nxt['to'], e); time.sleep(600); continue
         left_slots = max(1, DAILY - n - 1); left_secs = max(60, (END * 3600) - (now.hour * 3600 + now.minute * 60 + now.second))
         time.sleep(max(20, random.uniform(0.6, 1.4) * left_secs / left_slots))

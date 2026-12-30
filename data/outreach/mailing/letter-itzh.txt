@@ -1,0 +1,35 @@
+Gentile {org},
+
+sono Fabio Pietrosanti, dell'Associazione Hermes. Le scrivo per invitarvi a partecipare a un progetto di ricerca aperto, l'Osservatorio Europa–Cina sui beni comuni digitali (Europe–China Digital Commons Observatory).
+
+Studiamo come Europa e Cina fanno politica sull'open source e sui beni comuni digitali, e come li finanziano, li governano e li riusano, dal livello centrale alle città, alle fondazioni e alle comunità. Ogni fonte è archiviata e ogni affermazione porta un livello di prova, così chiunque può verificarla. I testi sono CC BY 4.0 e i dati sono aperti.
+
+Scrivo a voi {hook}
+
+Tre modi di partecipare, nessuno vincolante:
+1. Dirci che cosa è sbagliato o manca in quello che abbiamo scritto sul vostro settore.
+2. Segnalarci un caso in cui squadre europee e cinesi già lavorano insieme su codice o standard aperti.
+3. Leggere il nostro breve manifesto e sottoscriverlo se lo condividete (il nome compare solo se lo decidete voi): https://eu-china-commons.eu/manifesto/
+
+Lavoriamo in modo indipendente da governi e aziende e non diciamo che qualcuno ci sostenga. Se c'è una persona o un indirizzo più adatto, inoltratelo o ditemelo.
+
+Grazie per il tempo,
+
+—— 中文版 ——
+
+尊敬的{org_zh}：
+
+您好！我是意大利 Hermes 协会（Associazione Hermes）的 Fabio Pietrosanti。我们正在推进一项开放研究项目——中欧数字公地观察站（Europe–China Digital Commons Observatory），诚邀您参与。
+
+我们研究中国和欧洲如何制定开源与数字公地政策，以及这些政策如何获得资金支持、如何治理和复用，涵盖从国家层面到城市、基金会和社区各层级。每个来源都有存档，每个结论都标明证据等级，任何人都可以核实。所有文本内容采用 CC BY 4.0 许可，数据公开可查。
+
+我们之所以联系您，是{hook_zh}
+
+参与方式有三种，均不具任何约束力：
+1. 请指出我们关于贵方的描述中有哪些错误或遗漏。
+2. 请告诉我们您了解并信赖的中欧开源合作案例。
+3. 阅读我们的简短宣言，如您认同，欢迎署名支持（姓名仅在您同意时公开）：https://eu-china-commons.eu/zh/manifesto/
+
+我们独立于任何政府或企业，也不宣称获得任何机构的支持。如果有更合适的联系人或邮箱，请协助转交或告知我们。
+
+感谢您的时间与关注。
