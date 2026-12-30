@@ -25,7 +25,7 @@ HOOK_IT = {k: v for k, v in {
 HOOK_ZH_BIL = '因为贵机构致力于促进中国与欧洲之间的交流与合作，而开源与数字公地是这一关系中至今讨论不多的议题。'
 have = {r['to'].lower() for r in csv.DictReader(open(f'{B}/mailing/queue.tsv'), delimiter='\t')}
 out = []
-for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committees', 'bilateral-A', 'bilateral-B', 'bilateral-C', 'bilateral-IT'):
+for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committees', 'bilateral-A', 'bilateral-B', 'bilateral-C', 'bilateral-IT', 'bilateral-IT2'):
     for l in open(f'{X}/{seg}.jsonl'):
         if not l.startswith('{'): continue
         d = json.loads(l)
@@ -37,7 +37,7 @@ for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committee
         em = em.lower().strip()
         cleared = bool(d.get('china_function')) or (d.get('media') and d.get('it_cn_specific'))
         conf = re.search(r'confuci|konfuz', em, re.I)   # Confucius Institutes are in again (Fabio, 30 Dec 2026)
-        if em in have: continue
+        if em in have or re.search(r'(legalmail|pec)\.', em.split('@')[1]): continue
         if not (cleared or conf) and (BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1])): continue
         if conf and re.match(r'^(webmaster|press|stampa)', em): continue
         name = d.get('name_en') or d.get('name')
@@ -59,7 +59,7 @@ if os.path.exists(EN):
         em = sorted(d['emails'], key=lambda e: (e.split('@')[0] not in ('info', 'contact', 'contacts'), e))[0]
         cleared = bool(d.get('china_function')) or (d.get('media') and d.get('it_cn_specific'))
         conf = re.search(r'confuci|konfuz', em, re.I)   # Confucius Institutes are in again (Fabio, 30 Dec 2026)
-        if em in have: continue
+        if em in have or re.search(r'(legalmail|pec)\.', em.split('@')[1]): continue
         if not (cleared or conf) and (BAD_LOCAL.match(em.split('@')[0]) or BAD_DOM.search(em.split('@')[1])): continue
         if conf and re.match(r'^(webmaster|press|stampa)', em): continue
         seg = d['segment'] if d['segment'] in HOOK else 'academia'

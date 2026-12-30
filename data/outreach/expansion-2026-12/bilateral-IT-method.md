@@ -19,3 +19,10 @@ Result: 30 rows, 18 with a published mailbox (11 university centres/Confucius, 2
 - Chinese state bodies in the country (embassy, consulates, commercial/education/culture offices): side 'CN', country = host country.
 - Record only a published mailbox on the org's own domain; named-person address only if the org publishes it as the contact point (flag in note). Never invent; unread = evidence D, empty email.
 - Skipped on dedupe in this pass: IAI, ISPI (domains already in with no email; iai.it publishes segreteria@iai.it).
+
+## Second pass (bilateral-IT2.jsonl, 50 rows, all with a mailbox seen on the org's own page)
+- WebSearch finds almost no small associations. What worked: DuckDuckGo HTML in the shared Chrome (scratch script, same CDP port: duckduckgo.com/html/?q=...), one query per city and type ("associazione Italia Cina <city> contatti", "scuola lingua cultura cinese <city>"), then cdp_contacts.js on each org's own contact page. About 1 in 2 candidates yielded a mailbox.
+- Chinese-language queries (意大利 华人 媒体 联系我们) give Chinese-media and diaspora sites; many are JS-only or show a Cloudflare check (huarenwang.com recorded as challenge, skipped; aaccci.it challenge, skipped).
+- 11 rows carry only a free-mail/PEC address published on the org's own site (no own domain); 17 rows have evidence B (China tie from name/listing not checked in depth).
+- Weak: Napoli, Bari, Palermo, Genova (few own sites); Prato diaspora associations have no readable sites; Confucio Roma (istitutoconfucio.it) shows an anti-robot check.
+- Dedupe note: Confucius Institute Milano (unimi) was already in queue; unive/unior/unicatt departments and centres were kept as separate units.
