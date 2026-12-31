@@ -4,7 +4,7 @@ adds them to suppress.txt, and stops for the day if bounces exceed 3 percent of 
 Run: setsid nohup python daemon.py >> /home/ubuntu/eucc-mailing.log 2>&1 &   Stop: touch data/outreach/mailing/PAUSE"""
 import base64, csv, datetime, os, random, re, sys, time, zoneinfo
 sys.path.insert(0, os.path.dirname(__file__))
-import send
+import send, guard
 from google_auth import creds
 from googleapiclient.discovery import build
 D = os.path.join(os.path.dirname(__file__), '..', '..', 'data', 'outreach')
@@ -58,7 +58,8 @@ def main():
         n = sent_today()
         if n >= DAILY: time.sleep(600); continue
         sup = suppressed(); done = {r['to'].lower() for r in sent_log()}
-        nxt = next((r for r in rows(f'{D}/mailing/queue.tsv') if r['to'].lower() not in done | sup), None)
+        allow = {l.strip().lower() for l in open(f'{D}/mailing/allow.txt')} if os.path.exists(f'{D}/mailing/allow.txt') else set()
+        nxt = next((r for r in rows(f'{D}/mailing/queue.tsv') if r['to'].lower() not in done | sup and (r['to'].lower() in allow or not guard.is_central(r['to'], r['org']))), None)
         if not nxt: log('queue empty'); time.sleep(1800); continue
         lang = 'it' if nxt['letter'] == 'itzh' else nxt['letter'] if nxt['letter'] in ('it', 'zh') else 'en'
         body = open(f"{D}/mailing/letter-{nxt['letter']}.txt").read().format(org=nxt['org'], hook=nxt['hook'], org_zh=nxt.get('org_zh') or nxt['org'], hook_zh=nxt.get('hook_zh') or '')

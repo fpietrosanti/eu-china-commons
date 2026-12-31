@@ -1,0 +1,13 @@
+# Mailing rules (ticket #7)
+
+## Who gets a letter
+1. **Never the central or generic mailbox of a large organisation** (university, research organisation, public agency, ministry, big company, EU body). `info@`, `mail@`, `contact@`, `office@`, `segreteria@`, `international@`... at such an organisation is read by someone who cannot judge the subject and will not forward it. Rule added 31 Dec 2026 after `mail@uniroma1.it` (Fabio's correction).
+2. **What we need instead**: a unit that does the work: China/Asia centre, Confucius Institute, department or research group on the topic, EU-projects/international office that names the topic, or a named contact the organisation itself publishes for it.
+3. **Small organisations** (associations, small foundations, chambers, centres) are different: their `info@` is read by the people who run them. These stay.
+4. Enforced in code: `tools/mail/guard.py` (`is_central`), applied by `build_queue.py` (rows go to `data/outreach/mailing/hold.tsv`) and again by `daemon.py` at send time. Exceptions are listed by hand in `mailing/allow.txt` (e.g. Uni-Italia: it runs the China programmes).
+
+## Held rows
+`hold.tsv` lists what was kept back and why. To release one: find the specific unit (see method in `bilateral-IT-method.md`), add that address as its own row, never the central one.
+
+## Other
+Italian public bodies only with a China function; media only at the country–China intersection; Confucius Institutes in; no article pitches before Fabio approves each text; daily cap 30; stop above 3% bounces.

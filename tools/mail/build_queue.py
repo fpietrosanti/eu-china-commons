@@ -67,6 +67,12 @@ if os.path.exists(EN):
         if it and 'gov.it' in em: continue
         name = d['name'].title() if d['name'].isupper() else d['name']
         have.add(em); out.append([em, name, 'it' if it else 'eu', (HOOK_IT if it else HOOK)[seg].format(n=d.get('n') or 0)])
+import sys; sys.path.insert(0, os.path.dirname(__file__)); import guard
+allow = {l.strip().lower() for l in open(f'{B}/mailing/allow.txt')} if os.path.exists(f'{B}/mailing/allow.txt') else set()
+held = [r for r in out if r[0] not in allow and guard.is_central(r[0], r[1])]
+out = [r for r in out if r not in held]
+with open(f'{B}/mailing/hold.tsv', 'a', newline='') as f:
+    csv.writer(f, delimiter='\t', lineterminator='\n').writerows([[r[0], r[1], 'central mailbox of a large institution: needs a specific unit'] for r in held])
 with open(f'{B}/mailing/queue.tsv', 'a', newline='') as f:
     w = csv.writer(f, delimiter='\t', lineterminator='\n'); w.writerows(out)
 print(len(out), 'added')
