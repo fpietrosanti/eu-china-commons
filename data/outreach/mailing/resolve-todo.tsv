@@ -1,0 +1,40 @@
+generic_address	org	status
+mail@tecnico.ulisboa.pt	Instituto Superior Tecnico	held
+info@muni.cz	Masarykova univerzita	held
+info@mk.uni-pannon.hu	Pannon Egyetem	held
+enquiries@metoffice.gov.uk	Met Office	held
+contact@med.uni-heidelberg.de	Universitatsklinikum Heidelberg	held
+info@kit.edu	Karlsruher Institut Fuer Technologie	held
+international@bangor.ac.uk	Bangor University	held
+mail@tecnico.ulisboa.pt	INSTITUTO SUPERIOR TECNICO	held
+info@muni.cz	Masarykova univerzita	held
+info@mk.uni-pannon.hu	PANNON EGYETEM	held
+enquiries@metoffice.gov.uk	MET OFFICE	held
+contact@med.uni-heidelberg.de	UNIVERSITATSKLINIKUM HEIDELBERG	held
+info@kit.edu	Karlsruher Institut Fuer Technologie	held
+international@bangor.ac.uk	Bangor University	held
+info@rivm.nl	Rijksinstituut Voor Volksgezondheid En Milieu (Rivm)	held
+info@teagasc.ie	Teagasc - Agriculture And Food Development Authority	held
+info@uth.gr	Panepistimio Thessalias	held
+info@uu.nl	Universiteit Utrecht	held
+info@internationaldataspaces.org	the International Data Spaces Association	already-written
+info@fokus.fraunhofer.de	Fraunhofer FOKUS	already-written
+enquiries@bennettschool.cam.ac.uk	Bennett Institute for Public Policy	already-written
+enquiries@oii.ox.ac.uk	Oxford Internet Institute	already-written
+office@ait.ac.at	Ait	already-written
+info@egmontinstitute.be	Egmont Institute	already-written
+info@ijs.si	Jozef Stefan Institute	already-written
+office@aba.gv.at	Austrian Business Agency	already-written
+info@eg.gov.gr	Enterprise Greece	already-written
+office@ras.gov.rs	Serbia Development Agency	already-written
+info@ccre-cemr.org	Council of European Municipalities and Regions (CEMR)	already-written
+info@awex.be	AWEX Wallonia Export and Investment Agency	already-written
+info@spri.eus	SPRI Basque Business Development Agency	already-written
+info@wirtschaftsagentur.at	Vienna Business Agency	already-written
+info@bth.se	Blekinge Institute of Technology	already-written
+info@tudelft.nl	Technische Universiteit Delft	already-written
+info@utwente.nl	Universiteit Twente	already-written
+info@conicet.gov.ar	Consejo Nacional De Investigaciones Cientificas Y Tecnicas (Conicet)	already-written
+mail@uniroma1.it	Universita Degli Studi Di Roma La Sapienza	already-written
+info@cuni.cz	Univerzita Karlova	already-written
+info@vub.be	Vrije Universiteit Brussel	already-written

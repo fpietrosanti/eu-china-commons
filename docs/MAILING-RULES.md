@@ -6,6 +6,12 @@
 3. **Small organisations** (associations, small foundations, chambers, centres) are different: their `info@` is read by the people who run them. These stay.
 4. Enforced in code: `tools/mail/guard.py` (`is_central`), applied by `build_queue.py` (rows go to `data/outreach/mailing/hold.tsv`) and again by `daemon.py` at send time. Exceptions are listed by hand in `mailing/allow.txt` (e.g. Uni-Italia: it runs the China programmes).
 
+## Update 31 Dec 2026 (Fabio): do not just block, resolve
+A generic address at a big organisation is not a dead end: we dig to find who should get it (the China/Asia centre, the relevant department, the international or EU-projects office, a named person the organisation publishes for the topic), then write to that person or unit with a letter that cites their work.
+- **Naming convention**: when a named contact is found, infer the domain's convention from a published colleague address (`tools/mail/naming.py`) and send to the single most plausible address. If it bounces (hourly check), queue the next variant, at most 3 tries per person. We do not send several guesses at once: it multiplies bounces, looks like address harvesting and can reach the wrong person.
+- Until the specific contact is found, the generic address stays in `hold.tsv`.
+- Bounce rate is computed on the cohort sent after the guard (31 Dec 2026 08:30), the all-time rate is logged too.
+
 ## Held rows
 `hold.tsv` lists what was kept back and why. To release one: find the specific unit (see method in `bilateral-IT-method.md`), add that address as its own row, never the central one.
 

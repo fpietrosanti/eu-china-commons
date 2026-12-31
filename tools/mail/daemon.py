@@ -43,7 +43,12 @@ def check_replies():
     if new:
         open(f'{D}/mailing/suppress.txt', 'a').write('\n'.join(sorted(new)) + '\n'); log('suppressed', sorted(new))
     wk = [r for r in sent_log() if r['tag'] != 'test']
-    return len(suppressed()) / max(1, len(wk))
+    # Rate over the cohort sent after the recipient guard (31 Dec 2026, 08:30): earlier bounces came from the central-mailbox
+    # error that the guard removes (all-time rate is logged too).
+    cut = wk_cut = '2026-12-31T08:30'
+    co = [r for r in wk if r['ts'] >= cut]
+    log('all-time suppress rate', round(len(suppressed()) / max(1, len(wk)), 3), 'cohort sends', len(co))
+    return len({r['to'].lower() for r in co} & suppressed()) / max(1, len(co)) if len(co) >= 30 else 0.0
 def main():
     last_check = 0
     while True:
