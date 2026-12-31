@@ -1,8 +1,10 @@
 """Build data/outreach/mailing/queue.tsv from the expansion lists (ticket #7). Only published organisation mailboxes;
 no media or outlet addresses (those wait for approved articles), no Italian public administrations (D1), no Confucius Institutes."""
-import csv, glob, json, os, re
+import csv, glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(__file__)); import guard
 B = os.path.dirname(__file__) + '/../../data/outreach'
 X = f'{B}/expansion-2026-12'
+allow = {l.strip().lower() for l in open(f'{B}/mailing/allow.txt')} if os.path.exists(f'{B}/mailing/allow.txt') else set()
 BAD_LOCAL = re.compile(r'^(.*confuc.*|.*konfuz.*|webmaster|sales|press|media|presse|redaktion|redazione|redactie|debat|debatt|debatten|kronikk|opinie|opinion|lettere|leitor|editor|editors|editorial|authors|blog|cgtn|rx|zhuanlan|gastartikel|cr|sito|limes|comunicacion|communication|communications|comunicazione)')
 BAD_DOM = re.compile(r'(\.gov\.it$|confuci|konfuzius|chinadaily|cgtn|guancha|sixthtone|lwn\.net|apache\.org|thenewstack|opensource\.com|infoq|techpolicy|netzpolitik|key4biz|corcom|zerounoweb|agendadigitale|formiche|astrid|ilmanifesto|limesonline|mulino|innovationpost|cybersecurity360|ai4business|nextwork360|cybersecitalia|twai|nexa)')
 HOOK = {
@@ -47,6 +49,8 @@ for seg in ('sovereignty', 'business', 'local', 'academia', 'cordis', 'committee
         n = d.get('joint_projects') or 0
         h = (HOOK_IT if it else HOOK)[seg_key].format(n=n)
         have.add(em)
+        if seg in ('cordis', 'academia', 'erasmus') and guard.CENTRAL.match(em.split('@')[0]) and em not in allow:   # research organisations: names in any language
+            open(f'{B}/mailing/hold.tsv', 'a').write(f'{em}\t{name}\tcentral mailbox of a research organisation: needs a specific unit\n'); continue
         if it and seg_key == 'bilateral':   # Italy–China bodies: Italian + Chinese letter (Fabio, 30 Dec 2026)
             out.append([em, name, 'itzh', h, name, HOOK_ZH_BIL])
         else:
@@ -68,7 +72,6 @@ if os.path.exists(EN):
         name = d['name'].title() if d['name'].isupper() else d['name']
         have.add(em); out.append([em, name, 'it' if it else 'eu', (HOOK_IT if it else HOOK)[seg].format(n=d.get('n') or 0)])
 import sys; sys.path.insert(0, os.path.dirname(__file__)); import guard
-allow = {l.strip().lower() for l in open(f'{B}/mailing/allow.txt')} if os.path.exists(f'{B}/mailing/allow.txt') else set()
 held = [r for r in out if r[0] not in allow and guard.is_central(r[0], r[1])]
 out = [r for r in out if r not in held]
 with open(f'{B}/mailing/hold.tsv', 'a', newline='') as f:
