@@ -64,7 +64,7 @@ def main():
         if n >= DAILY: time.sleep(600); continue
         sup = suppressed(); done = {r['to'].lower() for r in sent_log()}
         allow = {l.strip().lower() for l in open(f'{D}/mailing/allow.txt')} if os.path.exists(f'{D}/mailing/allow.txt') else set()
-        nxt = next((r for r in rows(f'{D}/mailing/queue.tsv') if r['to'].lower() not in done | sup and (r['to'].lower() in allow or not guard.is_central(r['to'], r['org']))), None)
+        nxt = next((r for r in rows(f'{D}/mailing/queue.tsv') if r['to'].lower() not in done | sup and (r.get('after') or '') <= datetime.date.today().isoformat() and (r['to'].lower() in allow or not guard.is_central(r['to'], r['org']))), None)
         if not nxt: log('queue empty'); time.sleep(1800); continue
         base = nxt['letter'].removesuffix('-p')
         lang = 'it' if base == 'itzh' else base if base in ('it', 'zh') else 'en'
