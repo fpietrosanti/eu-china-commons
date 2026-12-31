@@ -1,0 +1,16 @@
+Dear {org},
+
+I am Fabio Pietrosanti, from Associazione Hermes in Italy. I write to invite you to take part in an open research project, the Europe–China Digital Commons Observatory.
+
+We study how Europe and China make policy for open source and digital commons, and how they fund, govern and reuse them, from the central level to cities, foundations and communities. Every source is archived and every claim carries an evidence level, so anyone can check it. Text is CC BY 4.0 and data is open.
+
+I am writing to you personally {hook}
+
+Three ways to take part, none of them a commitment:
+1. Tell us what is wrong or missing in what we wrote about your field.
+2. Send a case where European and Chinese teams already work together on open code or open standards.
+3. Read our short manifesto, and endorse it if you agree (your name appears only if you choose): https://eu-china-commons.eu/manifesto/
+
+We work independently of any government or company, and we do not claim that anyone supports us. If someone else in your organisation is better placed for this, please forward it or tell me.
+
+With thanks for your time,
