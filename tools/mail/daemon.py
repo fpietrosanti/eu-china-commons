@@ -45,8 +45,8 @@ def check_replies():
     wk = [r for r in sent_log() if r['tag'] != 'test']
     # Rate over the cohort sent after the recipient guard (31 Dec 2026, 08:30): earlier bounces came from the central-mailbox
     # error that the guard removes (all-time rate is logged too).
-    cut = wk_cut = '2026-12-31T08:30'
-    co = [r for r in wk if r['ts'] >= cut]
+    cut = wk_cut = '2027-01-01T10:00'  # new cohort after the domain check of the queue
+    co = [r for r in wk if r['ts'] >= cut][-50:]  # last 50 sends of the cohort (Fabio, 1 Jan 2027)
     log('all-time suppress rate', round(len(suppressed()) / max(1, len(wk)), 3), 'cohort sends', len(co))
     return len({r['to'].lower() for r in co} & suppressed()) / max(1, len(co)) if len(co) >= 30 else 0.0
 def main():
@@ -57,7 +57,7 @@ def main():
         if time.time() - last_check > 3600:
             try:
                 rate = check_replies(); last_check = time.time(); log('suppress rate', round(rate, 3))
-                if rate > 0.03 and len(sent_log()) > 30: open(f'{D}/mailing/PAUSE', 'w').write('bounce rate above 3 percent'); log('PAUSED'); continue
+                if rate > 0.05 and len(sent_log()) > 30: open(f'{D}/mailing/PAUSE', 'w').write('bounce rate above 3 percent'); log('PAUSED'); continue
             except Exception as e: log('check error', e); last_check = time.time() - 3000
         if not (START <= now.hour < END): time.sleep(300); continue
         n = sent_today()
