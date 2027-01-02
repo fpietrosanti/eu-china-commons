@@ -1,0 +1,7 @@
+ts	url	result
+2027-01-02T08:20:38	https://www.gdcf-mrn.com/kontakt/	sent, site confirmed 'Danke für die Nachricht'
+2027-01-02T08:20:38	https://gdcf-koeln.com/contact/	submitted, no confirmation text seen
+2027-01-02T08:20:38	https://www.afc-lille.org/18/contact	submitted, no confirmation text seen (filled only 3 fields)
+2027-01-02T08:20:38	https://www.camarahispanochina.es/inicio-español/contacto/	FAILED: form validation error (missing fields); email info@camarahispanochina.org published, queued instead
+2027-01-02T08:20:38	https://tppch.pl/kontakt	submitted, no confirmation text seen
+2027-01-02T08:20:38	https://chine-franche-comte.asso.fr/nous-joindre/	submitted, no confirmation text seen
